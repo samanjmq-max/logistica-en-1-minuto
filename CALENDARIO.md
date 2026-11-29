@@ -71,7 +71,7 @@ Datos de la semana 16–22/11: los reels que Instagram repartió fueron los de u
 4. 3/12: 017 REEFER (serie 1, cadena de frío): qué pasa si se corta el frío y quién paga. Apertura: contenedor refrigerado. **[programado: CONTENEDOR REFRIGERADO, apertura 6618335 (autoelevador con contenedor), nunca usada para abrir; sin créditos de vidIQ para un clip de reefer]**
 5. 4/12: 050 ALMACENAR EN ALTURA (serie 3): lo pesado abajo y la capacidad de la estantería por nivel. Apertura: estanterías. **[programado: ESTANTERÍA INDUSTRIAL, apertura 6194507 (autoelevador frente a estantería alta), nunca usada para abrir]**
 6. 5/12: 033 CARGA MAL ARMADA (serie 2): llegó roto por cómo se cargó el camión. Sin repetir el 015 (aquel era el contenedor y el seguro; este es el camión y el reparto). **[programado: CARGA SUELTA, apertura 3365496 (camión de reparto cargándose), nunca usada para abrir]**
-7. 6/12: libre para una noticia del nicho (regla 22) o 045 ENVIAR AL EXTERIOR (serie 3). **[en producción: 045 REGALO A EE. UU., noticia (fin del de minimis) + guía para las fiestas; apertura 7464002 (caja que se cierra), nunca usada para abrir]**
+7. 6/12: libre para una noticia del nicho (regla 22) o 045 ENVIAR AL EXTERIOR (serie 3). **[programado: 045 REGALO A EE. UU., noticia (fin del de minimis) + guía para las fiestas; apertura 7464002 (caja que se cierra), nunca usada para abrir]**
 
 **Clips:** vidIQ vuelve a tener 150 créditos el 30/11 a la noche (hora de Uruguay). Usarlos primero en clips de apertura nuevos (regla 12), no en investigación. El resumen del 30/11 corre antes de que se renueven: tampoco va a tener datos por video de YouTube.
 
@@ -148,7 +148,7 @@ Formato: **la duda → los pasos → el error a evitar**. Para personas y peque�
 | --- | --- | --- | --- |
 | 043 | Cómo embalar un paquete para que llegue sano | El 80 % de lo que se rompe, se rompe por cómo se embaló | Pendiente (verificar cifra o sacar) |
 | 044 | Peso volumétrico: cómo se calcula | Te cobraron más de lo que pesa tu caja | Publicado (2026-11-07 19:00; se intercaló por la regla 18: 004 a 007 fueron 4 días seguidos de la serie 1) |
-| 045 | Cómo enviar un paquete al exterior (enfoque 2026-11-29: regalo a Estados Unidos para las fiestas; sin de minimis, solo queda la exención de regalo de USD 100 por destinatario y por día) | REGALO A EE. UU.: pasás de 100 y paga todo | Renderizando (para el 2026-12-06 19:00) |
+| 045 | Cómo enviar un paquete al exterior (enfoque 2026-11-29: regalo a Estados Unidos para las fiestas; sin de minimis, solo queda la exención de regalo de USD 100 por destinatario y por día) | REGALO A EE. UU.: pasás de 100 y paga todo | Programado 2026-12-06 19:00 por vidIQ en YouTube, Instagram y TikTok (34,5 s; https://www.youtube.com/watch?v=IzMZ8chuN8Q; pin de Pinterest 19:05 en Metricool) |
 | 046 | Compras en el exterior y franquicia (Uruguay) | IMPUESTO TEMU: comprás 15 y pagás 20 | Programado 2026-11-24 19:00 por vidIQ en YouTube, Instagram y TikTok (39 s; pin de Pinterest 19:05 en Metricool) |
 | 047 | Cómo leer el rastreo de un envío | "En tránsito" hace una semana: qué significa | Pendiente |
 | 048 | Qué no se puede enviar (mercancías prohibidas y peligrosas) | Las baterías que te frenan el paquete | Pendiente |
