@@ -1,0 +1,81 @@
+titulo: "REGALO A EE. UU.: pasás de 100 y paga todo 🎁"
+formato: short
+serie: "Cómo hacerlo"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Para mandar un regalo a Estados Unidos sin pagar impuestos: no pasar de USD 100 por persona y por día, describir cada cosa con su valor (nunca solo 'regalo'), listar nombre, artículos y valor de cada destinatario si la caja es para varios, y no mandar perfume con alcohol."
+  util: 5
+  llamativo: 4
+  gancho: "Mandás un regalo de 120 dólares y paga arancel todo el paquete, no solo los 20 de más."
+  aprendi: "Con la exención de USD 800 suspendida también para el correo (CBP, 24/6/2026), lo único libre es el regalo de hasta USD 100, y se cuenta por destinatario y por día: dos cajas a la misma persona el mismo día se suman. Según FedEx, si un regalo pasa del límite paga todo el envío, describir solo 'gift' no se acepta y el perfume con alcohol queda fuera del régimen de regalo."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): noticia del nicho explicada con fuente oficial y fecha (fin del de minimis de EE. UU.), justo antes de las fiestas, cuando más se mandan regalos; plata que perdés con contraste en los primeros 3 s (120 vs. 20 de más); número concreto en el título; desmentir lo que creés (poner 'regalo' alcanza); objeto visible en el primer cuadro (caja que se cierra). vidIQ sin créditos hasta el 30/11: referencia por WebSearch, sin TubeAlfred."
+escenas:
+  - grande: "REGALO A EE. UU."
+    resaltar: "EE. UU."
+    chico: "Regalo de USD 120: paga todo el paquete, no solo los 20 de más"
+    narracion: "Mandás un regalo de ciento veinte dólares a Estados Unidos y paga arancel todo el paquete, no solo los veinte de más."
+    clip: https://videos.pexels.com/video-files/7464002/7464002-hd_1080_1920_30fps.mp4
+  - grande: "SIN EXENCIÓN DE 800"
+    resaltar: "800"
+    chico: "EE. UU. suspendió la exención de USD 800, también por correo (CBP, 24/6/2026)"
+    narracion: "Estados Unidos suspendió la exención de ochocientos dólares, también para el correo. Lo que sigue libre es el regalo."
+    clip: https://videos.pexels.com/video-files/11642475/11642475-hd_1080_1920_30fps.mp4
+  - grande: "HASTA USD 100"
+    resaltar: "100"
+    chico: "Por destinatario y por día: dos cajas el mismo día se suman (CBP)"
+    narracion: "Hasta cien dólares por persona y por día. Ojo: dos cajas a la misma persona el mismo día se suman."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+  - grande: "NUNCA SOLO REGALO"
+    resaltar: "REGALO"
+    chico: "Detallá cada cosa y su valor · Marcá 'Unsolicited gift'"
+    narracion: "En la factura no pongas solo regalo: para FedEx no alcanza. Detallá cada cosa con su valor."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "UNA CAJA, 3 NOMBRES"
+    resaltar: "3 NOMBRES"
+    chico: "Caja para varios: nombre, artículos y valor de cada destinatario"
+    narracion: "¿Es para tres personas? Listá nombre, artículos y valor de cada una, hasta cien por cabeza."
+    clip: https://videos.pexels.com/video-files/6342204/6342204-hd_720_1280_24fps.mp4
+  - grande: "PERFUME: AFUERA"
+    resaltar: "PERFUME"
+    chico: "Perfume con alcohol, alcohol y tabaco no van como regalo · Seguí Logística en 1 Minuto"
+    narracion: "Y el perfume con alcohol queda afuera del regalo. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/13456113/13456113-hd_720_1280_24fps.mp4
+descripcion: |
+  REGALO A EE. UU.: pasás de 100 y paga todo 🎁
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Duda: cómo mandar un regalo a tu familia en Estados Unidos estas fiestas sin que le cobren impuestos al recibirlo.
+  · Contexto: EE. UU. suspendió la exención de USD 800 (de minimis) para todos los envíos, también los de correo (reglas interinas de CBP publicadas el 24/6/2026). Lo que sigue vigente es la exención de regalos de buena fe (bona fide gift) de hasta USD 100.
+  · Regla 1: hasta USD 100 por destinatario y por día. Dos cajas a la misma persona el mismo día se suman (CBP).
+  · Regla 2: si un regalo pasa del límite, según FedEx paga todo el envío, no solo el excedente.
+  · Regla 3: en la guía y la factura, describí cada artículo con su valor; poner solo "gift" o "regalo" no se acepta (FedEx). Marcá "Unsolicited gift".
+  · Regla 4: caja para varias personas: listá nombre, artículos y valor de cada destinatario.
+  · Error a evitar: perfume con alcohol, alcohol y tabaco no entran como regalo.
+  · Ojo: es de particular a particular (o de empresa a particular sin pago). De empresa a empresa es envío comercial. Consultá a tu correo o courier antes de mandar.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #EnvíosInternacionales #Aduana #RegaloEEUU
+fuentes:
+  - https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other
+  - https://regulations.justia.com/regulations/fedreg/2026/06/24/2026-12669.html
+  - https://public-inspection.federalregister.gov/2026-21600.pdf
+  - https://www.law.cornell.edu/cfr/text/19/145.32
+  - https://cbp.gov/travel/us-citizens/know-before-you-go/shopping-abroad-duty-free-gifts-household-items
+  - https://fedex.com/content/dam/fedex/us-united-states/services/Shipping_Gifts_to_the_US_with_FedEx_2024.pdf
+  - https://www.fedex.com/en-ca/shipping-services/international/regulatory/tips-for-gift-shipments.html
+creditos:
+  - https://www.pexels.com/video/woman-taping-cardboard-box-7464002/
+  - https://www.pexels.com/video/airplane-take-off-11642475/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/woman-putting-clothes-inside-the-box-6342204/
+  - https://www.pexels.com/video/a-man-delivering-a-package-to-a-woman-13456113/
