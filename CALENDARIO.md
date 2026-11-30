@@ -128,7 +128,7 @@ El 037 queda después del 013 para no repetir tema la misma semana.
 | 024 | FIFO y FEFO en un depósito | El orden que evita tirar mercadería | Pendiente |
 | 025 | El costo del picking | La parte más cara del depósito | Pendiente |
 | 026 | Última milla | El tramo más caro del viaje | Pendiente |
-| 058 | Noticia: recargo de temporada alta (PSS) de Maersk de Asia a la costa este de Sudamérica, 5 cambios en 2026 y se cobra el de la fecha de salida del barco | MAERSK PSS: el recargo desde Asia cambió 5 veces | Renderizado, NO publicado (para el 2026-12-07 19:00) |
+| 058 | Noticia: recargo de temporada alta (PSS) de Maersk de Asia a la costa este de Sudamérica, 5 cambios en 2026 y se cobra el de la fecha de salida del barco | MAERSK PSS: el recargo desde Asia cambió 5 veces | Programado 2026-12-07 19:00 por vidIQ en YouTube, Instagram y TikTok (26,7 s; https://www.youtube.com/watch?v=XOu60PrrvUs, post 5560d3e7; pin de Pinterest 19:05 en Metricool) |
 
 Los temas de costos de aduana van por país (Uruguay, Argentina, México), con tasas verificadas en la fuente oficial de cada aduana al momento de producir.
 
