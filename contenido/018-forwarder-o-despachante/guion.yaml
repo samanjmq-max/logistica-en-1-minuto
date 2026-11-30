@@ -1,0 +1,73 @@
+titulo: "FORWARDER NO DESPACHA: tu carga queda en el puerto 📦"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Saber que el forwarder mueve la carga y el despachante (agente de aduana) la declara y la libera, y pedir antes de embarcar la cotización en tres líneas (flete, despacho, impuestos) para que nadie quede sin contratar."
+  util: 5
+  llamativo: 4
+  gancho: "Le pagaste el flete al forwarder, el contenedor llegó y sigue en el puerto pagando por día: nadie lo despachó."
+  aprendi: "En Uruguay el despachante es obligatorio y la ley lo dice por exclusión: solo se puede despachar sin él en envíos expresos de hasta USD 200, muestras exentas de hasta USD 500, equipaje y envíos postales no comerciales (Código Aduanero, art. 15). Y el despachante responde solidariamente con el importador por los tributos y los proventos portuarios (art. 27)."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): plata que perdés con contraste en los primeros 3 s (pagaste el flete y la carga igual queda parada, pagando por día); desmentir lo que creés (que el forwarder se encarga de todo); objeto visible en el primer cuadro (contenedor que se mueve, clip nunca usado para abrir); dato oficial con número concreto (USD 200 y 500). vidIQ sin créditos hasta el 30/11 a la noche: referencia por WebSearch (en el nicho se repite el formato 'agente aduanal vs. forwarder' explicado como tabla; acá se lleva a un problema y una acción)."
+escenas:
+  - grande: "FORWARDER NO DESPACHA"
+    resaltar: "FORWARDER"
+    chico: "Pagaste el flete y el contenedor sigue en el puerto, pagando por día"
+    narracion: "Le pagaste el flete al forwarder, el contenedor llegó… y sigue en el puerto, pagando por día. Nadie lo despachó."
+    clip: https://videos.pexels.com/video-files/11801939/11801939-hd_1080_1920_30fps.mp4
+  - grande: "FORWARDER: MUEVE"
+    resaltar: "MUEVE"
+    chico: "Reserva barco o avión, coordina el viaje y emite el conocimiento de embarque"
+    narracion: "El forwarder mueve la carga: reserva el barco, coordina el viaje y te da el conocimiento de embarque. Despachar es otro servicio."
+    clip: https://videos.pexels.com/video-files/10451891/10451891-hd_720_1280_30fps.mp4
+    desde: 3
+  - grande: "DESPACHANTE: DECLARA"
+    resaltar: "DECLARA"
+    chico: "El agente de aduana clasifica, calcula los impuestos y gestiona la liberación"
+    narracion: "El despachante, o agente de aduana, la declara: la clasifica, calcula los impuestos y gestiona su liberación."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "URUGUAY: OBLIGATORIO"
+    resaltar: "OBLIGATORIO"
+    chico: "Salvo courier hasta USD 200 o muestras exentas hasta USD 500 (Código Aduanero, art. 15)"
+    narracion: "En Uruguay, por ejemplo, el despachante es obligatorio, salvo envíos expresos de hasta doscientos dólares o muestras de hasta quinientos."
+    clip: https://videos.pexels.com/video-files/6100897/6100897-hd_1080_2048_30fps.mp4
+  - grande: "COTIZÁ 3 LÍNEAS"
+    resaltar: "3"
+    chico: "Flete · Despacho · Impuestos — si falta una, preguntá quién la paga · Seguí Logística en 1 Minuto"
+    narracion: "Antes de embarcar, pedí la cotización en tres líneas: flete, despacho e impuestos. Si falta una, preguntá quién la paga. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+descripcion: |
+  FORWARDER NO DESPACHA: tu carga queda en el puerto 📦
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Duda: ¿el forwarder (agente de carga) y el despachante (agente de aduana) hacen lo mismo?
+  · El forwarder mueve la carga: reserva espacio en el barco o el avión, coordina el viaje y emite el conocimiento de embarque.
+  · El despachante declara la mercadería ante la aduana: la clasifica, calcula los tributos y tramita la liberación. Muchos forwarders ofrecen el despacho como servicio aparte: si no figura en la cotización, no está incluido.
+  · Ejemplo de Uruguay (Código Aduanero, Ley 19.276): la intervención del despachante es obligatoria, salvo envíos postales no comerciales, equipaje, envíos expresos de hasta USD 200, muestras exentas de hasta USD 500 en la importación y algunos otros casos (art. 15). El despachante responde solidariamente con el importador por los tributos y los proventos portuarios (art. 27).
+  · En otros países la regla cambia: consultá a la aduana de tu país.
+  · Acción: antes de embarcar, pedí la cotización en tres líneas (flete, despacho e impuestos). Si falta una, preguntá quién la hace y quién la paga.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Aduana #ComercioExterior #Importar
+fuentes:
+  - https://www.impo.com.uy/bases/codigo-aduanero/19276-2014/14
+  - https://www.impo.com.uy/bases/codigo-aduanero/19276-2014/15
+  - https://www.impo.com.uy/bases/codigo-aduanero/19276-2014/27
+  - https://www.msc.com/es/lp/blog/key-terms/2023/freight-forwarder
+  - https://www.icontainers.com/es/transitario-vs-transportista-vs-agente-de-aduanas/
+  - https://www.ups.com/ar/es/supplychain/resources/glossary-term/customs-broker
+creditos:
+  - https://www.pexels.com/video/vehicle-carrying-container-in-warehouse-11801939/
+  - https://www.pexels.com/video/container-ship-being-loaded-10451891/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/a-person-flipping-some-documents-6100897/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
