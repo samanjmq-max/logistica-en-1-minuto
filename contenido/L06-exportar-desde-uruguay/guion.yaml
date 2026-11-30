@@ -1,0 +1,307 @@
+titulo: "EXPORTAR DESDE Uruguay: 7 pasos, los papeles y el certificado de origen que ahora hacés vos 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Hacer su primera exportación desde Uruguay siguiendo 7 pasos en orden (factura de exportación, código NCM y permisos, cotización con Incoterm, TU Exporta o despacho normal, prueba de origen, DUA y canal, cobro y cierre) y elegir entre certificado de origen de una entidad y autocertificación sin perder la preferencia arancelaria."
+  util: 5
+  llamativo: 4
+  gancho: "Tu cliente de Brasil te compra, pero si tu prueba de origen tiene una tachadura o un dato distinto de la factura, paga el arancel como si la mercadería viniera de cualquier país de afuera del Mercosur."
+  aprendi: "Desde el 1/10/2026 el exportador uruguayo puede hacer su propia Declaración de Origen en el ACE 18 (y ACE 2 y ACE 57), en forma optativa y respondiendo por ella con las sanciones de la Ley 19.111; puede ir en la factura, con NCM a 8 dígitos, número y fecha de factura, y sin tachaduras ni enmiendas. Para Argentina y Brasil el certificado de origen digital es obligatorio (papel solo por excepción). En 2024 Uruguay emitió 63.824 certificados de origen, el 63 % para el Mercosur, por USD 4.632 millones (36 % de lo exportado). Y TU Exporta deja exportar hasta USD 2.000 por operación, sin límite de peso ni de operaciones por año, a micro y pequeñas empresas con certificado PYME."
+  referencia: "Mecanismo de la regla 22, sin copiar texto: la fórmula 'guía paso a paso para tu primera exportación' (guías de DHL para pymes y de El Cronista, y la nota '¿por qué más del 80 % de las empresas que quieren exportar fracasan?', que son lo que más aparece esta semana en la búsqueda web; vidIQ sin créditos hasta hoy a las 18:24). Se toma: plata que perdés en los primeros 3 segundos (tu cliente paga arancel por un error en un papel), noticia del nicho con fecha y fuente oficial (autocertificación desde el 1/10/2026), pasos numerados para abrir un gancho nuevo en cada capítulo y un ejemplo con números de Uruguay a Brasil."
+miniatura:
+  arriba: "EXPORTAR DESDE UY"
+  abajo: "7 pasos + origen sin errores"
+escenas:
+  # --- Intro
+  - capitulo: "Un papel que te hace perder la venta"
+    grande: "UNA TACHADURA = PAGA ARANCEL"
+    resaltar: "PAGA ARANCEL"
+    chico: "Prueba de origen Mercosur con un error: tu cliente pierde la preferencia"
+    narracion: "Tu primer cliente en Brasil te compró. Pero si el papel que prueba el origen tiene una tachadura, o un número de factura distinto, tu cliente paga arancel como si la mercadería viniera de afuera del Mercosur. Y la próxima compra se la hace a otro."
+    clip: https://videos.pexels.com/video-files/10416700/10416700-hd_1280_720_50fps.mp4
+  - grande: "DESDE EL 1/10/2026, LO HACÉS VOS"
+    resaltar: "LO HACÉS VOS"
+    chico: "Autocertificación de origen en el Mercosur (ACE 18), optativa"
+    narracion: "Y hay una novedad: desde el primero de octubre de 2026, en el Mercosur, ese papel lo podés hacer vos mismo, sin pasar por una cámara. Es más rápido, pero si te equivocás, respondés vos."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "7 pasos en orden · TU Exporta · certificado o autocertificación · ejemplo a Brasil · 7 errores"
+    narracion: "En este video vas a ver los siete pasos para exportar desde Uruguay por primera vez, en orden. Cuándo podés usar el régimen simplificado TU Exporta, cómo conseguir el certificado de origen o hacer tu propia declaración, un ejemplo real de Montevideo a Porto Alegre, y los siete errores que te hacen perder la venta."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+  # --- Paso 1
+  - capitulo: "Paso 1: la factura de exportación"
+    grande: "PASO 1: LA FACTURA"
+    resaltar: "LA FACTURA"
+    chico: "La factura de exportación es un documento distinto de la factura local"
+    narracion: "Paso uno, antes de vender: la factura. La factura de exportación no es la misma que usás en Uruguay. Si emitís comprobantes electrónicos, tenés que habilitarte para la e-factura de exportación ante la DGI. Si todavía usás papel, pedís una constancia de impresión para facturas de exportación."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "SIN IVA"
+    resaltar: "SIN IVA"
+    chico: "Salvo excepciones, la exportación no está gravada: la factura va sin IVA"
+    narracion: "Y un dato que cambia tu precio: salvo contadas excepciones, la exportación no lleva IVA. La factura va sin IVA. Además, el IVA que pagaste en las compras para fabricar lo que exportás lo podés descontar en tu liquidación. O sea, no es un costo. Hablalo con tu contador antes de poner el precio."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  # --- Paso 2
+  - capitulo: "Paso 2: el código NCM y los permisos"
+    grande: "PASO 2: EL CÓDIGO NCM"
+    resaltar: "NCM"
+    chico: "Nomenclatura Común del Mercosur: la base de todo lo que sigue"
+    narracion: "Paso dos: el código arancelario de tu producto, la NCM, la Nomenclatura Común del Mercosur. Parece un trámite, pero de ese código depende todo lo demás: qué permisos necesitás, qué arancel paga tu cliente y si tu producto califica como originario."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 6
+  - grande: "¿QUÉ PERMISOS PIDE?"
+    resaltar: "PERMISOS"
+    chico: "VUCE: consulta de documentos obligatorios por producto"
+    narracion: "Con el código, entrás a la Ventanilla Única de Comercio Exterior, la VUCE, y consultás qué documentos obligatorios pide tu producto. Un alimento o un producto de origen animal o vegetal puede necesitar un certificado sanitario. Mejor saberlo ahora que con el camión cargado."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "EL CLIENTE TAMBIÉN TIENE REGLAS"
+    resaltar: "EL CLIENTE"
+    chico: "Preguntale al importador qué le pide su aduana para tu producto"
+    narracion: "Y preguntale a tu cliente qué le pide su aduana para ese código. Etiquetas, registros, certificados. Si falta algo, la carga queda trabada allá, no acá."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  # --- Paso 3
+  - capitulo: "Paso 3: la cotización y el Incoterm"
+    grande: "PASO 3: PROFORMA + INCOTERM"
+    resaltar: "INCOTERM"
+    chico: "Mandá una factura proforma, en el idioma del cliente, antes de la definitiva"
+    narracion: "Paso tres: la cotización. Le mandás a tu cliente una factura proforma, en su idioma, con precio, cantidades, plazo de entrega, forma de pago y el Incoterm."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 5
+  - grande: "PRIMERA VEZ: FCA O FOB"
+    resaltar: "FCA O FOB"
+    chico: "Entregás en tu país y el flete internacional lo contrata el comprador"
+    narracion: "Para una primera exportación, lo más seguro suele ser FCA o FOB. Vos entregás la mercadería en Uruguay, y el flete internacional y el seguro los contrata tu cliente. Lo que no conviene es arrancar con DDP, entregando en destino con los impuestos pagos, en un país que no conocés."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+  - grande: "¿Y CÓMO COBRÁS?"
+    resaltar: "COBRÁS"
+    chico: "Con un cliente nuevo: pago anticipado o carta de crédito"
+    narracion: "Y definí cómo cobrás. Con un cliente nuevo, lo prudente es pago anticipado, total o parcial, o una carta de crédito. Mandar la mercadería y esperar a que te paguen es darle crédito a alguien que no conocés."
+    clip: https://videos.pexels.com/video-files/8170593/8170593-hd_1920_1080_25fps.mp4
+  # --- Paso 4
+  - capitulo: "Paso 4: TU Exporta o despacho normal"
+    grande: "PASO 4: ¿POR QUÉ VÍA?"
+    resaltar: "VÍA"
+    chico: "Hasta USD 2.000: régimen simplificado TU Exporta · Más: despacho con despachante"
+    narracion: "Paso cuatro: elegir la vía. Y acá hay una ventaja que mucha gente en Uruguay no conoce. Si vendés poco, podés usar TU Exporta, el régimen simplificado para micro y pequeñas empresas."
+    clip: https://videos.pexels.com/video-files/5696874/5696874-hd_1280_720_30fps.mp4
+  - grande: "TU EXPORTA: HASTA USD 2.000"
+    resaltar: "USD 2.000"
+    chico: "Por operación · sin límite de peso · sin límite de operaciones por año"
+    narracion: "TU Exporta sirve para exportaciones de hasta dos mil dólares por operación. No tiene límite de peso, y no tiene límite de operaciones por año. Ideal para muestras y primeros pedidos."
+    clip: https://videos.pexels.com/video-files/13244608/13244608-hd_1920_1080_24fps.mp4
+  - grande: "REQUISITOS"
+    chico: "Certificado PYME vigente · registro en VUCE · firma electrónica"
+    narracion: "Los requisitos: tener el certificado PYME vigente, estar registrado en la VUCE y tener firma electrónica. Micro empresa es de una a cuatro personas, con ingresos de hasta dos millones de unidades indexadas por año. Pequeña, de cinco a diecinueve personas y hasta diez millones."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+    desde: 4
+  - grande: "TODO EN LÍNEA"
+    resaltar: "EN LÍNEA"
+    chico: "Declaración en VUCE · el despachante clasifica en 24 h · el transportista cierra"
+    narracion: "Y se hace todo en línea. Vos preparás la declaración en la VUCE, un despachante clasifica el producto en veinticuatro horas, la firmás, entregás el paquete al transportista o al correo, y él pide la liberación y cierra la declaración."
+    clip: https://videos.pexels.com/video-files/4292301/4292301-hd_1280_720_50fps.mp4
+  - grande: "CUÁNTO CUESTA"
+    chico: "USD 10 + IVA la clasificación · tasa de escáner 85 UI · timbre · guía · flete"
+    narracion: "¿Cuánto cuesta? Diez dólares más IVA por la clasificación, una tasa de escáner de ochenta y cinco unidades indexadas, un timbre profesional, la guía y el flete. Para un pedido chico, mucho más barato que un despacho completo."
+    clip: https://videos.pexels.com/video-files/4102389/4102389-hd_1920_1080_30fps.mp4
+  - grande: "MÁS DE USD 2.000: DESPACHO NORMAL"
+    resaltar: "DESPACHO NORMAL"
+    chico: "El DUA de exportación lo presenta el despachante de aduana, como declarante"
+    narracion: "Si la venta pasa de dos mil dólares, o mandás un contenedor, vas por el despacho normal. Ahí el DUA de exportación lo presenta un despachante de aduana como declarante. Elegilo antes de cerrar la venta."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 4
+  # --- Suscripción + Paso 5
+  - capitulo: "Paso 5: el certificado de origen"
+    grande: "AHORA, LO QUE MÁS PLATA VALE"
+    resaltar: "MÁS PLATA"
+    chico: "El origen decide si tu cliente paga arancel o no"
+    narracion: "Hasta acá, cómo vender y por dónde sale. Ahora viene lo que más plata vale: el origen, la novedad de la autocertificación y los siete errores que hacen perder la venta. Si esto te sirve, suscribite a Logística en 1 Minuto. Cada semana, una guía como esta."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 6
+  - grande: "PASO 5: PROBAR EL ORIGEN"
+    resaltar: "ORIGEN"
+    chico: "Sin prueba de origen, no hay preferencia arancelaria del acuerdo"
+    narracion: "Paso cinco: probar el origen. Uruguay tiene acuerdos comerciales con el Mercosur, México, Chile, Colombia y otros. Gracias a esos acuerdos tu cliente puede pagar menos arancel, o nada. Pero solo si demostrás que tu producto es uruguayo según las reglas del acuerdo."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 5
+  - grande: "63.824 CERTIFICADOS EN 2024"
+    resaltar: "63.824"
+    chico: "USD 4.632 millones · 36 % de lo exportado · el 63 % fue al Mercosur (ACE 18)"
+    narracion: "En 2024, Uruguay emitió sesenta y tres mil ochocientos veinticuatro certificados de origen, por más de cuatro mil seiscientos millones de dólares. Más de un tercio de todo lo exportado. Y casi dos de cada tres certificados fueron para el Mercosur."
+    clip: https://videos.pexels.com/video-files/3817901/3817901-hd_1280_720_30fps.mp4
+  - grande: "¿QUIÉN LO EMITE?"
+    chico: "Cámara de Industrias · Cámara Mercantil · Cámara de Comercio y Servicios · Unión de Exportadores · DNI-MIEM"
+    narracion: "El certificado lo emiten entidades habilitadas por decreto: la Cámara de Industrias, la Cámara Mercantil de Productos del País, la Cámara Nacional de Comercio y Servicios, la Unión de Exportadores, y para el sector automotriz, la Dirección Nacional de Industrias. La entidad revisa que cumplas antes de firmarlo."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 3
+  - grande: "A BRASIL Y ARGENTINA: DIGITAL"
+    resaltar: "DIGITAL"
+    chico: "Certificado de origen digital obligatorio (papel solo por excepción) · Paraguay también"
+    narracion: "Y ojo con el formato. Para exportar a Argentina y a Brasil, el certificado de origen digital es obligatorio, y el papel queda solo para excepciones. Para Paraguay también es obligatorio en las exportaciones uruguayas. Con Chile, México y Colombia, el digital es opcional."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 9
+  # --- Autocertificación
+  - capitulo: "La novedad: la autocertificación"
+    grande: "AUTOCERTIFICACIÓN"
+    resaltar: "AUTO"
+    chico: "Desde el 1/10/2026 · ACE 18, ACE 2 y ACE 57 · optativa"
+    narracion: "Ahora, la novedad. Desde el primero de octubre de 2026, en el acuerdo del Mercosur, el ACE dieciocho, y en los acuerdos automotrices con Brasil y Argentina, podés optar por la autocertificación. En vez de pedir el certificado a una entidad, vos firmás una Declaración de Origen."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "PUEDE IR EN LA FACTURA"
+    resaltar: "EN LA FACTURA"
+    chico: "En la factura, el remito, el contrato o cualquier documento con la información mínima"
+    narracion: "La declaración puede ir en la factura comercial, en el remito, en el contrato, o en cualquier documento que tenga la información mínima."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 2
+  - grande: "LO QUE TIENE QUE DECIR"
+    chico: "Exportador · productor · descripción · NCM a 8 dígitos · número y fecha de factura · firma"
+    narracion: "¿Qué tiene que decir? Los datos del exportador y del productor, la descripción del producto con su código NCM a ocho dígitos, el número y la fecha de la factura, y tu firma con aclaración y fecha. Y la frase de que el producto califica como originario según el régimen de origen del Mercosur."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 9
+  - grande: "SIN TACHADURAS NI ENMIENDAS"
+    resaltar: "SIN TACHADURAS"
+    chico: "Y el código NCM tiene que ser el vigente al emitirla"
+    narracion: "Dos reglas que no perdonan. No puede tener tachaduras, correcciones ni enmiendas. Y el código NCM tiene que ser el vigente al día de emitirla. Si la aduana del otro lado ve un error, tu cliente puede perder la preferencia."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "¿CUÁL TE CONVIENE?"
+    chico: "Entidad: alguien revisa antes · Autocertificación: más rápida, pero respondés vos (Ley 19.111)"
+    narracion: "¿Cuál te conviene? Con la entidad, alguien revisa que cumplas antes de firmar. Con la autocertificación, sos más rápido, pero la responsabilidad es toda tuya, y el régimen de sanciones de la ley diecinueve mil ciento once ahora la incluye. Tenés que poder probar el origen y guardar los papeles. Mi consejo: la primera vez, con la entidad."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+    desde: 4
+  # --- Pasos 6 y 7
+  - capitulo: "Pasos 6 y 7: el DUA, el canal y el cierre"
+    grande: "PASO 6: EL DUA Y EL CANAL"
+    resaltar: "EL CANAL"
+    chico: "Se numera el DUA · el sistema LUCIA asigna canal verde o rojo"
+    narracion: "Paso seis: el despacho. Con los documentos listos, se numera el DUA de exportación, y cuando la mercadería está disponible se pide el canal. El sistema de la aduana asigna canal verde, que libera en forma automática, o rojo, con verificación de un funcionario."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+  - grande: "EL ORIGEN VA EN EL DUA"
+    resaltar: "EN EL DUA"
+    chico: "El certificado de origen se declara por ítem en el DUA"
+    narracion: "Un detalle: el certificado de origen se declara en el DUA, ítem por ítem. Por eso la prueba de origen tiene que estar lista antes de despachar, no después."
+    clip: https://videos.pexels.com/video-files/6194507/6194507-hd_1920_1080_30fps.mp4
+  - grande: "PASO 7: COBRAR Y CERRAR"
+    resaltar: "CERRAR"
+    chico: "Documentos al cliente · cobro · archivo de la documentación"
+    narracion: "Paso siete: cerrar. Le mandás a tu cliente la factura, la lista de empaque, el documento de transporte y la prueba de origen. Cobrás según lo pactado. Y guardás todo: el DUA digital queda archivado diez años, y si autocertificaste, te pueden pedir que pruebes el origen."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  # --- Ejemplo
+  - capitulo: "Ejemplo: de Montevideo a Porto Alegre"
+    grande: "EJEMPLO: PIEZAS DE METAL A BRASIL"
+    resaltar: "A BRASIL"
+    chico: "Un taller de Montevideo, un cliente nuevo en Porto Alegre"
+    narracion: "Vamos con un ejemplo. Un taller de Montevideo fabrica piezas de metal, y un distribuidor de Porto Alegre le pide primero muestras, y después un pedido grande."
+    clip: https://videos.pexels.com/video-files/10416700/10416700-hd_1280_720_50fps.mp4
+    desde: 5
+  - grande: "MUESTRAS: USD 1.800 POR TU EXPORTA"
+    resaltar: "USD 1.800"
+    chico: "Menos de USD 2.000 · clasificación USD 10 + IVA · escáner 85 UI · flete"
+    narracion: "Las muestras valen mil ochocientos dólares. Como no pasa de dos mil, va por TU Exporta: el taller tiene certificado PYME, carga la declaración en la VUCE, paga la clasificación y la tasa de escáner, y lo manda con un transportista. Factura sin IVA."
+    clip: https://videos.pexels.com/video-files/4292301/4292301-hd_1280_720_50fps.mp4
+    desde: 3
+  - grande: "PEDIDO: USD 40.000 EN CAMIÓN"
+    resaltar: "USD 40.000"
+    chico: "FCA Montevideo · pago anticipado parcial · despachante · DUA"
+    narracion: "Las muestras gustan, y llega el pedido de cuarenta mil dólares, en camión. Ya no entra en TU Exporta, así que va con despachante y DUA. Se pacta FCA Montevideo, con una parte de pago anticipado, y el transporte lo contrata el cliente."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+  - grande: "ORIGEN: DIGITAL O DECLARACIÓN"
+    resaltar: "ORIGEN"
+    chico: "A Brasil: certificado de origen digital de una entidad, o Declaración de Origen propia"
+    narracion: "Y el origen: como va a Brasil, el taller pide el certificado digital a una entidad habilitada, o desde octubre hace su propia Declaración de Origen en la factura. Con la NCM correcta, el número y la fecha de la factura exactos, y sin una sola corrección."
+    clip: https://videos.pexels.com/video-files/7183495/7183495-hd_2048_1080_24fps.mp4
+  # --- Errores
+  - capitulo: "Los 7 errores que te hacen perder la venta"
+    grande: "ERRORES 1 Y 2"
+    chico: "1. Facturar con IVA · 2. Arrancar sin saber la NCM"
+    narracion: "Y ahora, los siete errores que más cuestan. Uno: facturar con IVA, y quedar caro contra la competencia. Dos: arrancar sin saber el código NCM. Con el código mal, los permisos, el arancel de tu cliente y el origen salen mal."
+    clip: https://videos.pexels.com/video-files/19896989/19896989-hd_1280_720_25fps.mp4
+  - grande: "ERRORES 3 Y 4"
+    chico: "3. No pedir los requisitos del país de destino · 4. Vender DDP la primera vez"
+    narracion: "Tres: no preguntarle a tu cliente qué le pide su aduana. La carga queda trabada en destino. Cuatro: vender DDP la primera vez, y descubrir tarde que te toca pagar impuestos y trámites en un país que no conocés."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+  - grande: "ERRORES 5 Y 6"
+    chico: "5. Prueba de origen distinta de la factura · 6. Papel a Brasil o Argentina"
+    narracion: "Cinco: una prueba de origen con un dato distinto de la factura, o con una tachadura. Tu cliente puede perder la preferencia. Seis: mandar a Brasil o a Argentina un certificado en papel, cuando ahí el digital es obligatorio salvo excepciones."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 12
+  - grande: "ERROR 7: AUTOCERTIFICAR SIN PRUEBAS"
+    resaltar: "SIN PRUEBAS"
+    chico: "Si no podés demostrar el origen, respondés vos"
+    narracion: "Y siete, el nuevo: autocertificar sin poder demostrarlo. Si te piden que pruebes que el producto es originario y no tenés los papeles de tus insumos y tu proceso, la responsabilidad es tuya."
+    clip: https://videos.pexels.com/video-files/5738746/5738746-hd_1280_720_30fps.mp4
+  # --- Cierre
+  - capitulo: "Resumen"
+    grande: "7 PASOS"
+    chico: "Factura · NCM y permisos · proforma e Incoterm · vía · origen · DUA · cierre"
+    narracion: "Resumen: factura de exportación, código y permisos, proforma con Incoterm, la vía, el origen, el DUA, y el cierre. Para comparar costos y cotizaciones, en la descripción tenés una guía con una planilla. Y suscribite, que el próximo video también te ahorra plata."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 10
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Tu primer cliente de Brasil te compra, pero si la prueba de origen tiene una tachadura o un dato distinto de la factura, puede perder la preferencia arancelaria. En este video: los 7 pasos para exportar desde Uruguay por primera vez, cuándo usar TU Exporta (hasta USD 2.000), cómo conseguir el certificado de origen o hacer tu propia Declaración de Origen (autocertificación, desde el 1/10/2026), un ejemplo de Montevideo a Porto Alegre y los 7 errores que te hacen perder la venta.
+
+  Datos clave:
+  · Factura de exportación: es distinta de la factura local (e-factura de exportación o constancia de impresión de la DGI). Salvo contadas excepciones, la exportación no está gravada por IVA, y el IVA de las compras asociadas se descuenta en la liquidación (Uruguay XXI).
+  · TU Exporta: micro y pequeñas empresas con certificado PYME vigente, registro en VUCE y firma electrónica. Hasta USD 2.000 por exportación, sin límite de peso ni de operaciones por año. Costos: USD 10 + IVA por la clasificación, tasa de escáner de 85 UI, timbre, guía de tránsito y flete.
+  · Entidades habilitadas para emitir certificados de origen (Decreto 182/016): Cámara de Industrias del Uruguay, Cámara Mercantil de Productos del País, Cámara Nacional de Comercio y Servicios, Unión de Exportadores del Uruguay y Dirección Nacional de Industrias (MIEM).
+  · Certificado de origen digital: obligatorio para exportar a Argentina y Brasil (papel solo por excepción) y para las exportaciones de Uruguay a Paraguay; opcional con Chile, México y Colombia (MEF).
+  · Autocertificación: desde el 1/10/2026, optativa, en el ACE 18 (Mercosur), ACE 2 y ACE 57. El régimen de sanciones de la Ley 19.111 se ajustó para incluirla. La Declaración de Origen puede ir en la factura, el remito o el contrato, con exportador, productor, descripción, NCM a 8 dígitos, número y fecha de factura y firma; sin tachaduras, correcciones ni enmiendas.
+  · En 2024 Uruguay emitió 63.824 certificados de origen preferenciales, por USD 4.632 millones (36 % de las exportaciones); el ACE 18 fue el 63 % de los certificados (MEF).
+  · Despacho normal: el DUA de exportación lo presenta el despachante (declarante); el sistema LUCIA asigna canal verde o rojo; el certificado de origen se declara por ítem en el DUA; la documentación se archiva 10 años (DNA).
+
+  El ejemplo (taller de Montevideo, cliente de Porto Alegre) es ilustrativo: los montos son supuestos, las reglas son las publicadas. Las normas cambian: confirmá tu caso con tu despachante, tu contador o Uruguay XXI antes de exportar.
+
+  Fuentes: Uruguay XXI (TU Exporta y temas tributarios de la exportación), preguntas frecuentes de TU Exporta, Ministerio de Economía y Finanzas (autocertificación, certificación de origen digital e informe de certificados de origen 2023-2024), Decreto 182/016 (IMPO), Apéndices V y VI del Régimen de Origen del Mercosur y procedimiento DUA Digital de exportación de la Dirección Nacional de Aduanas.
+
+  Imágenes de stock (Pexels), con los autores de los clips enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  #Exportar #ComercioExterior #Uruguay #Mercosur
+fuentes:
+  - https://tuexportas.gub.uy/faq.html
+  - https://www.uruguayxxi.gub.uy/es/noticias/articulo/tu-exporta-simplifica-el-proceso-de-exportacion-para-las-micro-y-pequenas-empresas/
+  - https://www.gub.uy/presidencia/comunicacion/noticias/micro-pequenas-empresas-cuentan-nuevo-regimen-simplifica-exportaciones
+  - https://www.uruguayxxi.gub.uy/uploads/estatico/TUEXvFinal%20-%20CapacitacionesOperativa.pdf
+  - https://www.uruguayxxi.gub.uy/uploads/rutarecurso/e8e88e2e66a110bc5fd8b0a16e76320d63f39ced.pdf
+  - https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/desde-1-octubre-se-podra-optar-autocertificacion-origen-amparo-del-ace18-ace2
+  - https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/autocertificacion-origen
+  - https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/certificacion-origen-digital
+  - https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-10/Meta%202%20-Informe%20-%20Certificados%20de%20Origen%20emitidos%20-%20%28versi%C3%B3n%20no%20confidencial%29.pdf
+  - https://impo.com.uy/bases/decretos/182-2016/1
+  - https://aduanas.gub.uy/innovaportal/file/27373/1/apendice-v-y-vi-info-minima-do-e-instructivo.pdf
+  - https://www.aduanas.gub.uy/innovaportal/file/12331/1/procedimiento_expo_od_96-2012_.pdf
+  - https://www.gub.uy/ministerio-economia-finanzas/regimen-origen-del-mercosur-ace-18
+  - https://www.pymenoticias.com/post/uruguay-autocertificacion-origen-exportadores-mercosur
+  - https://www.cronista.com/columnistas/no-todo-es-tipo-de-cambio-por-que-mas-del-80-de-las-empresas-que-quieren-exportar-fracasan
+  - https://www.dhl.com/discover/es-es/pymes/crecimiento-pymes/como-exportar-internacionalmente-paso-tu-pyme-cruce-fronteras
+creditos:
+  - https://www.pexels.com/video/production-line-machine-part-10416700/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/group-of-people-shaking-hands-8170593/
+  - https://www.pexels.com/video/people-unloading-the-cargo-on-the-airplane-5696874/
+  - https://www.pexels.com/video/driving-vehicle-on-airport-tarmac-13244608/
+  - https://www.pexels.com/video/a-man-dragging-a-pallet-cart-4292301/
+  - https://www.pexels.com/video/a-shot-of-the-airport-from-a-moving-vehicle-4102389/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/commercial-trucks-lining-up-on-a-weighing-scale-for-crops-valuation-3817901/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
+  - https://www.pexels.com/video/forklift-in-a-warehouse-6194507/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/
+  - https://www.pexels.com/video/aerial-shot-of-a-highway-7183495/
+  - https://www.pexels.com/video/deposito-19896989/
+  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
+  - https://www.pexels.com/video/machine-picking-products-from-shelf-5738746/
