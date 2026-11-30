@@ -1,0 +1,67 @@
+titulo: "MAERSK PSS: el recargo desde Asia cambió 5 veces 📈"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de reservar un contenedor desde Asia, pedir que la cotización muestre el recargo de temporada alta (PSS) y con qué fecha de salida del barco se calcula, porque cambia varias veces por año y se cobra el vigente a esa fecha, no el del día en que pediste precio."
+  util: 5
+  llamativo: 4
+  gancho: "Contenedor de 40 desde Asia: en junio el recargo de temporada alta era 2.000 dólares; hoy es 1.000."
+  aprendi: "El 'recargo de temporada alta' de Maersk de Asia a Brasil, Argentina, Uruguay y Paraguay estuvo vigente casi todo 2026 y cambió 5 veces para un 40 pies (500, 250, se suspendió, 1.000, 2.000 y 1.000 desde el 9/11). Y en las reservas que no son spot se aplica el de la fecha de salida programada del primer barco al confirmar la reserva (Price Calculation Date), no el de la fecha de la cotización."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): noticia del nicho con fuente oficial y fecha (aviso de Maersk del 2/11, vigente desde el 9/11) y nombre propio en las dos primeras palabras del título (como TEMU u ORMUZ, que fueron los más vistos de la semana 23-29/11); plata con contraste en los primeros 3 s (2.000 vs. 1.000); el número prometido en la segunda escena (regla 5, revisión 2026-11-30); objeto visible en el primer cuadro (contenedor que se mueve, clip nunca usado para abrir). vidIQ sin créditos hasta el 30/11 a la noche: referencia por WebSearch."
+escenas:
+  - grande: "MAERSK PSS"
+    resaltar: "PSS"
+    chico: "Recargo de temporada alta · contenedor de 40 desde Asia: junio USD 2.000, hoy USD 1.000"
+    narracion: "Contenedor de cuarenta desde Asia: en junio, el recargo de temporada alta de Maersk era dos mil dólares. Hoy es mil."
+    clip: https://videos.pexels.com/video-files/11801939/11801939-hd_1080_1920_30fps.mp4
+  - grande: "5 CAMBIOS EN 2026"
+    resaltar: "5"
+    chico: "40 pies: 500 → 250 → 0 → 1.000 → 2.000 → 1.000 (desde el 9/11) · Asia a Brasil, Argentina, Uruguay y Paraguay"
+    narracion: "Cambió cinco veces en el año: quinientos, doscientos cincuenta, nada, mil, dos mil y, desde el nueve de noviembre, mil."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - grande: "FECHA DEL BARCO"
+    resaltar: "BARCO"
+    chico: "Reserva no spot: se aplica el de la salida programada del primer barco (Maersk, Price Calculation Date)"
+    narracion: "Y en una reserva que no es spot, no pagás el del día en que pediste precio: pagás el de la salida programada del barco."
+    clip: https://videos.pexels.com/video-files/10451891/10451891-hd_720_1280_30fps.mp4
+    desde: 3
+  - grande: "PEDILO POR ESCRITO"
+    resaltar: "ESCRITO"
+    chico: "Cotización con el PSS y la fecha de salida con la que se calcula · Seguí Logística en 1 Minuto"
+    narracion: "Antes de reservar, pedí que la cotización diga el recargo y con qué fecha de salida se calcula. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+descripcion: |
+  MAERSK PSS: el recargo desde Asia cambió 5 veces 📈
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Noticia: Maersk bajó desde el 9 de noviembre de 2026 su recargo de temporada alta (PSS, Peak Season Surcharge) de Asia a la costa este de Sudamérica (Brasil, Argentina, Uruguay y Paraguay): USD 500 por contenedor de 20 y USD 1.000 por uno de 40 (aviso del 2/11/2026).
+  · En 2026, para un 40 pies, ese recargo fue USD 500 (19/3), USD 250 (25/3), se suspendió (31/3), USD 1.000 (21/5), USD 2.000 (4/6, renovado el 20/8) y USD 1.000 (9/11). Fuente: avisos de Maersk.
+  · Qué fecha cuenta: en las reservas que no son spot, Maersk aplica el recargo vigente en la fecha de salida programada del primer barco al confirmar la reserva (Price Calculation Date), no el de la fecha en que pediste precio.
+  · Acción: antes de reservar, pedí que la cotización muestre el PSS por separado y la fecha de salida con la que se calcula. Si el barco sale después de un cambio, el recargo cambia.
+  · Otras navieras tienen sus propios recargos y fechas: revisá los avisos de la tuya.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #FleteMaritimo #Importar #ComercioExterior
+fuentes:
+  - https://www.maersk.com/news/articles/2026/11/02/far-east-asia-to-east-coast-south-america-pss-decrease
+  - https://www.maersk.com/news/articles/2026/08/04/pss-increase-far-east-asia-to-east-coast-south-america
+  - https://www.maersk.com/news/articles/2026/05/20/pss-far-east-asia-to-east-coast-south-america
+  - https://www.maersk.com/news/articles/2026/05/06/pss-far-east-to-ecsa-x4fs
+  - https://www.maersk.com/news/articles/2026/03/24/pss-expiry-far-east-asia-east-coast-south-america-x4fs
+  - https://www.maersk.com/news/articles/2026/03/18/pss-far-east-asia-east-coast-south-america
+  - https://www.maersk.com/news/articles/2026/03/04/peak-season-surcharge-far-east-to-east-coast-south-america
+creditos:
+  - https://www.pexels.com/video/vehicle-carrying-container-in-warehouse-11801939/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/container-ship-being-loaded-10451891/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/

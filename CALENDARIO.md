@@ -65,7 +65,7 @@ Autocrítica de los primeros videos (2026-11-03), con esta regla: 003 (dígito d
 
 Datos de la semana 23–29/11: los dos temas de noticia fueron los mejores. 046 IMPUESTO TEMU fue el Short más visto en YouTube (104 vistas, contra 18 a 71 del resto) y en TikTok (158); 057 RECARGO ORMUZ fue el más visto en Instagram (126, contra 4 a 19 del resto). La semana anterior, el más visto en YouTube fue el 014 VGM (368). Son pocos videos: es una tendencia, no una prueba. Esta semana se ponen **2 noticias del nicho** (regla 22: con fuente oficial y fecha, un nombre propio en las dos primeras palabras del título, como TEMU u ORMUZ) y se intercala con temas de fin de año (envíos y paquetes). Todo con el ritmo nuevo de la regla 5 (25 a 30 s, el dato en la segunda escena).
 
-1. 7/12: **noticia del nicho** (serie 1). Buscar en la semana un cambio con fecha que le cueste plata a quien importa, exporta o compra afuera (recargos de las navieras para diciembre y enero, Mar Rojo o Panamá con datos de 2026, cambios de aduana en Uruguay, Argentina o México). Si no hay ninguna con fuente oficial, va el 022 MAR ROJO actualizado.
+1. 7/12: **noticia del nicho** (serie 1). **[hecho: 058 MAERSK PSS, aviso de Maersk del 2/11 (vigente desde el 9/11); apertura 11801939, nunca usada para abrir]** Buscar en la semana un cambio con fecha que le cueste plata a quien importa, exporta o compra afuera (recargos de las navieras para diciembre y enero, Mar Rojo o Panamá con datos de 2026, cambios de aduana en Uruguay, Argentina o México). Si no hay ninguna con fuente oficial, va el 022 MAR ROJO actualizado.
 2. 8/12: 048 QUÉ NO SE PUEDE ENVIAR (serie 3): las baterías de litio y el perfume que frenan el paquete en fiestas. Sin repetir el 016 (aquel era carga en contenedor; este es un paquete por courier o correo).
 3. 9/12: 038 QUIEBRE DE STOCK (serie 2): tenés de todo, menos lo que se vende.
 4. 10/12: **noticia del nicho** (serie 1 o 3), con el mismo criterio que el 7/12 y sin repetir el tema.
@@ -119,7 +119,7 @@ El 037 queda después del 013 para no repetir tema la misma semana.
 | 015 | Trincaje de contenedores (enfoque: si cargás vos, el seguro no cubre la mala estiba; cuentas del CTU Code) | TRINCAJE CASERO: llegó roto y el seguro no paga | Publicado (2026-11-29 19:00 por vidIQ en YouTube, Instagram y TikTok; 32 s; pin de Pinterest 19:05 en Metricool) |
 | 016 | Mercancías peligrosas: clases IMO (enfoque: carga mal declarada y la sección 14 de la SDS) | CARGA PELIGROSA: era perfume y pagás 5.000 | Publicado (2026-11-28 19:00 por vidIQ en YouTube, Instagram y TikTok; 35 s; pin de Pinterest 19:05 en Metricool) |
 | 017 | Cadena de frío (enfoque: el reefer mantiene, no enfría; preenfriar y °C vs °F) | CONTENEDOR REFRIGERADO: no enfría tu carga | Programado 2026-12-03 19:00 por vidIQ en YouTube, Instagram y TikTok (34 s; https://www.youtube.com/watch?v=t8LxW63aMio; pin de Pinterest 19:05 en Metricool) |
-| 018 | Despachante de aduana y forwarder (enfoque: el forwarder mueve, el despachante declara; en Uruguay es obligatorio salvo courier hasta USD 200 y muestras hasta USD 500; cotizar en 3 líneas) | FORWARDER NO DESPACHA: tu carga queda en el puerto | Renderizado, NO publicado (para el 2026-12-07 19:00) |
+| 018 | Despachante de aduana y forwarder (enfoque: el forwarder mueve, el despachante declara; en Uruguay es obligatorio salvo courier hasta USD 200 y muestras hasta USD 500; cotizar en 3 líneas) | FORWARDER NO DESPACHA: tu carga queda en el puerto | Guion listo para el 13/12 (renderizado el 30/11 por error antes del resumen; NO programar todavía). Antes de programar: rehacerlo al ritmo nuevo de la regla 5 (90 palabras, el dato en la escena 2) y cambiar la apertura, porque 11801939 pasó a abrir el 058 |
 | 019 | Zona franca (caso Uruguay) | Comprar, guardar y no pagar impuestos todavía | Pendiente |
 | 020 | Canal de Panamá y la sequía | Cuando falta agua, el comercio frena | Pendiente |
 | 021 | El Ever Given en el canal de Suez | Un barco trabado frenó al mundo | Pendiente |
@@ -128,6 +128,7 @@ El 037 queda después del 013 para no repetir tema la misma semana.
 | 024 | FIFO y FEFO en un depósito | El orden que evita tirar mercadería | Pendiente |
 | 025 | El costo del picking | La parte más cara del depósito | Pendiente |
 | 026 | Última milla | El tramo más caro del viaje | Pendiente |
+| 058 | Noticia: recargo de temporada alta (PSS) de Maersk de Asia a la costa este de Sudamérica, 5 cambios en 2026 y se cobra el de la fecha de salida del barco | MAERSK PSS: el recargo desde Asia cambió 5 veces | Renderizado, NO publicado (para el 2026-12-07 19:00) |
 
 Los temas de costos de aduana van por país (Uruguay, Argentina, México), con tasas verificadas en la fuente oficial de cada aduana al momento de producir.
 
