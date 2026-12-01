@@ -1,0 +1,70 @@
+titulo: "BATERÍA SUELTA: tu paquete no sale del correo 🔋"
+formato: short
+serie: "Cómo hacerlo"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de mandar un regalo por correo internacional: la batería de litio va instalada en el aparato (nada de baterías de repuesto sueltas ni al lado del equipo), hasta 4 pilas o 2 baterías por envío, y nada de perfume, aerosoles ni esmalte de uñas."
+  util: 5
+  llamativo: 4
+  gancho: "Mandás un celular de regalo con la batería de repuesto en la caja, y el correo internacional no te lo acepta."
+  aprendi: "Para la Unión Postal Universal no alcanza con que la batería viaje 'con' el equipo: si va suelta o simplemente incluida al lado del aparato, no se acepta en el correo internacional; tiene que estar instalada, y aun así hay tope de 4 pilas o 2 baterías por envío. Y el perfume está prohibido en el correo internacional por inflamable, igual que el esmalte de uñas y el quitaesmalte."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): desmentir lo que creés ('si va con el equipo, pasa'); tema de temporada (envíos de regalos de fin de año, cuando más se manda); objeto visible en el primer cuadro (celular que sale de su caja, clip nunca usado para abrir); la regla prometida en la segunda escena (regla 5, revisión 2026-11-30); cierre con una lista de chequeo aplicable antes de cerrar la caja. Referencia por WebSearch; los créditos de vidIQ se usaron en clips (4 búsquedas) y quedan los 5 del reporte semanal."
+escenas:
+  - grande: "BATERÍA SUELTA"
+    resaltar: "SUELTA"
+    chico: "Celular de regalo + batería de repuesto en la caja: el correo internacional no lo acepta"
+    narracion: "Mandás un celular de regalo con la batería de repuesto en la caja, y el correo internacional no te lo acepta."
+    clip: https://videos.pexels.com/video-files/7191511/7191511-hd_1080_1920_25fps.mp4
+  - grande: "SOLO INSTALADA"
+    resaltar: "INSTALADA"
+    chico: "Unión Postal Universal: batería de litio suelta o al lado del equipo, no se acepta"
+    narracion: "La regla de la Unión Postal Universal: la batería de litio va instalada en el aparato. Suelta, o al lado, no."
+    clip: https://videos.pexels.com/video-files/6342199/6342199-hd_1080_1920_24fps.mp4
+  - grande: "4 PILAS O 2 BATERÍAS"
+    resaltar: "4"
+    chico: "Aun instaladas: máximo 4 pilas o 2 baterías de litio por envío (UPU)"
+    narracion: "Y aun instaladas, hasta cuatro pilas o dos baterías por envío."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+  - grande: "PERFUME: NO VA"
+    resaltar: "PERFUME"
+    chico: "Inflamable: prohibido en el correo internacional, igual que aerosoles y esmalte de uñas (UPU)"
+    narracion: "El perfume tampoco va: es inflamable. Ni aerosoles, ni esmalte de uñas."
+    clip: https://videos.pexels.com/video-files/8453909/8453909-hd_1080_2048_25fps.mp4
+  - grande: "ANTES DE CERRAR"
+    resaltar: "CERRAR"
+    chico: "Batería adentro del aparato, sin repuestos ni perfume · Seguí Logística en 1 Minuto"
+    narracion: "Antes de cerrar la caja: batería adentro del aparato, sin repuestos ni perfume. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7464002/7464002-hd_1080_1920_30fps.mp4
+descripcion: |
+  BATERÍA SUELTA: tu paquete no sale del correo 🔋
+
+  Duda: qué no se puede mandar en un paquete por correo internacional estas fiestas.
+  · Baterías de litio: para la Unión Postal Universal (UPU) tienen que ir instaladas en el aparato. Sueltas, de repuesto o simplemente incluidas al lado del equipo, no se aceptan en el correo internacional.
+  · Aun instaladas: máximo 4 pilas o 2 baterías por envío. Nada de baterías usadas, dañadas o retiradas del mercado (USPS, Publicación 52).
+  · Perfume: es inflamable y está prohibido en el correo internacional (UPU). Tampoco van aerosoles, esmalte y quitaesmalte de uñas, fósforos ni encendedores.
+  · Antes de cerrar la caja: batería adentro del aparato, sin repuestos, sin perfume ni aerosoles.
+  · Ojo: el país de destino también tiene que aceptarlas y cada correo o courier tiene sus propias reglas. Por courier, algunos de estos productos pueden viajar con un servicio especial de mercancías peligrosas: consultá antes de mandar.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #EnvíosInternacionales #BateríasDeLitio #Correo
+fuentes:
+  - https://www.upu.int/getmedia/65a592ba-54b9-4dd9-ac18-c8add2569684/UPU_Guide_es_web.pdf
+  - https://www.upu.int/UPU/media/upu/files/UPU/outreachAndCampaigns/Dangerous%20Goods%20Campaign/UPU_Flyer_es_web.pdf
+  - https://pe.usps.com/text/Pub52/pub52c6_005.htm
+  - https://pe.usps.com/text/pub52/pub52apxc_033.htm
+creditos:
+  - https://www.pexels.com/video/woman-unboxing-new-phone-7191511/
+  - https://www.pexels.com/video/woman-packing-a-cardboard-box-6342199/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
+  - https://www.pexels.com/video/a-beautiful-woman-touching-a-perfume-bottle-8453909/
+  - https://www.pexels.com/video/woman-taping-cardboard-box-7464002/
