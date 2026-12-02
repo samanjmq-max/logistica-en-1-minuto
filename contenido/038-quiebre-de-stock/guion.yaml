@@ -1,0 +1,66 @@
+titulo: "QUIEBRE DE STOCK: 4 de cada 10 se van 🛒"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Calcular su punto de pedido (venta diaria × días que tarda el proveedor + un stock de seguridad) y pedir cuando el stock llega a ese número, para no quedarse sin lo que más vende."
+  util: 5
+  llamativo: 4
+  gancho: "Se te acabó lo que más vendés, y el cliente no te espera: 4 de cada 10 se van."
+  aprendi: "Cuando falta un producto, el 31 % de los clientes compra en otra tienda y el 9 % no compra nada (71.000 consumidores en 29 países). Y lo que más me sorprendió: casi la mitad de los quiebres (47 %) no es culpa del proveedor, sino de cómo la propia tienda pide y pronostica. Se arregla con una cuenta de una línea, no cambiando de proveedor."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): plata que perdés con contraste en los primeros 3 s (tenés de todo, menos lo que se vende), número concreto en el título y en la escena 2 (4 de cada 10), desmentir lo que creés (la culpa es del proveedor), cierre con una cuenta de ejemplo aplicable hoy. Estructura de la serie 2: problema → causa → solución. Referencia por WebSearch: en el nicho hispano el tema aparece como definición o fórmula en blogs de software de inventario, casi nunca con la consecuencia en clientes perdidos; ese es el hueco."
+escenas:
+  - grande: "QUIEBRE DE STOCK"
+    resaltar: "QUIEBRE"
+    chico: "Se te acabó lo que más vendés"
+    narracion: "Se te acabó lo que más vendés. Y el cliente no te espera."
+    clip: https://videos.pexels.com/video-files/4081583/4081583-hd_1080_1920_30fps.mp4
+  - grande: "4 DE CADA 10 SE VAN"
+    resaltar: "4 DE CADA 10"
+    chico: "31 % compra en otra tienda · 9 % no compra nada (71.000 consumidores, 29 países)"
+    narracion: "Cuatro de cada diez se van: el treinta y uno por ciento compra en otra tienda, y el nueve no compra nada."
+    clip: https://videos.pexels.com/video-files/7250824/7250824-hd_1080_1920_25fps.mp4
+  - grande: "EL 47 % ES PROPIO"
+    resaltar: "47 %"
+    chico: "Casi la mitad de los quiebres viene de pedir y pronosticar mal en la tienda, no del proveedor"
+    narracion: "Y casi la mitad no es culpa del proveedor: es la tienda que pide tarde o calcula mal."
+    clip: https://videos.pexels.com/video-files/6169087/6169087-hd_1080_1920_25fps.mp4
+  - grande: "PUNTO DE PEDIDO"
+    resaltar: "PUNTO"
+    chico: "Venta diaria × días que tarda el proveedor + stock de seguridad"
+    narracion: "La regla: pedí cuando el stock llegue a la venta diaria por los días de entrega, más un colchón."
+    clip: https://videos.pexels.com/video-files/16971219/16971219-hd_1080_1920_30fps.mp4
+  - grande: "10 × 7 + 20 = 90"
+    resaltar: "90"
+    chico: "Ejemplo: vendés 10 por día, tarda 7 días, colchón de 20 → pedí al llegar a 90 · Seguí Logística en 1 Minuto"
+    narracion: "Vendés diez por día y tarda siete: pedí al llegar a noventa, con veinte de colchón. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+descripcion: |
+  QUIEBRE DE STOCK: 4 de cada 10 se van 🛒
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Problema: tenés de todo, menos lo que más se vende.
+  · Lo que cuesta: en el estudio de Gruen, Corsten y Bharadwaj (2002, 71.000 consumidores en 29 países), cuando falta un producto el 31 % compra en otra tienda, el 26 % cambia de marca y el 9 % no compra nada.
+  · Causa: según el mismo estudio, cerca del 47 % de los quiebres viene de cómo la tienda pide y pronostica, no del proveedor.
+  · Solución: punto de pedido = venta diaria × días que tarda el proveedor + stock de seguridad. Cuando el stock llega a ese número, pedís.
+  · Ejemplo: vendés 10 por día, el proveedor tarda 7 días y dejás 20 de colchón: pedís al llegar a 90 unidades. Revisalo cuando cambian las ventas o el plazo de entrega.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels: Peggy Anke, Sarah Chai, Tima Miroshnichenko y otros (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #QuiebreDeStock #Inventario #PuntoDePedido
+fuentes:
+  - https://fmi.org/newsroom/news-archive/view/2002/10/14/new-industry-study-explores-root-causes-of-global-out-of-stock-dilemma
+  - https://business.amazon.com/en/blog/safety-stock
+  - https://scm.ncsu.edu/scm-articles/article/safety-stock
+creditos:
+  - https://www.pexels.com/video/a-man-walking-inside-the-supermarket-4081583/
+  - https://www.pexels.com/video/checking-store-supplies-7250824/
+  - https://www.pexels.com/video/storage-shelves-packages-shipping-6169087/
+  - https://www.pexels.com/video/racks-16971219/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/

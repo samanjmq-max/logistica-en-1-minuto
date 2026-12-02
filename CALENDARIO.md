@@ -67,7 +67,7 @@ Datos de la semana 23–29/11: los dos temas de noticia fueron los mejores. 046 
 
 1. 7/12: **noticia del nicho** (serie 1). **[hecho: 058 MAERSK PSS, aviso de Maersk del 2/11 (vigente desde el 9/11); apertura 11801939, nunca usada para abrir]** Buscar en la semana un cambio con fecha que le cueste plata a quien importa, exporta o compra afuera (recargos de las navieras para diciembre y enero, Mar Rojo o Panamá con datos de 2026, cambios de aduana en Uruguay, Argentina o México). Si no hay ninguna con fuente oficial, va el 022 MAR ROJO actualizado.
 2. 8/12: 048 QUÉ NO SE PUEDE ENVIAR (serie 3): las baterías de litio y el perfume que frenan el paquete en fiestas. Sin repetir el 016 (aquel era carga en contenedor; este es un paquete por courier o correo). **[hecho: BATERÍA SUELTA, apertura 7191511 (celular que sale de su caja), nunca usada para abrir]**
-3. 9/12: 038 QUIEBRE DE STOCK (serie 2): tenés de todo, menos lo que se vende.
+3. 9/12: 038 QUIEBRE DE STOCK (serie 2): tenés de todo, menos lo que se vende. **[hecho: apertura 4081583 (supermercado con góndolas), nunca usada para abrir]**
 4. 10/12: **noticia del nicho** (serie 1 o 3), con el mismo criterio que el 7/12 y sin repetir el tema.
 5. 11/12: 047 RASTREO (serie 3): "en tránsito" hace una semana, qué significa y cuándo reclamar, para las compras de fin de año.
 6. 12/12: 030 CAMIONES ESPERANDO (serie 2): tres horas para descargar un camión.
@@ -149,7 +149,7 @@ Formato: **problema → causa → solución**. Un problema típico de un área l
 | 035 | Transporte | Entregas fallidas en última milla | Fue, no había nadie, y vuelve mañana | Pendiente |
 | 036 | Importación | Carga trabada en aduana por documentos | Un error en la factura y la carga no sale | Publicado (2026-11-20 19:00 por vidIQ en YouTube, Instagram y TikTok) |
 | 037 | Importación | Demurrage por retirar tarde el contenedor (enfoque: la tarifa sube por tramos) | DEMURRAGE POR TRAMOS: calculaste 3.900 y pagás 4.700 | Publicado (2026-11-26 19:00 por vidIQ en YouTube, Instagram y TikTok; 36 s; pin de Pinterest 19:05 en Metricool) |
-| 038 | Inventario | Quiebres de stock | Tenés de todo, menos lo que se vende | Pendiente |
+| 038 | Inventario | Quiebres de stock (enfoque: 4 de cada 10 clientes se van y casi la mitad de los quiebres viene de pedir mal; punto de pedido con stock de seguridad) | QUIEBRE DE STOCK: 4 de cada 10 se van | Renderizando para el 2026-12-09 19:00 |
 | 039 | Inventario | Sobrestock | Plata parada en la estantería | Pendiente |
 | 040 | Gestión | Medir sin KPIs | Si no lo medís, no lo podés mejorar | Pendiente |
 | 041 | Seguridad | Accidentes con autoelevadores | El riesgo número uno del depósito | Pendiente |
