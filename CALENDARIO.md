@@ -197,7 +197,7 @@ Para sumar horas de reproducción y cobrar más por vista. Cada uno junta y ampl
 | L04 | DEPÓSITO CARO: los 10 problemas que te hacen perder plata y cómo resolver cada uno | Publicado (2026-11-24 20:30 por vidIQ; 8:49 min; https://www.youtube.com/watch?v=GMcGkiCtT5w, post 9d4a6ef0) |
 | L05 | DEMURRAGE Y DETENTION: cuánto pagás por cada día de contenedor y cómo no pagarlo | Publicado (2026-11-27 20:30 por vidIQ; 8:44 min; https://www.youtube.com/watch?v=f6MToZG0U0U, post ed3bce7d) |
 | L06 | EXPORTAR DESDE Uruguay: 7 pasos, los papeles y el certificado de origen que ahora hacés vos (TU Exporta, autocertificación desde el 1/10/2026) | Programado 2026-12-01 20:30 por vidIQ (9:08 min; https://www.youtube.com/watch?v=f_G0VPL2gk8, post d78c051b) |
-| L07 | INVENTARIO SIN errores: cómo hacer un conteo cíclico en tu depósito paso a paso | Pendiente |
+| L07 | INVENTARIO SIN errores: cómo hacer un conteo cíclico paso a paso (sin cerrar el depósito) | Guion listo 2026-12-03 (en render), para el 2026-12-04 20:30 |
 | L08 | FLETE INTERNACIONAL: cómo leer una cotización línea por línea (BAF, THC, recargos) y comparar dos ofertas | Pendiente |
 | L09 | CERTIFICADO DE ORIGEN Mercosur: cuándo te ahorra el arancel, cómo se pide en Uruguay y los errores que lo invalidan | Pendiente |
 | L10 | SEGURO DE CARGA: cuánto cuesta, qué cubre cada cláusula (A, B, C) y cómo reclamar un daño paso a paso | Pendiente |

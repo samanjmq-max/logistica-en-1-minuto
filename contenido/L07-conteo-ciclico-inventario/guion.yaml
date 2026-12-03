@@ -1,0 +1,300 @@
+titulo: "INVENTARIO SIN errores: cómo hacer un conteo cíclico paso a paso (sin cerrar el depósito) 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Montar un conteo cíclico en su depósito en 6 pasos (clasificar en A, B y C; calcular cuántos códigos contar por día; preparar la ubicación; contar a ciegas; medir la exactitud con la cuenta correcta; buscar la causa de cada diferencia) y saber si su inventario está bien con un número, no con una sensación."
+  util: 5
+  llamativo: 4
+  gancho: "El sistema dice que tenés 10 cajas, en la estantería hay 4 y el cliente se va: en un estudio de casi 370.000 registros de inventario, el 65 % no coincidía con lo que había en el local."
+  aprendi: "Que la exactitud se mide de dos maneras y la que usa casi todo el mundo engaña: si un producto tiene 10 de más y otro 10 de menos, el total da perfecto, pero ninguno de los dos registros está bien (por registros da 0 %, por unidades con valores absolutos 90 %). Que un registro solo cuenta como exacto si coinciden cantidad, ubicación, unidad de medida y código (AccountingTools). Que en el estudio de Raman, DeHoratius y Ton (2001) los productos mal ubicados impidieron encontrar algo que sí había a uno de cada seis clientes que pidieron ayuda, y que esos problemas de ejecución bajan la ganancia más de un 10 %. Y que conviene contar cuando el stock está bajo (hay menos para contar) y con un grupo de control para encontrar los errores del método."
+  referencia: "Mecanismo de la regla 22, sin copiar texto: la fórmula de título 'evitá perder X % + calculá' del video de inventario que más rinde esta semana en español (vidIQ outliers: 'Evita tener 25 % más inventario del necesario | Calcula…', 4x sobre el promedio de su canal). Se toma: un porcentaje que duele en el gancho (65 %), la promesa de una cuenta concreta que el espectador puede hacer (cuántos contar por día y la exactitud), pasos numerados para abrir un gancho nuevo en cada capítulo y un ejemplo con números de un depósito de Montevideo."
+miniatura:
+  arriba: "65 % DEL STOCK MAL"
+  abajo: "Conteo cíclico paso a paso"
+escenas:
+  # --- Intro
+  - capitulo: "El sistema dice 10, la estantería dice 4"
+    grande: "INVENTARIO: EL SISTEMA DICE 10, HAY 4"
+    resaltar: "HAY 4"
+    chico: "Vendiste algo que no tenías, y el cliente se fue"
+    narracion: "El sistema dice que tenés diez cajas. Vas a la estantería, y hay cuatro. Ya le prometiste el pedido a un cliente, y ahora lo tenés que llamar para decirle que no. Y ese cliente, la próxima vez, le compra a otro."
+    clip: https://videos.pexels.com/video-files/4292902/4292902-hd_1920_1080_25fps.mp4
+  - grande: "65 % DE LOS REGISTROS, MAL"
+    resaltar: "65 %"
+    chico: "Casi 370.000 registros de inventario de 37 tiendas de un minorista (DeHoratius y Raman, Management Science, 2008)"
+    narracion: "No es mala suerte. En un estudio de casi trescientos setenta mil registros de inventario, de treinta y siete tiendas de una cadena, el sesenta y cinco por ciento no coincidía con lo que había en el local. Dos de cada tres."
+    clip: https://videos.pexels.com/video-files/7018667/7018667-hd_2048_1080_25fps.mp4
+  - grande: "LA SOLUCIÓN: CONTEO CÍCLICO"
+    resaltar: "CONTEO CÍCLICO"
+    chico: "Contar un poco cada día, sin cerrar el depósito"
+    narracion: "La solución no es cerrar un día al año para contar todo. Es el conteo cíclico: contar un poco todos los días, sin frenar la operación, y arreglar la causa de cada error."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "6 pasos · cuántos contar por día · la cuenta de la exactitud · ejemplo en Montevideo · 7 errores"
+    narracion: "En este video vas a ver los seis pasos para armarlo, la cuenta para saber cuántos productos contar por día, cómo medir si tu inventario está bien con un número, un ejemplo de un depósito de Montevideo, y los siete errores que hacen que el conteo no sirva."
+    clip: https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4
+  # --- Por qué el anual no alcanza
+  - capitulo: "Por qué el inventario anual no alcanza"
+    grande: "UNA VEZ AL AÑO = 364 DÍAS A CIEGAS"
+    resaltar: "364 DÍAS"
+    chico: "El inventario general te dice cuánto hay ese día, no por qué estaba mal"
+    narracion: "Primero, por qué el inventario general de fin de año no alcanza. Te dice cuánto hay ese día. Pero al otro día empiezan a entrar y salir cosas, y los errores vuelven a juntarse durante todo el año."
+    clip: https://videos.pexels.com/video-files/19896989/19896989-hd_1920_1080_25fps.mp4
+  - grande: "Y CASI NUNCA SE BUSCA LA CAUSA"
+    resaltar: "LA CAUSA"
+    chico: "Con miles de diferencias juntas, se ajusta todo y se sigue"
+    narracion: "Y lo peor: cuando aparecen miles de diferencias juntas, nadie tiene tiempo de investigar cada una. Se ajusta el sistema, y el error que las causó sigue ahí, esperando el año que viene."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+  - grande: "1 DE CADA 6 CLIENTES"
+    resaltar: "1 DE CADA 6"
+    chico: "Productos mal ubicados: no encontraban algo que SÍ había (Raman, DeHoratius y Ton, 2001)"
+    narracion: "Y no es solo un número en una planilla. En otra cadena estudiada por los mismos investigadores, los productos mal ubicados hicieron que uno de cada seis clientes que pidieron ayuda no encontrara algo que sí estaba en el local. Entre los dos problemas, la ganancia bajaba más de un diez por ciento."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  # --- Paso 1
+  - capitulo: "Paso 1: separar los productos en A, B y C"
+    grande: "PASO 1: A, B Y C"
+    resaltar: "A, B Y C"
+    chico: "Ordená los productos por la plata que mueven en el año"
+    narracion: "Paso uno: separar tus productos en tres grupos. Sacás de tu sistema cuánto movió cada código en el año, en plata: unidades vendidas por costo. Y los ordenás de mayor a menor."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - grande: "20 % DE LOS CÓDIGOS ≈ 80 % DE LA PLATA"
+    resaltar: "80 %"
+    chico: "A: los pocos que más mueven · B: los del medio · C: la mayoría, que mueve poco"
+    narracion: "Casi siempre pasa lo mismo: más o menos el veinte por ciento de los códigos mueve el ochenta por ciento de la plata. Esos son los A. Después vienen los B, en el medio. Y la mayoría de los códigos, que mueven poco, son los C."
+    clip: https://videos.pexels.com/video-files/6194507/6194507-hd_1920_1080_30fps.mp4
+    desde: 3
+  - grande: "NO SOLO LA PLATA"
+    resaltar: "NO SOLO"
+    chico: "Subí a A lo que se roba fácil, lo que vence o lo que frena la producción"
+    narracion: "Pero no te quedes solo con la plata. Si un producto chico se pierde fácil, se roba fácil, vence, o te frena una venta grande cuando falta, subilo de grupo. La clasificación es tuya, no de la fórmula."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+  # --- Paso 2
+  - capitulo: "Paso 2: cuántos contar por día"
+    grande: "PASO 2: CADA CUÁNTO"
+    resaltar: "CADA CUÁNTO"
+    chico: "Punto de partida: A cada mes · B cada 3 meses · C cada 6 meses"
+    narracion: "Paso dos: decidir cada cuánto contás cada grupo. Un punto de partida habitual: los A, una vez por mes. Los B, cada tres meses. Y los C, cada seis meses. Después lo ajustás con lo que vayas encontrando."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - grande: "LA CUENTA"
+    resaltar: "LA CUENTA"
+    chico: "(códigos A × 12) + (códigos B × 4) + (códigos C × 2) = conteos por año"
+    narracion: "Y ahora la cuenta. Multiplicás los códigos A por doce, los B por cuatro, y los C por dos. Sumás, y eso es cuántos conteos hacés en el año."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "÷ DÍAS HÁBILES = POR DÍA"
+    resaltar: "POR DÍA"
+    chico: "Conteos por año ÷ días que trabajás = códigos para contar cada día"
+    narracion: "Ese total lo dividís por los días que trabajás en el año. Y te da cuántos códigos tenés que contar cada día. Así el conteo deja de ser un evento, y pasa a ser una tarea de quince o veinte minutos, todos los días, con un responsable."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+  - grande: "CONTÁ CUANDO HAY POCO"
+    resaltar: "HAY POCO"
+    chico: "Además del plan: contá cuando el stock está bajo o cuando el picking no encontró la cantidad"
+    narracion: "Y un truco que ahorra tiempo: además del plan, contá cuando el stock está bajo, o cuando alguien fue a buscar un producto y no estaba la cantidad. Con poca mercadería, contar es más rápido, y el error se detecta justo cuando más importa."
+    clip: https://videos.pexels.com/video-files/5738746/5738746-hd_1280_720_30fps.mp4
+  # --- Paso 3
+  - capitulo: "Paso 3: preparar la ubicación"
+    grande: "PASO 3: CONGELÁ LA UBICACIÓN"
+    resaltar: "CONGELÁ"
+    chico: "Mientras se cuenta, nadie saca ni guarda en ese lugar"
+    narracion: "Paso tres: preparar el conteo. Mientras contás una ubicación, nadie saca ni guarda mercadería ahí. Si en el medio del conteo alguien hace un picking, vas a encontrar una diferencia que no existe."
+    clip: https://videos.pexels.com/video-files/13422070/13422070-hd_1920_1080_30fps.mp4
+  - grande: "PRIMERO, LOS PAPELES AL DÍA"
+    resaltar: "AL DÍA"
+    chico: "Recepciones y despachos del día cargados en el sistema antes de contar"
+    narracion: "Y antes de contar, que todo lo que entró y salió esté cargado en el sistema. Si un camión se descargó a la mañana y la recepción se carga a la tarde, la diferencia es de papeles, no de mercadería."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  # --- Suscripción + Paso 4
+  - capitulo: "Paso 4: contar a ciegas"
+    grande: "AHORA, LO QUE SEPARA UN CONTEO QUE SIRVE"
+    resaltar: "QUE SIRVE"
+    chico: "Contar a ciegas, la cuenta de la exactitud y la causa de cada error"
+    narracion: "Hasta acá, cómo organizarlo. Ahora viene lo que separa un conteo que sirve de uno que solo hace perder tiempo: contar a ciegas, la cuenta que te dice si tu inventario está bien, y cómo encontrar la causa. Si esto te sirve, suscribite a Logística en 1 Minuto. Cada semana, una guía como esta."
+    clip: https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4
+    desde: 4
+  - grande: "PASO 4: CONTÁ A CIEGAS"
+    resaltar: "A CIEGAS"
+    chico: "El que cuenta NO ve la cantidad del sistema"
+    narracion: "Paso cuatro: contar a ciegas. La persona que cuenta recibe la lista de ubicaciones y códigos, pero no la cantidad que dice el sistema. Anota lo que ve, y nada más."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+  - grande: "SI VE EL NÚMERO, LO CONFIRMA"
+    resaltar: "LO CONFIRMA"
+    chico: "Ver la cantidad esperada influye en lo que uno cree ver"
+    narracion: "¿Por qué? Porque si el que cuenta ve que el sistema dice cuarenta y ocho, y cuenta cuarenta y seis, lo más fácil es pensar que se equivocó él, y anotar cuarenta y ocho. Y el error queda escondido otro año."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+  - grande: "QUÉ SE CUENTA"
+    chico: "Cantidad · unidad de medida · ubicación · código: las cuatro cosas"
+    narracion: "Y se cuentan cuatro cosas, no una: la cantidad, la unidad de medida, si es una caja de doce o una unidad suelta, la ubicación, y el código. Si una de las cuatro está mal, el registro está mal."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+    desde: 8
+  - grande: "SI NO COINCIDE: RECONTÁ"
+    resaltar: "RECONTÁ"
+    chico: "Otra persona vuelve a contar antes de tocar el sistema"
+    narracion: "Si no coincide, antes de tocar nada, otra persona vuelve a contar. Muchas diferencias son errores del conteo, no del stock. Y ajustar por un error de conteo es crear un error nuevo."
+    clip: https://videos.pexels.com/video-files/4293960/4293960-hd_1920_1080_25fps.mp4
+  # --- Paso 5
+  - capitulo: "Paso 5: medir la exactitud (la cuenta que engaña)"
+    grande: "PASO 5: MEDÍ LA EXACTITUD"
+    resaltar: "EXACTITUD"
+    chico: "Exactitud = registros exactos ÷ registros contados × 100"
+    narracion: "Paso cinco: medir. La cuenta es simple: registros que coincidieron, dividido los registros que contaste, por cien. Si contaste cien códigos y noventa y dos estaban perfectos, tu exactitud es noventa y dos por ciento."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 6
+  - grande: "LA TRAMPA: +10 Y −10 = 0"
+    resaltar: "+10 Y −10"
+    chico: "Producto 1: sistema 100, hay 110 · Producto 2: sistema 100, hay 90"
+    narracion: "Y acá está la trampa en la que cae casi todo el mundo. Un producto tiene cien en el sistema y contás ciento diez. Otro tiene cien y contás noventa. Sumás: doscientos contra doscientos. Parece perfecto."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "NINGUNO DE LOS DOS ESTÁ BIEN"
+    resaltar: "NINGUNO"
+    chico: "Por registros: 0 de 2 = 0 % · Por unidades, en valor absoluto: 1 − 20/200 = 90 %"
+    narracion: "Pero ninguno de los dos registros está bien. Contados por registro, tu exactitud es cero por ciento. Y si la medís en unidades, sumás las diferencias sin el signo: veinte unidades de error sobre doscientas, noventa por ciento. Nunca dejes que un sobrante tape un faltante."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+    desde: 3
+  - grande: "META: 95 % O MÁS"
+    resaltar: "95 %"
+    chico: "Una meta habitual en la guía de estudio CPIM: 95 % o más; las mejores operaciones, 98 % o más"
+    narracion: "¿Cuánto es bueno? Una meta habitual es noventa y cinco por ciento o más de registros exactos, y las mejores operaciones buscan noventa y ocho. Para los productos A podés ser más exigente que para los C. Lo importante es medirlo todos los meses, igual, para ver si mejora."
+    clip: https://videos.pexels.com/video-files/7018667/7018667-hd_2048_1080_25fps.mp4
+    desde: 5
+  # --- Paso 6
+  - capitulo: "Paso 6: buscar la causa de cada diferencia"
+    grande: "PASO 6: NO AJUSTES Y LISTO"
+    resaltar: "NO AJUSTES"
+    chico: "Recontar → buscar la causa → corregir el proceso → recién ahí ajustar"
+    narracion: "Paso seis, el que hace que todo funcione: buscar la causa. Ajustar el sistema y seguir es tapar el agujero con cinta. Primero se reconta, después se busca qué pasó, se corrige el proceso, y recién ahí se ajusta el número."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 5
+  - grande: "LAS CAUSAS DE SIEMPRE"
+    chico: "Unidad de medida equivocada · números invertidos · retiros sin registrar · rotura o descarte sin cargar · producto en otra ubicación"
+    narracion: "Las causas casi siempre son las mismas. Una recepción cargada en unidades cuando eran cajas. Dos números invertidos al tipear un código. Alguien que sacó mercadería sin registrarla. Rotura o vencidos que se tiraron sin darlos de baja. O el producto está, pero en otra ubicación."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+    desde: 6
+  - grande: "ANOTÁ LA CAUSA"
+    resaltar: "ANOTÁ"
+    chico: "Una planilla: fecha · código · diferencia · causa · qué se cambió"
+    narracion: "Anotá cada diferencia con su causa en una planilla: fecha, código, diferencia, causa, y qué cambiaste. A los dos meses vas a ver que tres o cuatro causas explican casi todo. Ahí está tu mejora."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "GRUPO DE CONTROL"
+    resaltar: "CONTROL"
+    chico: "Unos pocos códigos contados muchas veces en pocas semanas para probar el método"
+    narracion: "Y si recién empezás, usá un grupo de control: elegí unos pocos códigos y contalos muchas veces en pocas semanas. Si ahí aparecen diferencias, el problema está en cómo cuentan o cómo registran, y lo corregís antes de ampliarlo a todo el depósito."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+    desde: 4
+  # --- Ejemplo
+  - capitulo: "Ejemplo: un depósito de Montevideo"
+    grande: "EJEMPLO: 1.200 CÓDIGOS"
+    resaltar: "1.200"
+    chico: "Una distribuidora de ferretería en Montevideo (ejemplo ilustrativo)"
+    narracion: "Vamos con un ejemplo. Una distribuidora de ferretería en Montevideo tiene mil doscientos códigos. Cada fin de año cerraba dos días para hacer inventario, y en marzo el sistema ya no le creía nadie."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "240 A · 360 B · 600 C"
+    resaltar: "240 A"
+    chico: "240 × 12 = 2.880 · 360 × 4 = 1.440 · 600 × 2 = 1.200 → 5.520 conteos por año"
+    narracion: "Los ordena por plata: doscientos cuarenta códigos A, trescientos sesenta B y seiscientos C. La cuenta: doscientos cuarenta por doce, dos mil ochocientos ochenta. Trescientos sesenta por cuatro, mil cuatrocientos cuarenta. Seiscientos por dos, mil doscientos. Total: cinco mil quinientos veinte conteos por año."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+    desde: 12
+  - grande: "22 CÓDIGOS POR DÍA"
+    resaltar: "22"
+    chico: "5.520 ÷ 250 días hábiles ≈ 22 por día · media hora a primera hora, antes de los despachos"
+    narracion: "Si trabaja unos doscientos cincuenta días al año, son unos veintidós códigos por día. Una persona, media hora a primera hora, antes de que empiecen los despachos. Y nunca más cierra el depósito para contar."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+    desde: 5
+  - grande: "PRIMER MES: 90 %"
+    resaltar: "90 %"
+    chico: "Unos 480 registros contados, 432 exactos · la causa más repetida: cajas cargadas como unidades"
+    narracion: "El primer mes cuenta unos cuatrocientos ochenta registros, y cuatrocientos treinta y dos están bien: noventa por ciento. Lejos del noventa y cinco. Pero la planilla de causas muestra algo: la mayoría de los errores son recepciones cargadas en unidades cuando llegaban cajas."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+    desde: 4
+  - grande: "UN CAMBIO, NO MIL AJUSTES"
+    resaltar: "UN CAMBIO"
+    chico: "La recepción se carga siempre en la unidad del proveedor, con el factor de conversión en el sistema"
+    narracion: "Entonces no ajusta y sigue: cambia la recepción. Se carga siempre en la unidad que manda el proveedor, y el sistema convierte. Con un solo cambio, desaparece la causa más repetida. Los números de este ejemplo son ilustrativos, pero el método es exactamente este."
+    clip: https://videos.pexels.com/video-files/4292301/4292301-hd_1280_720_50fps.mp4
+  # --- Errores
+  - capitulo: "Los 7 errores que hacen que el conteo no sirva"
+    grande: "ERRORES 1 Y 2"
+    chico: "1. Mostrar la cantidad del sistema · 2. Contar con movimientos en la ubicación"
+    narracion: "Y ahora, los siete errores que hacen que el conteo no sirva. Uno: darle al que cuenta la cantidad del sistema. Va a confirmarla. Dos: contar mientras se hace picking en la misma ubicación. Vas a encontrar diferencias que no existen."
+    clip: https://videos.pexels.com/video-files/19896989/19896989-hd_1920_1080_25fps.mp4
+    desde: 10
+  - grande: "ERRORES 3 Y 4"
+    chico: "3. Ajustar sin recontar · 4. Ajustar sin buscar la causa"
+    narracion: "Tres: ajustar el sistema sin recontar. Cuatro: ajustar sin buscar la causa. El número queda bien hoy, y el mes que viene la diferencia vuelve."
+    clip: https://videos.pexels.com/video-files/6194507/6194507-hd_1920_1080_30fps.mp4
+    desde: 8
+  - grande: "ERRORES 5 Y 6"
+    chico: "5. Medir solo el total, sin valor absoluto · 6. Contar solo los A y olvidar los C"
+    narracion: "Cinco: medir solo el total, y dejar que un sobrante tape un faltante. Seis: contar siempre los A y no llegar nunca a los C. Los productos chicos también ocupan lugar, vencen y se pierden."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+    desde: 10
+  - grande: "ERROR 7: QUE NADIE SEA RESPONSABLE"
+    resaltar: "NADIE"
+    chico: "Si el conteo es 'cuando se pueda', no se hace"
+    narracion: "Y siete: que el conteo sea de todos y de nadie. Si se hace cuando haya tiempo, no se hace nunca. Tiene que tener un responsable, un horario y un número que se mira todos los meses."
+    clip: https://videos.pexels.com/video-files/4293960/4293960-hd_1920_1080_25fps.mp4
+    desde: 8
+  # --- Cierre
+  - capitulo: "Resumen"
+    grande: "6 PASOS"
+    chico: "A, B y C · cuántos por día · congelar la ubicación · a ciegas · medir · buscar la causa"
+    narracion: "Resumen: separá en A, B y C, calculá cuántos contar por día, congelá la ubicación, contá a ciegas, medí la exactitud sin que un sobrante tape un faltante, y buscá la causa. Para armar tu depósito, en la descripción tenés una guía con una planilla. Y suscribite, que el próximo video también te ahorra plata."
+    clip: https://videos.pexels.com/video-files/4292902/4292902-hd_1920_1080_25fps.mp4
+    desde: 8
+descripcion: |
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  El sistema dice 10 cajas y en la estantería hay 4. En un estudio de casi 370.000 registros de inventario de 37 tiendas de un minorista, el 65 % no coincidía con lo que había en el local. En este video: cómo armar un conteo cíclico en 6 pasos, sin cerrar el depósito, la cuenta para saber cuántos códigos contar por día, cómo medir la exactitud del inventario sin engañarte, un ejemplo de un depósito de Montevideo y los 7 errores que hacen que el conteo no sirva.
+
+  Los 6 pasos:
+  1. Separá los productos en A, B y C según la plata que mueven en el año (más o menos el 20 % de los códigos mueve el 80 %). Subí de grupo lo que se pierde, se roba o vence fácil.
+  2. Definí cada cuánto contás cada grupo (punto de partida: A cada mes, B cada 3 meses, C cada 6) y hacé la cuenta: (A × 12) + (B × 4) + (C × 2) = conteos por año; ÷ días hábiles = códigos por día. Contá también cuando el stock está bajo o cuando el picking no encontró la cantidad.
+  3. Congelá la ubicación mientras contás y cargá antes todas las recepciones y despachos.
+  4. Contá a ciegas: el que cuenta no ve la cantidad del sistema. Se controlan cantidad, unidad de medida, ubicación y código. Si no coincide, reconta otra persona.
+  5. Medí la exactitud: registros exactos ÷ registros contados × 100. En unidades, sumá las diferencias en valor absoluto: un sobrante de 10 y un faltante de 10 no dan 0 de error. Meta habitual: 95 % o más.
+  6. Buscá la causa de cada diferencia (unidad de medida equivocada, números invertidos, retiros sin registrar, rotura sin dar de baja, producto en otra ubicación), anotala y corregí el proceso antes de ajustar. Si recién empezás, usá un grupo de control.
+
+  El ejemplo (distribuidora de ferretería de Montevideo, 1.200 códigos: 240 A, 360 B y 600 C → 5.520 conteos por año ÷ 250 días ≈ 22 por día) es ilustrativo: los números son supuestos, el método es el publicado.
+
+  Fuentes: DeHoratius y Raman, "Inventory Record Inaccuracy: An Empirical Analysis", Management Science (2008); Raman, DeHoratius y Ton, "Execution: The Missing Link in Retail Operations", California Management Review (2001); AccountingTools (fórmula de exactitud de inventario); NetSuite (métodos de conteo cíclico); guía de estudio CPIM de Trusted Institute (exactitud y conteo cíclico); Hyperbots (conteo a ciegas).
+
+  Imágenes de stock (Pexels): Tiger Lily, cottonbro studio, Kampus Production, RDNE Stock project, Tima Miroshnichenko, Artem Podrez y los autores de los clips reutilizados, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  #Inventario #ConteoCiclico #Deposito #Logistica
+fuentes:
+  - https://ideas.repec.org/a/inm/ormnsc/v54y2008i4p627-641.html
+  - https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.1070.0789
+  - https://cmr.berkeley.edu/2001/05/43-3-execution-the-missing-link-in-retail-operations/
+  - https://www.accountingtools.com/articles/inventory-accuracy-formula
+  - https://www.netsuite.com/portal/resource/articles/inventory-management/using-inventory-control-software-for-cycle-counting.shtml
+  - https://trustedinstitute.com/concept/cpim/inventory-management/inventory-accuracy-cycle-counting/
+  - https://www.hyperbots.com/glossary/blind-count
+  - https://en.wikipedia.org/wiki/Cycle_count
+creditos:
+  - https://www.pexels.com/video/man-scanning-the-codes-of-the-stocks-in-the-warehouse-4292902/
+  - https://www.pexels.com/video/woman-checking-the-inventories-in-the-warehouse-7018667/
+  - https://www.pexels.com/video/a-man-scanning-stocks-in-the-warehouse-4292300/
+  - https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/
+  - https://www.pexels.com/video/deposito-19896989/
+  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/forklift-in-a-warehouse-6194507/
+  - https://www.pexels.com/video/a-woman-working-in-a-depot-7018674/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/woman-counting-package-7835669/
+  - https://www.pexels.com/video/machine-picking-products-from-shelf-5738746/
+  - https://www.pexels.com/video/man-driving-forklift-in-warehouse-13422070/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/woman-writing-on-box-6169096/
+  - https://www.pexels.com/video/delivery-man-counting-the-boxes-in-a-cargo-van-5044417/
+  - https://www.pexels.com/video/men-having-a-conversation-while-at-work-4293960/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/a-man-dragging-a-pallet-cart-4292301/
