@@ -1,0 +1,70 @@
+titulo: "TASA TEMU: camiseta y reloj pagan el doble 🇪🇺"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si compra en la Unión Europea a vendedores de fuera (Temu, Shein, AliExpress), sumar 5 € por cada tipo de producto distinto (3 € de derecho fijo + 2 € de tasa de gestión), sabiendo que varias unidades del mismo producto pagan una sola vez y que la tasa no se devuelve."
+  util: 4
+  llamativo: 5
+  gancho: "Una camiseta y un reloj desde China: 10 € de aduana. Cinco camisetas: solo 5."
+  aprendi: "El 'artículo' no es cada unidad sino cada código arancelario de la declaración: la Comisión pone el ejemplo de 5 camisetas = 1 artículo (3 €) y camiseta + reloj = 2 (6 €). Desde el 1/11/2026 se suma la tasa de gestión de 2 € por artículo (Reglamento Delegado 2026/2152), que también se cobra arriba de 150 € y no es reembolsable aunque devuelvas la compra."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): noticia del nicho con fuente oficial y fecha (tasa de gestión de la UE desde el 1/11/2026), nombre propio en las dos primeras palabras del título (como TEMU, el Short más visto en YouTube de la semana 23-29/11), plata con contraste en 3 s (10 € vs. 5 €), el número prometido en la escena 2 (regla 5), desmentir lo que creés (se paga por paquete). En la prensa española el tema se cuenta como '2 € por paquete' o 'por categoría'; el ángulo propio es la cuenta por código arancelario. Referencia por WebSearch."
+escenas:
+  - grande: "TASA TEMU EN EUROPA"
+    resaltar: "TEMU"
+    chico: "Envío de fuera de la UE · camiseta + reloj = 10 € de aduana · 5 camisetas = 5 €"
+    narracion: "Comprás en Europa a un vendedor chino: una camiseta y un reloj suman diez euros de aduana. Cinco camisetas, solo cinco."
+    clip: https://videos.pexels.com/video-files/6568265/6568265-hd_1080_2048_25fps.mp4
+  - grande: "5 € POR ARTÍCULO"
+    resaltar: "5 €"
+    chico: "3 € de derecho fijo (envíos hasta 150 €, desde el 1/7/2026) + 2 € de tasa de gestión (desde el 1/11/2026)"
+    narracion: "Desde noviembre son cinco euros por artículo: tres de derecho de aduana y dos de tasa de gestión."
+    clip: https://videos.pexels.com/video-files/6353353/6353353-hd_1080_1920_30fps.mp4
+  - grande: "ARTÍCULO = CÓDIGO"
+    resaltar: "CÓDIGO"
+    chico: "Se cuenta por código arancelario, no por unidad · 5 camisetas iguales = 1 · camiseta + reloj = 2"
+    narracion: "Y artículo no es cada unidad: es cada código arancelario. Cinco camisetas iguales son uno; camiseta y reloj, dos."
+    clip: https://videos.pexels.com/video-files/6342204/6342204-hd_1080_1920_24fps.mp4
+  - grande: "NO SE DEVUELVE"
+    resaltar: "NO"
+    chico: "La tasa de 2 € no es reembolsable · la paga el vendedor o la plataforma y te la puede cobrar en el precio"
+    narracion: "Los dos euros no se devuelven, aunque devuelvas la compra."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+  - grande: "SUMÁ 5 € POR TIPO"
+    resaltar: "5 €"
+    chico: "Antes de comprar cosas chicas de distinto tipo, sumá 5 € por cada una · Seguí Logística en 1 Minuto"
+    narracion: "Antes de comprar cosas baratas de distinto tipo, sumá cinco euros por cada una. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6214218/6214218-hd_1080_1920_30fps.mp4
+descripcion: |
+  TASA TEMU: camiseta y reloj pagan el doble 🇪🇺
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Noticia: desde el 1 de noviembre de 2026, la Unión Europea cobra una tasa de gestión de 2 € por artículo en las compras a distancia a vendedores de fuera de la UE (Reglamento Delegado (UE) 2026/2152). Se suma al derecho de aduana fijo de 3 € por artículo que rige desde el 1 de julio de 2026 para envíos de hasta 150 € (temporal, hasta el 1 de julio de 2028).
+  · Qué es un "artículo": cada código arancelario de la declaración, no cada unidad. Ejemplo de la Comisión Europea: 5 camisetas = 1 artículo (3 €); 1 camiseta + 1 reloj = 2 artículos (6 €). Con la tasa de gestión: 5 € contra 10 €.
+  · La tasa de gestión también se cobra en compras de más de 150 € y no es reembolsable, aunque devuelvas la compra.
+  · La paga quien declara (en general la plataforma o el vendedor), que puede cobrártela en el precio. El IVA va aparte.
+  · Acción: antes de comprar varias cosas baratas de distinto tipo, sumá 5 € por cada tipo de producto. Varias unidades del mismo producto pagan una sola vez.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: cottonbro studio, Anete Lusina, Liza Summer y Nataliya Vaitkevich (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Aduana #ComprasOnline #UnionEuropea
+fuentes:
+  - https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en
+  - https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en
+  - https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Guidance_5_October_2026.pdf
+  - https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj/eng
+  - https://lookuptax.com/tax-changes/european-union/union-handling-fee-delegated-reg-2026-2152
+creditos:
+  - https://www.pexels.com/video/a-person-opening-a-box-containing-a-cloth-6568265/
+  - https://www.pexels.com/video/woman-shopping-online-6353353/
+  - https://www.pexels.com/video/woman-putting-clothes-inside-the-box-6342204/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
+  - https://www.pexels.com/video/miniatures-of-shopping-cart-and-cardboard-boxes-6214218/

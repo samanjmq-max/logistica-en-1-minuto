@@ -68,7 +68,7 @@ Datos de la semana 23–29/11: los dos temas de noticia fueron los mejores. 046 
 1. 7/12: **noticia del nicho** (serie 1). **[hecho: 058 MAERSK PSS, aviso de Maersk del 2/11 (vigente desde el 9/11); apertura 11801939, nunca usada para abrir]** Buscar en la semana un cambio con fecha que le cueste plata a quien importa, exporta o compra afuera (recargos de las navieras para diciembre y enero, Mar Rojo o Panamá con datos de 2026, cambios de aduana en Uruguay, Argentina o México). Si no hay ninguna con fuente oficial, va el 022 MAR ROJO actualizado.
 2. 8/12: 048 QUÉ NO SE PUEDE ENVIAR (serie 3): las baterías de litio y el perfume que frenan el paquete en fiestas. Sin repetir el 016 (aquel era carga en contenedor; este es un paquete por courier o correo). **[hecho: BATERÍA SUELTA, apertura 7191511 (celular que sale de su caja), nunca usada para abrir]**
 3. 9/12: 038 QUIEBRE DE STOCK (serie 2): tenés de todo, menos lo que se vende. **[hecho: apertura 4081583 (supermercado con góndolas), nunca usada para abrir]**
-4. 10/12: **noticia del nicho** (serie 1 o 3), con el mismo criterio que el 7/12 y sin repetir el tema.
+4. 10/12: **noticia del nicho** (serie 1 o 3), con el mismo criterio que el 7/12 y sin repetir el tema. **[hecho: 059 TASA TEMU EUROPA, tasa de gestión de la UE de 2 € por artículo desde el 1/11/2026 (Reglamento Delegado 2026/2152) + derecho fijo de 3 €; apertura 6568265 (caja con ropa que se abre), nunca usada para abrir. Se descartó el GRI de USD 1.000 de Hapag-Lloyd y CMA CGM del 1/12 por repetir familia con el 058]**
 5. 11/12: 047 RASTREO (serie 3): "en tránsito" hace una semana, qué significa y cuándo reclamar, para las compras de fin de año.
 6. 12/12: 030 CAMIONES ESPERANDO (serie 2): tres horas para descargar un camión.
 7. 13/12: 018 DESPACHANTE Y FORWARDER (serie 1): quién hace qué y quién te cobra cada cosa.
@@ -176,6 +176,7 @@ Formato: **la duda → los pasos → el error a evitar**. Para personas y peque�
 | 055 | ¿Autoelevador o transpaleta? La pregunta que decide | Comprar el equipo equivocado te come el capital | Publicado (2026-11-21 19:00 por vidIQ en YouTube, Instagram y TikTok) |
 | 056 | Cuánto espacio necesitás para arrancar un depósito | El error de alquilar de más (o de menos) | Pendiente |
 | 057 | Recargo de guerra vs. recargo de emergencia por combustible (prioridad 4 del 17/11) | RECARGO ORMUZ: tu barco no pasa y pagás igual | Publicado (2026-11-25 19:00 por vidIQ en YouTube, Instagram y TikTok; 35 s; pin de Pinterest 19:05 en Metricool) |
+| 059 | Noticia: tasa de gestión de la UE (2 € por artículo desde el 1/11/2026) + derecho fijo de 3 € en envíos hasta 150 €; el artículo se cuenta por código arancelario | TASA TEMU: camiseta y reloj pagan el doble | Renderizando (para el 10/12 19:00) |
 
 
 ## Videos largos (horizontales, 8 a 10 minutos)
