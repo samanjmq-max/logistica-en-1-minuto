@@ -1,0 +1,67 @@
+titulo: "RASTREO TRABADO: si esperás, perdés el reclamo ⏳"
+formato: short
+serie: "Cómo hacerlo"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si un envío internacional por correo queda 'en tránsito' sin moverse, no esperar: a la semana pedirle al que lo mandó que abra el reclamo con el número de seguimiento, porque hay 6 meses desde el día después del envío y después el correo no responde; y saber que un sobre o paquete chico común, sin certificar, no tiene reclamo."
+  util: 5
+  llamativo: 4
+  gancho: "Tu paquete dice 'en tránsito' hace semanas y esperás: si esperás de más, perdés el reclamo."
+  aprendi: "El Convenio Postal Universal (art. 21 y 23.2.7) da 6 meses contados desde el día siguiente al ENVÍO, no desde que te diste cuenta, y pasado ese plazo el correo no responde aunque el paquete se haya perdido. Además, solo se reclaman encomiendas y envíos certificados o asegurados: la carta o paquete chico común no tiene reclamo. Y no hay que esperar tanto: en el correo de EE. UU. un Priority Mail International o certificado se puede reclamar desde el día 7 (IMM 921.2), en general por el remitente."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): en el nicho hispano el rastreo se explica como glosario ('qué significa cada estado', sitios de rastreo y ayudas de UPS y FedEx); el ángulo propio es lo que perdés por esperar (plazo de 6 meses) en vez de definir estados. Plata que perdés con contraste en 3 s (esperar = perder el reclamo), desmentir lo que creés ('ya va a llegar'), número en la escena 2 (regla 5), tema de temporada (compras y regalos de fin de año), objeto visible en el primer cuadro (paquete y celular). Referencia por WebSearch; 2 búsquedas de b-roll en vidIQ."
+escenas:
+  - grande: "RASTREO TRABADO"
+    resaltar: "TRABADO"
+    chico: "«En tránsito» hace semanas · si esperás de más, perdés el reclamo"
+    narracion: "Tu paquete dice en tránsito hace semanas y esperás. Si esperás de más, perdés el reclamo."
+    clip: https://videos.pexels.com/video-files/7287302/7287302-hd_1080_1920_25fps.mp4
+  - grande: "PLAZO: 6 MESES"
+    resaltar: "6 MESES"
+    chico: "Convenio Postal Universal: 6 meses desde el día siguiente al envío · después, el correo no responde"
+    narracion: "El reclamo internacional tiene seis meses desde el día después del envío. Después, el correo ya no responde."
+    clip: https://videos.pexels.com/video-files/6170313/6170313-hd_1080_1920_25fps.mp4
+  - grande: "DESDE EL DÍA 7"
+    resaltar: "7"
+    chico: "Ejemplo, correo de EE. UU.: paquete Priority Mail International o certificado, reclamo desde el día 7"
+    narracion: "Pero no esperes tanto: en Estados Unidos, un paquete prioritario o certificado se reclama desde el día siete."
+    clip: https://videos.pexels.com/video-files/6169986/6169986-hd_1080_1920_25fps.mp4
+  - grande: "ENVÍO COMÚN: NO"
+    resaltar: "NO"
+    chico: "Se reclaman encomiendas y envíos certificados o asegurados · el sobre o paquete chico común no"
+    narracion: "Ojo: un sobre o paquete chico enviado común, sin certificar, no tiene reclamo."
+    clip: https://videos.pexels.com/video-files/6335709/6335709-hd_1080_1920_24fps.mp4
+  - grande: "A LA SEMANA, RECLAMÁ"
+    resaltar: "RECLAMÁ"
+    chico: "Sin movimiento en 7 días: que el que lo mandó abra el reclamo con el número de seguimiento · Seguí Logística en 1 Minuto"
+    narracion: "A la semana sin movimiento, pedile al que lo mandó que abra el reclamo con el número de seguimiento. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+descripcion: |
+  RASTREO TRABADO: si esperás, perdés el reclamo ⏳
+
+  Tu envío internacional por correo dice "en tránsito" y no se mueve. No esperes a que aparezca solo:
+  · Plazo: el Convenio Postal Universal (UPU, art. 21) da 6 meses para reclamar, contados desde el día siguiente al envío. Pasado ese plazo, el correo no responde (art. 23).
+  · Qué se puede reclamar: encomiendas y envíos certificados o asegurados. Un sobre o paquete chico enviado común, sin certificar, no tiene reclamo.
+  · Cuándo: no hace falta esperar meses. Ejemplo del correo de EE. UU. (USPS): un Priority Mail International o un envío certificado se puede reclamar desde el día 7 después del envío, y en general lo inicia el remitente.
+  · Acción: si a la semana no se mueve, pedile al que lo mandó (el vendedor o quien te lo envió) que abra el reclamo con el número de seguimiento. Cada correo tiene su procedimiento: consultá el del país de envío.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: Kampus Production, Tima Miroshnichenko y Liza Summer (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Rastreo #ComprasOnline #Correo
+fuentes:
+  - https://upu.int/UPU/media/upu/files/aboutUpu/acts/02-actsGeneralRegulations/11_Convention_1.pdf
+  - https://likumi.lv/legislation/en/en/treaties/id/2024-universal-postal-convention
+  - https://pe.usps.com/text/IMM/immc9_002.htm
+creditos:
+  - https://www.pexels.com/video/man-taking-photo-of-the-package-7287302/
+  - https://www.pexels.com/video/young-female-delivery-service-staff-organizing-courier-boxes-in-racks-6170313/
+  - https://www.pexels.com/video/cardboard-boxes-and-packages-on-warehouse-shelves-6169986/
+  - https://www.pexels.com/video/top-view-of-envelopes-and-addresses-6335709/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
