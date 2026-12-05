@@ -1,0 +1,69 @@
+titulo: "CAMIÓN ESPERANDO: cada hora de más se paga ⏱️"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Que la espera del camión en la puerta del depósito se cobra (en EE. UU. casi siempre desde la hora 2, en España por ley desde la hora 1) y cómo evitarla: turnos con hora separados según lo que tarda cada descarga, y el andén, la gente y el autoelevador listos antes de que llegue."
+  util: 4
+  llamativo: 4
+  gancho: "Tu depósito tarda tres horas en descargar un camión: esa espera no es gratis."
+  aprendi: "En España es ley desde 2022 (Ley 15/2009, art. 22, reformado por el RDL 3/2022): si el camión espera más de una hora para cargar o descargar, cada hora o fracción se le paga al transportista a 2 IPREM diarios (40 € por hora en 2026), salvo que se haya pactado más; antes el umbral era de 2 horas. Y por defecto descargar le toca al destinatario, no al chofer (art. 20). En EE. UU. no es ley sino práctica: el 67 % de los transportistas que cobran espera empieza a las 2 horas (mediana de USD 50 por hora en carga completa y 60 en refrigerados, ATRI 2024), y 4 de cada 10 paradas tienen espera."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): en el nicho hispano el tema se trata en artículos de software de turnos (time slots) y noticias sobre colas de camiones, casi sin Shorts; el ángulo propio es la plata que se paga por esperar. Plata que pagás con contraste en 3 s (tres horas = se cobra), número en la escena 2 (regla 5), desmentir lo que se cree ('la espera es problema del transportista'), objeto visible en el primer cuadro (camión en el andén). Referencia por WebSearch; 1 búsqueda de b-roll en vidIQ."
+escenas:
+  - grande: "CAMIÓN ESPERANDO"
+    resaltar: "ESPERANDO"
+    chico: "Tres horas para descargar un camión · esa espera no es gratis"
+    narracion: "Tu depósito tarda tres horas en descargar un camión. Esa espera no es gratis."
+    clip: https://videos.pexels.com/video-files/34479230/14610575_1080_1920_24fps.mp4
+  - grande: "2 HORAS LIBRES"
+    resaltar: "2 HORAS"
+    chico: "EE. UU. (ATRI 2024): la mayoría cobra la espera desde la hora 2 · USD 50 a 60 por hora"
+    narracion: "En Estados Unidos, la mayoría de los transportistas da dos horas libres. Después, cobra cincuenta a sesenta dólares por hora."
+    clip: https://videos.pexels.com/video-files/20654627/20654627-hd_1080_1920_30fps.mp4
+  - grande: "ESPAÑA: 1 HORA"
+    resaltar: "1 HORA"
+    chico: "Ley 15/2009, art. 22: pasada 1 hora, cada hora o fracción se paga (40 € por hora si no se pactó más)"
+    narracion: "En España es ley: pasada la primera hora, cada hora de espera se le paga al transportista."
+    clip: https://videos.pexels.com/video-files/37669830/15969746_1080_1920_30fps.mp4
+  - grande: "TURNO CON HORA"
+    resaltar: "TURNO"
+    chico: "Medí cuánto tarda cada descarga y separá los turnos con ese tiempo"
+    narracion: "La solución: dale a cada camión un turno con hora, separado según lo que tarda descargarlo."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+  - grande: "ANDÉN LISTO ANTES"
+    resaltar: "LISTO"
+    chico: "Andén libre, gente y autoelevador listos antes de la hora del turno · Seguí Logística en 1 Minuto"
+    narracion: "Y el andén, la gente y el autoelevador, listos antes de que llegue. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+descripcion: |
+  CAMIÓN ESPERANDO: cada hora de más se paga ⏱️
+
+  Un camión que espera tres horas en la puerta del depósito no es solo un problema del chofer: esa espera se cobra.
+  · Estados Unidos (ATRI, estudio 2024 con datos de 2023): hubo espera en el 39 % de las paradas (56 % en refrigerados). El 67 % de los transportistas que cobran la espera empieza a las 2 horas; la tarifa mediana es de USD 50 por hora en carga completa y USD 60 en refrigerados.
+  · España (Ley 15/2009, art. 22, reformada por el Real Decreto-ley 3/2022): si el camión espera más de una hora para cargar o descargar, cada hora o fracción se le paga al transportista a dos veces el IPREM diario (40 € por hora con el IPREM de 2026), salvo que se haya pactado una indemnización mayor. Por defecto, descargar le corresponde al destinatario (art. 20).
+  · Acción: medí cuánto tarda cada descarga, dale a cada camión un turno con hora separado según ese tiempo, y tené el andén libre, la gente y el autoelevador listos antes de que llegue.
+  En otros países la regla depende del contrato con el transportista: revisá qué dice sobre el tiempo de espera.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: Jonathan David, Eric Skaggs, TwoSix ZeroFive y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #TiempoDeEspera #Camiones #Depósito
+fuentes:
+  - https://truckingresearch.org/wp-content/uploads/2024/09/ATRI-Costs-and-Consequences-of-Truck-Driver-Detention-09-2024.pdf
+  - https://truckingresearch.org/2024/09/new-research-documents-substantial-financial-and-safety-impacts-from-truck-driver-detention/
+  - https://www.boe.es/buscar/pdf/2009/BOE-A-2009-18004-consolidado.pdf
+  - https://www.cetm.es/add/BancoDeDocumentos/noticias/guia_practica_real_decreto.pdf
+  - https://www.ocu.org/dinero/trabajo-paro/noticias/smi-iprem
+creditos:
+  - https://www.pexels.com/video/refrigerated-truck-at-loading-bay-during-twilight-34479230/
+  - https://www.pexels.com/video/a-truck-is-parked-in-front-of-a-building-20654627/
+  - https://www.pexels.com/video/large-red-truck-unloading-shipping-container-37669830/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/

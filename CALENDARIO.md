@@ -70,7 +70,7 @@ Datos de la semana 23–29/11: los dos temas de noticia fueron los mejores. 046 
 3. 9/12: 038 QUIEBRE DE STOCK (serie 2): tenés de todo, menos lo que se vende. **[hecho: apertura 4081583 (supermercado con góndolas), nunca usada para abrir]**
 4. 10/12: **noticia del nicho** (serie 1 o 3), con el mismo criterio que el 7/12 y sin repetir el tema. **[hecho: 059 TASA TEMU EUROPA, tasa de gestión de la UE de 2 € por artículo desde el 1/11/2026 (Reglamento Delegado 2026/2152) + derecho fijo de 3 €; apertura 6568265 (caja con ropa que se abre), nunca usada para abrir. Se descartó el GRI de USD 1.000 de Hapag-Lloyd y CMA CGM del 1/12 por repetir familia con el 058]**
 5. 11/12: 047 RASTREO (serie 3): "en tránsito" hace una semana, qué significa y cuándo reclamar, para las compras de fin de año. **[hecho: RASTREO TRABADO, apertura 7287302 (hombre fotografiando un paquete con el celular), nunca usada para abrir]**
-6. 12/12: 030 CAMIONES ESPERANDO (serie 2): tres horas para descargar un camión.
+6. 12/12: 030 CAMIONES ESPERANDO (serie 2): tres horas para descargar un camión. **[hecho: CAMIÓN ESPERANDO, apertura 34479230 (camión refrigerado en el andén), nunca usada para abrir]**
 7. 13/12: 018 DESPACHANTE Y FORWARDER (serie 1): quién hace qué y quién te cobra cada cosa.
 
 **Créditos de vidIQ (desde el 30/11 a la noche):** 5 para el reporte de Shorts del resumen del 7/12 (regla 12) y el resto para clips. **Horario:** sigue 19:00; con dos semanas seguidas publicando todos los días y créditos para los datos de YouTube, el resumen del 7/12 decide si se prueba otro (regla 11).
@@ -141,7 +141,7 @@ Formato: **problema → causa → solución**. Un problema típico de un área l
 | 027 | Depósito | Diferencias de inventario | El sistema dice 100 y en la estantería hay 87 | Pendiente |
 | 028 | Depósito | Errores de picking (enfoque: separar los parecidos y dígito de control en la ubicación, que hay que cambiar) | PICKING EQUIVOCADO: pagás 3 envíos por un pedido | Programado 2026-11-30 19:00 por vidIQ en YouTube, Instagram y TikTok (34 s; pin de Pinterest 19:05 en Metricool) |
 | 029 | Depósito | Mercadería vencida (enfoque: FIFO por entrada falla, FEFO y la regla del tercio de Japón) | MERCADERÍA VENCIDA: entró última y vence primero | Programado 2026-12-02 19:00 por vidIQ en YouTube, Instagram y TikTok (33 s; https://www.youtube.com/watch?v=ObsZeINg3k4; pin de Pinterest 19:05 en Metricool) |
-| 030 | Recepción | Camiones esperando en la puerta | Tres horas para descargar un camión | Pendiente |
+| 030 | Recepción | Camiones esperando en la puerta (enfoque: la espera se cobra; EE. UU. desde la hora 2, España por ley desde la hora 1; turnos con hora y andén listo) | CAMIÓN ESPERANDO: cada hora de más se paga | Renderizando (2026-12-05) para el 12/12 |
 | 031 | Recepción | Recibir sin controlar contra la orden de compra | Pagaste mercadería que nunca entró | Publicado (2026-11-23 19:00 por vidIQ en YouTube, Instagram y TikTok) |
 | 032 | Despacho | Pedidos que salen tarde | El camión se fue y el pedido quedó | Pendiente |
 | 033 | Despacho | Carga mal armada en el camión (enfoque: la cincha pasada por encima sujeta su STF, no su LC; goma antideslizante y carga pegada al frente) | CARGA SUELTA: la cincha dice 2.000 y aprieta 500 | Programado 2026-12-05 19:00 por vidIQ en YouTube, Instagram y TikTok (32 s; https://www.youtube.com/watch?v=nvo1dHjqt9g; pin de Pinterest 19:05 en Metricool) |
