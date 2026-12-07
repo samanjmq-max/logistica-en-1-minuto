@@ -1,0 +1,302 @@
+titulo: "FLETE INTERNACIONAL: cómo leer tu cotización línea por línea y no pagar 1.000 dólares de más 💸"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Leer una cotización de flete marítimo separando origen, flete y destino, reconocer cada recargo (BAF, LSS, PSS, GRI, ETS, THC, documentación, seguridad), saber cuáles le tocan según el Incoterm y comparar dos ofertas con una misma planilla de 6 preguntas, para elegir la que de verdad sale más barata puesta en su depósito."
+  util: 5
+  llamativo: 4
+  gancho: "Te pasan dos cotizaciones para traer tu contenedor, elegís la más barata y terminás pagando más de mil dólares de más: no por el flete, sino por lo que no estaba escrito (gastos de destino, validez vencida y una suba general de 1.000 dólares por contenedor desde Asia que empezó el 1/12/2026)."
+  aprendi: "Que en CFR el vendedor paga el flete pero, según la regla B9 de Incoterms 2020, el comprador paga los costos de descarga en destino salvo que el contrato de transporte del vendedor los incluya: 'flete pago' no quiere decir 'nada que pagar'. Que el THC de destino de Maersk en Uruguay es de 370 dólares por contenedor seco desde el 15/10/2026, sin diferencia entre 20 y 40 pies. Que el recargo ETS de las rutas que tocan Europa existe porque desde 2024 las navieras compran derechos de emisión por la mitad de las emisiones de cada viaje que entra o sale de la UE, con una entrada gradual de 40 %, 70 % y 100 %. Y que en carga suelta se cobra por peso o por volumen, lo que sea mayor (W/M): una caja liviana y grande paga por metro cúbico."
+  referencia: "Mecanismo de la regla 22, sin copiar texto: la fórmula '¿Cuánto cuesta…? Nuevos costos (2026)' del video de costos que más rinde en español en vidIQ outliers (Digital Squad, '¿Cuánto cuesta vender en Mercado Libre? Nuevos costos (2026)', 6x sobre su canal): desarmar un precio en sus partes, línea por línea, con los cargos nuevos del año. Se suma el mecanismo 'desmentir lo que te dijeron' de la regla 22 (la cotización barata que sale cara), la plata en el título y en el primer cuadro (regla 1, desde quien trae el contenedor) y la noticia del nicho de la semana (GRI de 1.000 dólares de Hapag-Lloyd y CMA CGM desde el 1/12) como gancho de mitad de video."
+miniatura:
+  arriba: "LA BARATA SALE MÁS CARA"
+  abajo: "Cómo leer una cotización de flete"
+escenas:
+  # --- Intro
+  - capitulo: "La cotización barata que sale cara"
+    grande: "FLETE: LA BARATA TE SALE MÁS CARA"
+    resaltar: "MÁS CARA"
+    chico: "Dos cotizaciones para el mismo contenedor"
+    narracion: "Te pasan dos cotizaciones para traer tu contenedor. Una dice tres mil cincuenta dólares. La otra, tres mil doscientos cincuenta. Elegís la más barata. Y cuando llega la factura final, pagaste más de mil dólares de más."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "NO ERA EL FLETE: ERA LO QUE NO ESTABA ESCRITO"
+    resaltar: "NO ESTABA ESCRITO"
+    chico: "Gastos de destino · validez vencida · suba general de tarifa"
+    narracion: "No te estafaron. El problema no era el flete: era todo lo que no estaba escrito. Los gastos en el puerto de llegada, una fecha de validez que ya había vencido, y una suba de tarifa que nadie te avisó."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "UNA COTIZACIÓN = 3 PARTES"
+    resaltar: "3 PARTES"
+    chico: "Origen · flete marítimo · destino"
+    narracion: "La buena noticia es que una cotización de flete siempre tiene la misma estructura. Son tres partes, y cuando las sabés leer, ninguna oferta te vuelve a sorprender."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "Las 3 partes · cada recargo (BAF, GRI, THC…) · quién paga según el Incoterm · ejemplo a Montevideo · 6 errores"
+    narracion: "En este video vas a ver qué significa cada línea, desde el BAF hasta el THC, cuáles te tocan a vos según el Incoterm, un ejemplo real de dos ofertas para traer un contenedor de Asia a Montevideo, y los seis errores que hacen que elijas la oferta equivocada."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  # --- Las 3 partes
+  - capitulo: "Las 3 partes de una cotización"
+    grande: "1. ORIGEN"
+    resaltar: "ORIGEN"
+    chico: "Retiro en fábrica, despacho de exportación, manejo en el puerto de salida"
+    narracion: "Primera parte: el origen. Todo lo que pasa antes de que el contenedor suba al barco. El retiro en la fábrica, el despacho de exportación, y el manejo del contenedor en la terminal del puerto de salida."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+  - grande: "2. FLETE MARÍTIMO"
+    resaltar: "FLETE"
+    chico: "El viaje de puerto a puerto + los recargos de la naviera"
+    narracion: "Segunda parte: el flete marítimo. Es el viaje de puerto a puerto. Y acá está la trampa: el número grande casi nunca viene solo. Viene con recargos, que la naviera cobra aparte y que pueden cambiar todos los meses."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+  - grande: "3. DESTINO"
+    resaltar: "DESTINO"
+    chico: "Manejo en el puerto de llegada, documentos, despacho y transporte a tu depósito"
+    narracion: "Tercera parte: el destino. El manejo del contenedor en el puerto de llegada, los documentos para liberarlo, el despacho de importación y el camión hasta tu depósito. Es la parte que más se olvida, y la que más sorpresas da."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  # --- Flete base
+  - capitulo: "El flete base y la letra chica"
+    grande: "FLETE BASE: POR CONTENEDOR"
+    resaltar: "POR CONTENEDOR"
+    chico: "Contenedor completo: se paga por caja, no por lo que pesa la carga (dentro del máximo)"
+    narracion: "Empecemos por el flete base. Si mandás un contenedor completo, se cobra por contenedor, de veinte o de cuarenta pies. No importa si lo llenás o va medio vacío: pagás la caja entera."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 4
+  - grande: "VÁLIDA HASTA…"
+    resaltar: "VÁLIDA HASTA"
+    chico: "Mirá la fecha de validez y si cuenta desde la cotización o desde el embarque"
+    narracion: "Al lado del precio, buscá siempre la fecha de validez. Una cotización de flete dura poco, a veces dos semanas. Y preguntá si la fecha que cuenta es la de la reserva o la del embarque. Si el barco sale después de esa fecha, la naviera te puede cobrar la tarifa nueva."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "GRI: +1.000 USD POR CONTENEDOR"
+    resaltar: "+1.000 USD"
+    chico: "Hapag-Lloyd y CMA CGM, desde Asia a ambas costas de Sudamérica, desde el 1/12/2026 (MundoMarítimo)"
+    narracion: "Y eso no es teoría. El GRI es una suba general de tarifa que anuncia la naviera. Hapag-Lloyd y CMA CGM anunciaron una de mil dólares por contenedor, desde Asia a las dos costas de Sudamérica, desde el primero de diciembre de dos mil veintiséis."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 5
+  - grande: "\"SUJETO A…\""
+    resaltar: "SUJETO A"
+    chico: "Sujeto a espacio, equipo, recargos vigentes al embarque: cada frase es plata que puede cambiar"
+    narracion: "Y la letra chica. Cuando leas frases como sujeto a disponibilidad de espacio, o recargos vigentes al momento del embarque, tradúcilo así: este número todavía puede cambiar. Pedí que te digan cuánto valen hoy esos recargos."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 4
+  # --- Combustible
+  - capitulo: "BAF y los recargos de combustible"
+    grande: "BAF: EL COMBUSTIBLE"
+    resaltar: "BAF"
+    chico: "Bunker Adjustment Factor: ajusta el flete al precio del combustible del barco"
+    narracion: "Ahora, los recargos. El primero que vas a ver casi siempre es el BAF. Es el ajuste por combustible: la naviera lo sube o lo baja según cuánto le cuesta el combustible del barco. Por eso dos cotizaciones del mismo mes pueden tener un BAF distinto."
+    clip: https://videos.pexels.com/video-files/6618025/6618025-hd_1920_1080_24fps.mp4
+  - grande: "LSS: AZUFRE 0,50 %"
+    resaltar: "0,50 %"
+    chico: "Desde el 1/1/2020, la OMI limita el azufre del combustible de los barcos al 0,50 % (antes 3,50 %)"
+    narracion: "Algunas navieras lo separan en otra línea, el LSS, recargo por bajo azufre. Viene de una regla de la OMI: desde el primero de enero de dos mil veinte, el combustible de los barcos no puede tener más de cero coma cincuenta por ciento de azufre. Antes eran tres coma cincuenta. Ese combustible más limpio cuesta más, y lo pagás vos."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 2
+  - grande: "EBS: EL DE EMERGENCIA"
+    resaltar: "EMERGENCIA"
+    chico: "Recargo de emergencia por combustible: cuando el precio salta y el BAF no alcanza"
+    narracion: "Y cuando el combustible salta de golpe, por ejemplo por una guerra, aparece un recargo de emergencia, el EBS. Si ves BAF, LSS y EBS en la misma cotización, preguntá si no te están cobrando dos veces lo mismo."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 6
+  # --- Ruta y época
+  - capitulo: "Recargos según la ruta y la época"
+    grande: "PSS: TEMPORADA ALTA"
+    resaltar: "PSS"
+    chico: "Recargo de temporada alta: aparece cuando hay mucha demanda en una ruta"
+    narracion: "Otros recargos dependen de la ruta y de la época. El PSS es el de temporada alta: aparece cuando hay mucha carga para pocos barcos, por ejemplo antes de las fiestas o del año nuevo chino."
+    clip: https://videos.pexels.com/video-files/3817901/3817901-hd_1280_720_30fps.mp4
+  - grande: "ETS: SI LA RUTA TOCA EUROPA"
+    resaltar: "EUROPA"
+    chico: "Desde 2024 las navieras pagan derechos de emisión de la UE: el 50 % de las emisiones de un viaje que entra o sale de la UE"
+    narracion: "Si tu carga va o viene de Europa, vas a ver un recargo por emisiones, que muchas navieras llaman ETS. Desde dos mil veinticuatro, las navieras tienen que comprar derechos de emisión de la Unión Europea por la mitad de las emisiones de cada viaje que entra o sale de la Unión. Se aplicó de a poco: cuarenta, setenta y cien por ciento."
+    clip: https://videos.pexels.com/video-files/6618025/6618025-hd_1920_1080_24fps.mp4
+    desde: 10
+  - grande: "RIESGO: ZONAS PELIGROSAS"
+    resaltar: "RIESGO"
+    chico: "Recargo por riesgo de guerra o de emergencia en rutas con conflictos"
+    narracion: "Y si el barco pasa por una zona con conflictos, puede aparecer un recargo por riesgo. No es un error de la cotización: es real. Pero tiene que estar escrito, con su monto, antes de que reserves."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 8
+  # --- Destino: THC + suscripción
+  - capitulo: "THC y gastos de destino: lo que pagás al llegar"
+    grande: "AHORA, LA PARTE QUE MÁS PLATA CUESTA"
+    resaltar: "MÁS PLATA"
+    chico: "Los gastos de destino y quién los paga según el Incoterm"
+    narracion: "Hasta acá, el flete y sus recargos. Ahora viene la parte que más plata hace perder: los gastos al llegar, y quién los paga según el Incoterm. Si esto te sirve, suscribite a Logística en 1 Minuto. Cada semana, una guía como esta."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 2
+  - grande: "THC: MOVER EL CONTENEDOR EN LA TERMINAL"
+    resaltar: "THC"
+    chico: "Terminal Handling Charge: en origen (OHC) y en destino (DHC)"
+    narracion: "El THC es el cargo por mover el contenedor dentro de la terminal: bajarlo del barco, apilarlo, y cargarlo en el camión. Hay uno en el puerto de salida y otro en el de llegada. Y el de llegada muchas veces no está en el precio del flete."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 3
+  - grande: "URUGUAY: 370 USD POR CONTENEDOR"
+    resaltar: "370 USD"
+    chico: "THC de destino de Maersk en Uruguay, contenedor seco, desde el 15/10/2026 (igual para 20 y 40 pies)"
+    narracion: "Un ejemplo real. En la tarifa de Maersk para Uruguay, desde el quince de octubre de dos mil veintiséis, el THC de destino es de trescientos setenta dólares por contenedor seco. Lo mismo para uno de veinte que para uno de cuarenta pies. Cada naviera tiene su propia tarifa: pedila."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 1
+  - grande: "+ DOCUMENTOS + SEGURIDAD"
+    resaltar: "DOCUMENTOS"
+    chico: "Documentación (B/L en origen, orden de entrega en destino) · seguridad portuaria del código ISPS"
+    narracion: "Y no es lo único. Está el cargo por documentación: en origen, por emitir el conocimiento de embarque, y en destino, por la orden de entrega que libera tu contenedor. Y a veces un cargo de seguridad portuaria, por el código ISPS de la OMI. Son montos chicos, pero sumados pesan."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  # --- Incoterm
+  - capitulo: "Quién paga cada línea según el Incoterm"
+    grande: "FOB: VOS PAGÁS FLETE + DESTINO"
+    resaltar: "FOB"
+    chico: "El vendedor paga hasta que la carga está a bordo en el puerto de origen"
+    narracion: "¿Y quién paga cada línea? Depende del Incoterm. Si comprás FOB, el vendedor paga todo hasta que la carga está a bordo en el puerto de origen. Desde ahí, el flete, los recargos y todos los gastos de destino son tuyos."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 7
+  - grande: "CFR: \"FLETE PAGO\" ≠ NADA QUE PAGAR"
+    resaltar: "≠ NADA QUE PAGAR"
+    chico: "Incoterms 2020, CFR B9: la descarga en destino la paga el comprador, salvo que el contrato de transporte del vendedor la incluya"
+    narracion: "Si comprás CFR o CIF, el vendedor paga el flete. Pero ojo: según la regla de Incoterms dos mil veinte, los costos de descarga en el puerto de destino los paga el comprador, salvo que el contrato de transporte del vendedor los incluya. Flete pago no quiere decir nada que pagar."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 3
+  - grande: "PREGUNTÁ: ¿QUÉ INCLUYE EL FLETE DEL VENDEDOR?"
+    resaltar: "¿QUÉ INCLUYE?"
+    chico: "Pedí por escrito qué gastos de destino quedan para vos"
+    narracion: "Entonces, si tu proveedor te vende con flete incluido, pedile por escrito qué gastos de destino quedan para vos. Así comparás su precio contra comprar FOB y contratar el flete por tu cuenta."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  # --- Carga suelta
+  - capitulo: "Si mandás carga suelta: peso o volumen"
+    grande: "CARGA SUELTA: W/M"
+    resaltar: "W/M"
+    chico: "Se cobra por tonelada o por metro cúbico: lo que sea mayor"
+    narracion: "¿Y si no llenás un contenedor? En carga suelta, la tarifa viene por W/M: peso o medida. Te cobran por tonelada o por metro cúbico, lo que sea mayor."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "1 TONELADA Y 10 M³ = PAGÁS 10"
+    resaltar: "PAGÁS 10"
+    chico: "Ejemplo de DHL: tarifa 100 USD W/M, 1 tonelada y 10 m³ → 1.000 USD"
+    narracion: "El ejemplo que da DHL: con una tarifa de cien dólares, una carga de una tonelada que ocupa diez metros cúbicos paga por los diez metros cúbicos. Mil dólares. Por eso, si tu carga es liviana y grande, medí bien las cajas antes de pedir precio."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  # --- Ejemplo Montevideo
+  - capitulo: "Ejemplo: dos ofertas para traer un contenedor a Montevideo"
+    grande: "EJEMPLO: 40 PIES ASIA → MONTEVIDEO"
+    resaltar: "MONTEVIDEO"
+    chico: "Compra FOB · embarque el 10 de diciembre · números de ejemplo (el THC y el GRI son reales)"
+    narracion: "Ahora, el ejemplo. Una importadora de Montevideo compra FOB en Asia y va a embarcar un contenedor de cuarenta pies el diez de diciembre. Pide dos cotizaciones. Los números son de ejemplo, pero el THC y la suba de tarifa son reales."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+  - grande: "OFERTA A: 3.050 USD"
+    resaltar: "3.050 USD"
+    chico: "Flete 2.600 + BAF 450 · gastos de destino \"según tarifa\" · válida hasta el 30/11 · 7 días libres"
+    narracion: "Oferta A: flete de dos mil seiscientos dólares, más cuatrocientos cincuenta de BAF. Tres mil cincuenta. Abajo, en letra chica: gastos de destino según tarifa, válida hasta el treinta de noviembre, y siete días libres."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 1
+  - grande: "OFERTA B: 3.250 USD"
+    resaltar: "3.250 USD"
+    chico: "Todo incluido hasta Montevideo: flete, BAF, THC de destino y documentación · válida hasta el 31/12 · 14 días libres"
+    narracion: "Oferta B: tres mil doscientos cincuenta dólares, todo incluido hasta Montevideo: flete, BAF, THC de destino y documentación. Válida hasta el treinta y uno de diciembre, con catorce días libres. A primera vista, la A es doscientos dólares más barata."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "A REAL: 3.050 + 370 + 90 = 3.510"
+    resaltar: "3.510"
+    chico: "Sumale el THC de destino y la documentación (90 USD, ejemplo)"
+    narracion: "Ahora sumemos lo que la oferta A no dice. Trescientos setenta de THC de destino, y digamos noventa de documentación. Ya estás en tres mil quinientos diez. La barata ya es doscientos sesenta dólares más cara."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 5
+  - grande: "VENCIDA + GRI = 4.510 USD"
+    resaltar: "4.510 USD"
+    chico: "Embarca el 10/12 con una oferta que vencía el 30/11: si le aplican la suba de 1.000 USD por contenedor"
+    narracion: "Y falta lo peor. La oferta A vencía el treinta de noviembre, y el barco sale el diez de diciembre. Si al recotizar le aplican la suba de mil dólares por contenedor, la cuenta llega a cuatro mil quinientos diez. Mil doscientos sesenta dólares más que la B."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 3
+  - grande: "Y 7 DÍAS LIBRES CONTRA 14"
+    resaltar: "7 CONTRA 14"
+    chico: "Con menos días libres, cualquier demora en aduana se paga en demora del contenedor"
+    narracion: "Y todavía hay una diferencia que no está en la cuenta: siete días libres contra catorce. Si el despacho se atrasa una semana, con la A empezás a pagar demora del contenedor. Con la B, no."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 6
+  # --- Cómo comparar
+  - capitulo: "Cómo comparar dos ofertas: 6 preguntas"
+    grande: "LA PLANILLA: 6 PREGUNTAS"
+    resaltar: "6 PREGUNTAS"
+    chico: "Hacéselas a cada oferta, en la misma planilla"
+    narracion: "Entonces, ¿cómo se comparan dos ofertas sin equivocarse? Poné las dos en una planilla, y hacéle a cada una las mismas seis preguntas."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "1 · 2 · 3"
+    chico: "1. ¿Mismo tramo? (puerto a puerto o puerta a puerta) · 2. ¿Qué recargos incluye y cuánto valen hoy? · 3. ¿Qué gastos de destino faltan?"
+    narracion: "Uno: ¿cubren el mismo tramo, puerto a puerto o hasta tu depósito? Dos: ¿qué recargos incluye, y cuánto valen hoy los que no? Tres: ¿qué gastos de destino no están, y quién los cobra?"
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "4 · 5 · 6"
+    chico: "4. ¿Hasta cuándo vale y para qué fecha de embarque? · 5. ¿Cuántos días libres? · 6. ¿Tiempo de viaje y transbordos?"
+    narracion: "Cuatro: ¿hasta cuándo vale, y para qué fecha de embarque? Cinco: ¿cuántos días libres te dan en destino? Y seis: ¿cuánto tarda el viaje, y cuántos transbordos tiene? Recién con las seis respuestas, comparás el total puesto en tu depósito."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 2
+  # --- Errores
+  - capitulo: "Los 6 errores al comparar fletes"
+    grande: "ERRORES 1 Y 2"
+    chico: "1. Comparar solo el flete base · 2. No mirar la validez y embarcar después"
+    narracion: "Y los seis errores típicos. Uno: comparar solo el número grande, el flete base, sin los recargos. Dos: no mirar la fecha de validez, y embarcar después, cuando ya rige la tarifa nueva."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 3
+  - grande: "ERRORES 3 Y 4"
+    chico: "3. No preguntar los gastos de destino · 4. Comparar ofertas con distinto alcance o distinto Incoterm"
+    narracion: "Tres: no preguntar por los gastos de destino, porque el flete está pago. Cuatro: comparar una oferta puerto a puerto contra otra puerta a puerta, o una compra FOB contra una CFR, como si fueran lo mismo."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  - grande: "ERRORES 5 Y 6"
+    chico: "5. Ignorar los días libres · 6. En carga suelta, no medir bien las cajas (W/M)"
+    narracion: "Cinco: ignorar los días libres, que después se pagan en demora. Y seis, en carga suelta: pedir precio con medidas a ojo. Si las cajas miden más de lo que dijiste, te cobran por el volumen real."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 4
+  # --- Cierre
+  - capitulo: "Resumen"
+    grande: "COMPARÁ EL TOTAL, NO EL FLETE"
+    resaltar: "EL TOTAL"
+    chico: "Origen + flete con recargos + destino, puesto en tu depósito"
+    narracion: "En resumen: nunca compares el flete. Compará el total, puesto en tu depósito, con fecha y con letra chica. Si querés una guía y una planilla para comparar cotizaciones, el link está en la descripción. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+    desde: 20
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Te pasan dos cotizaciones para traer tu contenedor, elegís la más barata y terminás pagando más de 1.000 dólares de más. En este video: cómo leer una cotización de flete marítimo línea por línea (origen, flete y destino), qué es cada recargo (BAF, LSS, EBS, PSS, GRI, ETS, THC, documentación y seguridad), quién paga cada línea según el Incoterm, un ejemplo de dos ofertas para traer un contenedor de 40 pies de Asia a Montevideo y los 6 errores al comparar fletes.
+
+  Las 6 preguntas para comparar dos ofertas:
+  1. ¿Cubren el mismo tramo (puerto a puerto o hasta tu depósito)?
+  2. ¿Qué recargos incluye y cuánto valen hoy los que no?
+  3. ¿Qué gastos de destino faltan y quién los cobra?
+  4. ¿Hasta cuándo vale y para qué fecha de embarque?
+  5. ¿Cuántos días libres da en destino?
+  6. ¿Cuánto tarda el viaje y cuántos transbordos tiene?
+
+  Datos verificados: THC de destino de Maersk en Uruguay, 370 USD por contenedor seco desde el 15/10/2026 (aviso de Maersk del 16/9/2026). Suba general (GRI) de 1.000 USD por contenedor de Hapag-Lloyd y CMA CGM desde Asia a ambas costas de Sudamérica, desde el 1/12/2026 (MundoMarítimo, 20/11/2026). Límite de azufre de la OMI: 0,50 % desde el 1/1/2020. EU ETS: las navieras entregan derechos de emisión por el 50 % de las emisiones de los viajes que entran o salen de la UE, con entrada gradual (40 % de las emisiones de 2024, 70 % de las de 2025, 100 % desde las de 2026). Incoterms 2020, CFR B9: el comprador paga los costos de descarga en destino, salvo que estuvieran a cargo del vendedor en el contrato de transporte.
+
+  El ejemplo de las dos ofertas usa números ilustrativos para el flete, el BAF y la documentación; el THC y el GRI son los publicados. Cada naviera y cada agente tiene su propia tarifa: pedila por escrito.
+
+  Fuentes: Maersk (glosario de recargos y aviso de THC en Uruguay), MundoMarítimo, OMI (IMO 2020), Comisión Europea y EMSA (EU ETS en el transporte marítimo), Incoterms® 2020 de la ICC, DHL Global Forwarding (cómo se cobra la carga suelta).
+
+  Imágenes de stock (Pexels): Engin Akyurt, SHVETS production, Kaboompics, Mikhail Nilov, K, Cyriac von Czapiewski, FÁBIO REIS DE ABREU, Kampus Production, RDNE Stock project y los autores de los clips reutilizados, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  #FleteInternacional #ComercioExterior #Importar #Logistica
+fuentes:
+  - https://www.maersk.com/en/solutions/shipping/glossaries/surcharge-definition
+  - https://www.maersk.com/news/articles/2026/09/16/terminal-handling-service-revision-uruguay
+  - https://mundomaritimo.cl/noticias/hapag-lloyd-y-cma-cgm-buscan-elevar-tarifas-en-us1000-por-contenedor-desde-asia-a-america-latina
+  - https://www.imo.org/en/mediacentre/pressbriefings/pages/34-imo-2020-sulphur-limit-.aspx
+  - https://climate.ec.europa.eu/areas-action/transport-decarbonisation/reducing-emissions-shipping-sector/faq-maritime-transport-eu-emissions-trading-system-ets_en
+  - https://www.emsa.europa.eu/reducing-emissions/extension-ets.html
+  - https://cdn.thuvienphapluat.vn//uploads/Hoidapphapluat/2024/TTTT/240914/2020-Incoterms.pdf
+  - https://www.dhl.com/cn-en/home/global-forwarding/freight-forwarding-education-center/the-cost-drivers-of-lcl-rates.html
+creditos:
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-video-footage-of-a-smokestack-6618025/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/commercial-trucks-lining-up-on-a-weighing-scale-for-crops-valuation-3817901/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
