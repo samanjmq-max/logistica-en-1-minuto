@@ -1,0 +1,72 @@
+titulo: "ZONA FRANCA: entrás sin impuestos y salís pagando 💸"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "La zona franca no ahorra impuestos si la mercadería se vende en el país: sacarla hacia el país es importar y paga como cualquier importación (en Uruguay, Ley 15.921 art. 22); lo que da es pagar a medida que se saca, y solo se ahorra si se revende al exterior. Antes de guardar ahí, decidir adónde va la mercadería."
+  util: 4
+  llamativo: 4
+  gancho: "Guardaste tu mercadería en zona franca para no pagar impuestos y, cuando la vendés en el país, pagás igual."
+  aprendi: "La ley uruguaya lo dice textual: lo que sale de zona franca hacia el resto del país 'se considera importación a todos sus efectos', y lo que sale al exterior lo hace 'en cualquier tiempo, exento de todo tributo' (art. 22). O sea que la zona franca posterga los impuestos del mercado local, no los borra. Y adentro está prohibido el comercio al por menor (art. 37): no se puede abrir un local para el público."
+  referencia: "En el nicho hispano la zona franca se publica como lista de beneficios (sitios de operadores de zonas francas y de promoción de inversiones, WebSearch). Mecanismo tomado, sin copiar texto: desmentir lo que creés ('zona franca = sin impuestos') + plata con contraste en 3 s (entrás sin impuestos y salís pagando) + la regla de la ley en la escena 2 + un ejemplo con números (contenedor de 50.000, sacás 5.000 por mes) + objeto visible en el primer cuadro (patio de contenedores visto desde arriba, clip nunca usado)."
+escenas:
+  - grande: "ZONA FRANCA"
+    resaltar: "ZONA FRANCA"
+    chico: "Entrás sin impuestos… y cuando vendés en el país, pagás igual"
+    narracion: "Guardaste tu mercadería en zona franca para no pagar impuestos. Y al venderla en el país, pagás igual."
+    clip: https://videos.pexels.com/video-files/35213929/14917781_1080_1920_30fps.mp4
+  - grande: "SACAR = IMPORTAR"
+    resaltar: "= IMPORTAR"
+    chico: "Uruguay, Ley 15.921, art. 22: hacia el país es importación \"a todos sus efectos\""
+    narracion: "La ley quince mil novecientos veintiuno lo dice: sacarla hacia el país es importar, a todos sus efectos. Pagás como cualquier importación."
+    clip: https://videos.pexels.com/video-files/37651090/15960178_1080_1920_30fps.mp4
+  - grande: "PAGÁS AL SACAR"
+    resaltar: "5.000 DE 50.000"
+    chico: "Ejemplo: contenedor de USD 50.000 · sacás USD 5.000 por mes y pagás sobre esos 5.000"
+    narracion: "La ventaja es cuándo pagás. Contenedor de cincuenta mil dólares: sacás cinco mil por mes y pagás solo sobre esos cinco mil."
+    clip: https://videos.pexels.com/video-files/37805446/16035958_1080_1920_30fps.mp4
+  - grande: "AL EXTERIOR: 0"
+    resaltar: "0"
+    chico: "Si la revendés a otro país, sale exenta de todo tributo (art. 22)"
+    narracion: "Y si la revendés a otro país, sale sin pagar ningún tributo."
+    clip: https://videos.pexels.com/video-files/10451891/10451891-hd_720_1280_30fps.mp4
+    desde: 3
+  - grande: "¿ADÓNDE VA?"
+    resaltar: "¿ADÓNDE VA?"
+    chico: "Al país: postergás · Afuera: ahorrás · Seguí Logística en 1 Minuto"
+    narracion: "Antes de guardar, preguntate adónde va: al país, postergás; afuera, ahorrás. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+descripcion: |
+  ZONA FRANCA: entrás sin impuestos y salís pagando 💸
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Duda: ¿guardar la mercadería en zona franca te ahorra los impuestos? Depende de adónde vaya.
+  · Caso Uruguay (Ley 15.921 de Zonas Francas, art. 21): lo que entra a la zona franca desde el exterior no paga tributos de importación.
+  · Art. 22: lo que sale de la zona franca hacia el resto del país "se considera importación a todos sus efectos". Si vendés en el país, pagás como cualquier importación: la zona franca no te ahorra el impuesto, te lo posterga.
+  · La ventaja para el mercado local es pagar a medida que sacás. Ejemplo (números ilustrativos): un contenedor de USD 50.000; si sacás USD 5.000 por mes, pagás impuestos sobre esos 5.000 y no sobre los 50.000 el primer día.
+  · Art. 22: lo que sale hacia el exterior puede salir "en cualquier tiempo, exento de todo tributo". Si revendés a otro país, ahí sí ahorrás.
+  · Art. 37: dentro de las zonas francas está prohibido el comercio al por menor.
+  · Acción: antes de guardar en zona franca, definí adónde va la mercadería (al país o afuera) y hacé la cuenta con tu despachante: cada salida al país es una importación con su trámite.
+  · En otros países las reglas de cada zona franca cambian: consultá a la aduana de tu país.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: Efrem Efre, TwoSix ZeroFive y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #ZonaFranca #Aduana #Importar
+fuentes:
+  - https://impo.com.uy/bases/leyes/15921-1987
+  - https://impo.com.uy/bases/decretos/309-2018
+  - https://www.gub.uy/ministerio-economia-finanzas/institucional/normativa/ley-15921-fecha-17121987-aprobacion-ley-zonas-francas-0
+creditos:
+  - https://www.pexels.com/video/aerial-view-of-shipping-containers-in-sweden-35213929/
+  - https://www.pexels.com/video/industrial-forklift-operation-at-shipping-yard-37651090/
+  - https://www.pexels.com/video/warehouse-workers-loading-cargo-containers-37805446/
+  - https://www.pexels.com/video/container-ship-being-loaded-10451891/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
