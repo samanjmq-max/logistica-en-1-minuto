@@ -193,7 +193,7 @@ Formato: **la duda → los pasos → el error a evitar**. Para personas y peque�
 | 056 | Cuánto espacio necesitás para arrancar un depósito | El error de alquilar de más (o de menos) | Pendiente |
 | 057 | Recargo de guerra vs. recargo de emergencia por combustible (prioridad 4 del 17/11) | RECARGO ORMUZ: tu barco no pasa y pagás igual | Publicado (2026-11-25 19:00 por vidIQ en YouTube, Instagram y TikTok; 35 s; pin de Pinterest 19:05 en Metricool) |
 | 059 | Noticia: tasa de gestión de la UE (2 € por artículo desde el 1/11/2026) + derecho fijo de 3 € en envíos hasta 150 €; el artículo se cuenta por código arancelario | TASA TEMU: camiseta y reloj pagan el doble | Programado 2026-12-10 19:00 por vidIQ en YouTube, Instagram y TikTok (29,6 s; https://www.youtube.com/watch?v=ZePmrK2T5JA, posts dcfeba19 y 63a4e9b1; pin de Pinterest 19:05 en Metricool) |
-| 060 | Regalo o compra a México por paquetería (enfoque: el país de envío decide; 33,5 % sin tratado, T-MEC 0 % hasta 50 USD, 17 % y 19 %; la tasa va sobre todo el valor) | REGALO A MÉXICO: desde China pagás 33,5 % | Renderizando (para el 2026-12-15 19:00) |
+| 060 | Regalo o compra a México por paquetería (enfoque: el país de envío decide; 33,5 % sin tratado, T-MEC 0 % hasta 50 USD, 17 % y 19 %; la tasa va sobre todo el valor) | REGALO A MÉXICO: desde China pagás 33,5 % | Programado 2026-12-15 19:00 por vidIQ en YouTube, Instagram y TikTok (29,9 s, 90 palabras; https://www.youtube.com/watch?v=7VsoLy24Dyc, posts b559df6a y 53b175be; apertura 6099389 nunca usada para abrir; pin de Pinterest 19:05 en Metricool) |
 
 
 ## Videos largos (horizontales, 8 a 10 minutos)
