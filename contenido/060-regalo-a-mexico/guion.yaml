@@ -1,0 +1,70 @@
+titulo: "REGALO A MÉXICO: desde China pagás 33,5 % 🎁"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de comprar o mandar un regalo a México por paquetería, mirar desde qué país sale el envío y cuánto vale: desde EE. UU. o Canadá hasta 50 USD no paga impuestos; desde un país sin tratado (China, por ejemplo) paga 33,5 % sobre todo el valor."
+  util: 4
+  llamativo: 5
+  gancho: "Regalo de 50 dólares a México: desde EE. UU., cero impuestos; desde China, 16,75."
+  aprendi: "La tasa global es un porcentaje sobre TODO el valor, no sobre lo que pasa del límite: un envío desde EE. UU. de 51 USD paga 17 % de los 51. Y lo que decide es desde dónde viene el envío según la guía, no la marca. Además, desde el 15/8/2025 el componente de arancel dentro de la tasa pasó de 1,8 % a 14,5 %, por eso de 19 % a 33,5 %."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): serie reconocible con el mismo prefijo que el Short más visto de la semana 30/11-6/12 (045 'REGALO A EE. UU.', 386 vistas), país en las dos primeras palabras, plata con contraste en los primeros 3 s (0 vs. 16,75 USD), el número prometido en la escena 2 (regla 5). En la prensa mexicana el tema se cuenta como 'tus paquetes de Shein y Temu pagarán 33,5 %'; el ángulo propio es el contraste por país de salida y que la tasa se aplica a todo el valor. Referencia por WebSearch."
+escenas:
+  - grande: "REGALO A MÉXICO"
+    resaltar: "MÉXICO"
+    chico: "Mismo regalo de 50 USD · sale de EE. UU.: 0 · sale de China: 16,75 USD"
+    narracion: "Regalo de cincuenta dólares a México: si sale de Estados Unidos, cero impuestos; si sale de China, dieciséis con setenta y cinco."
+    clip: https://videos.pexels.com/video-files/6099389/6099389-hd_1080_1920_25fps.mp4
+  - grande: "33,5 % SIN TRATADO"
+    resaltar: "33,5 %"
+    chico: "Tasa global por paquetería desde un país sin tratado · vigente desde el 15/8/2025 (regla 3.7.35, RGCE)"
+    narracion: "Desde un país sin tratado, la paquetería paga una tasa global del treinta y tres coma cinco por ciento."
+    clip: https://videos.pexels.com/video-files/11642475/11642475-hd_1080_1920_30fps.mp4
+  - grande: "T-MEC: 0 % HASTA 50"
+    resaltar: "0 %"
+    chico: "Desde EE. UU. o Canadá · hasta 50 USD: 0 % · de 50 a 117: 17 % · de 117 a 2.500: 19 %"
+    narracion: "Desde Estados Unidos o Canadá, hasta cincuenta dólares no paga; de cincuenta a ciento diecisiete, diecisiete por ciento."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+  - grande: "17 % DE TODO"
+    resaltar: "TODO"
+    chico: "La tasa va sobre todo el valor, no sobre lo que pasa de 50 · 51 USD = 8,67 USD"
+    narracion: "Ojo: con un dólar de más, el diecisiete se cobra sobre todo el valor."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+  - grande: "MIRÁ DESDE DÓNDE SALE"
+    resaltar: "DÓNDE"
+    chico: "Cuenta el país de envío de la guía, no la marca · Seguí Logística en 1 Minuto"
+    narracion: "Antes de comprar, fijate desde dónde sale el paquete, no la marca. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/13456113/13456113-hd_720_1280_24fps.mp4
+descripcion: |
+  REGALO A MÉXICO: desde China pagás 33,5 % 🎁
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si mandás o comprás un regalo para alguien en México y llega por paquetería (courier), lo que pagás de impuestos depende de desde qué país sale el envío y de cuánto vale:
+  · Desde un país sin tratado comercial con México (por ejemplo, China): tasa global de 33,5 % sobre el valor (antes 19 %). Rige desde el 15 de agosto de 2025 (regla 3.7.35 de las Reglas Generales de Comercio Exterior, DOF 28/07/2025).
+  · Desde Estados Unidos o Canadá (T-MEC): hasta 50 USD, 0 %; de 50,01 a 117 USD, 17 %; de 117,01 a 2.500 USD, 19 %.
+  · La tasa global es un porcentaje de todo el valor, no solo de lo que pasa del límite: un envío desde EE. UU. de 51 USD paga 17 % de los 51 (8,67 USD).
+  · Acción: antes de comprar, mirá desde dónde se envía el paquete (no la marca) y cuánto vale. La paquetería puede cobrar además su propio cargo por el trámite.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: Laura James y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Aduana #EnvíosInternacionales #México
+fuentes:
+  - https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2025/rgce/rgce/4taRMRGCE_2025.pdf
+  - https://www.fedex.com/content/dam/fedex/lac-latin-america/downloads/2025/MX_ES_2025_8_pdf_NA_Reg-Alert_cus.pdf
+  - https://www.ey.com/content/dam/ey-unified-site/ey-com/es-mx/technical/tax/documents/ey-tax-flash-modificaciones-reglas-generales-comercio-exterior-2025.pdf
+  - https://knr.mx/comercio-exterior/importar-mercancia-de-comercio-electronico-a-mexico/
+  - https://expansion.mx/economia/2026/11/18/mexico-aranceles-china-recaudacion-menor-previsto-hacienda
+creditos:
+  - https://www.pexels.com/video/person-wrapping-christmas-presents-6099389/
+  - https://www.pexels.com/video/airplane-take-off-11642475/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+  - https://www.pexels.com/video/a-man-delivering-a-package-to-a-woman-13456113/
