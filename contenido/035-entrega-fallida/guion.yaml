@@ -1,0 +1,70 @@
+titulo: "ENTREGA FALLIDA: pagaste el envío y vuelve 📦"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Cuando el rastreo dice 'intento de entrega fallido', no esperar a que vuelvan: el plazo para retirarlo ya corre (en el correo de EE. UU., 15 días desde el primer intento; Correos de España, 15 días; UPS hasta 3 intentos y después lo devuelve), así que ese mismo día entrar al rastreo y elegir otra fecha, un punto de retiro o la sucursal."
+  util: 5
+  llamativo: 4
+  gancho: "Fue el repartidor, no había nadie, y pensás que vuelve mañana: el reloj ya corre."
+  aprendi: "En el correo de EE. UU. los 15 días se cuentan desde el PRIMER intento, no desde el último aviso (el segundo aviso llega al día 5, así que te quedan 10); y UPS hace 'hasta' tres intentos 'a su discreción', o sea que pueden ser menos. Además, en un punto de retiro de UPS el paquete espera solo 7 días."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): desmentir lo que creés ('vuelve mañana, no pasa nada'), plata que perdés en los primeros 3 s (pagaste el envío y vuelve al remitente), número en la escena 2 (15 días), gancho desde quien recibe en temporada de regalos (regla 1, como el 045 REGALO A EE. UU.) y objeto visible en el primer cuadro (repartidor tocando el timbre). En el nicho hispano el tema aparece como reclamos de consumidores ('falso intento', 'devuelto sin avisar', listas públicas de la OCU) y como páginas de ayuda de cada empresa; el ángulo propio es la cuenta regresiva y la acción del mismo día. Referencia por WebSearch."
+escenas:
+  - grande: "ENTREGA FALLIDA"
+    resaltar: "FALLIDA"
+    chico: "No había nadie · pagaste el envío · y el paquete puede volver al remitente"
+    narracion: "Fue el repartidor, no había nadie, y pensás que vuelve mañana. Ojo: el reloj ya corre."
+    clip: https://videos.pexels.com/video-files/6405951/6405951-hd_1080_1920_25fps.mp4
+  - grande: "15 DÍAS Y VUELVE"
+    resaltar: "15 DÍAS"
+    chico: "USPS (EE. UU.): 15 días desde el 1.er intento, envíos internacionales 30 · Correos (España): 15 días"
+    narracion: "En el correo de Estados Unidos, un paquete nacional espera quince días, contados desde el primer intento, no desde el último aviso."
+    clip: https://videos.pexels.com/video-files/6406035/6406035-hd_1080_1920_25fps.mp4
+  - grande: "UPS: HASTA 3 INTENTOS"
+    resaltar: "3"
+    chico: "“A su discreción”: pueden ser menos · después del último, vuelve al remitente"
+    narracion: "UPS hace hasta tres intentos, a su criterio, y después lo devuelve."
+    clip: https://videos.pexels.com/video-files/7362668/7362668-hd_1080_1920_24fps.mp4
+  - grande: "ACTUÁ EL MISMO DÍA"
+    resaltar: "MISMO DÍA"
+    chico: "Rastreo con tu número → otra fecha, punto de retiro o sucursal · en un punto UPS espera 7 días"
+    narracion: "Ese mismo día, entrá al rastreo con tu número y elegí otra fecha, un punto de retiro o la sucursal."
+    clip: https://videos.pexels.com/video-files/7287302/7287302-hd_1080_1920_25fps.mp4
+  - grande: "EL AVISO ES UN RELOJ"
+    resaltar: "RELOJ"
+    chico: "En otros países y empresas, el plazo está en el aviso · Seguí Logística en 1 Minuto"
+    narracion: "El aviso no pide paciencia: es una cuenta regresiva. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/13456113/13456113-hd_720_1280_24fps.mp4
+descripcion: |
+  ENTREGA FALLIDA: pagaste el envío y vuelve 📦
+
+  "Intento de entrega fallido" no significa "vuelven mañana": desde ese momento corre un plazo, y si no lo retirás, el paquete vuelve al remitente.
+  · Correo de EE. UU. (USPS): en la mayoría de los servicios el segundo aviso llega 5 días después del primero y el envío se guarda 15 días en total, contados desde el primer intento. Después vuelve al remitente. Los envíos internacionales se guardan 30 días.
+  · UPS: hasta tres intentos de entrega "a su discreción"; después del último, lo que no se pudo entregar se devuelve al remitente. Si lo mandás a un UPS Access Point, se guarda 7 días corridos.
+  · Correos (España): si falla la entrega a domicilio, tenés un plazo de 15 días; el segundo intento solo existe si el envío lo incluye.
+  · Acción: el mismo día del aviso, entrá al rastreo con tu número y elegí otra fecha, un punto de retiro o la sucursal. En otros países y empresas, el plazo está en el aviso o en el rastreo: leelo ese día.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: Pavel Danilyuk, RDNE Stock project y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #EntregaFallida #Paquetería #Envíos
+fuentes:
+  - https://faq.usps.com/articles/FAQ/What-are-the-Second-and-Final-Notice-and-Return-Dates-for-Redelivery
+  - https://pe.usps.com/text/IMM/immc7_023.htm
+  - https://www.ups.com/mx/es/support/tracking-support/where-is-my-package/how-to-use-infonotice
+  - https://www.ups.com/us/en/support/tracking-support/where-is-my-package/how-to-use-infonotice
+  - https://www.correos.es/es/es/atencion-al-cliente/recibir/aviso-de-llegada
+creditos:
+  - https://www.pexels.com/video/delivery-guy-ringing-doorbell-6405951/
+  - https://www.pexels.com/video/a-man-delivering-package-6406035/
+  - https://www.pexels.com/video/a-delivery-man-leaves-the-package-infront-of-the-door-7362668/
+  - https://www.pexels.com/video/man-taking-photo-of-the-package-7287302/
+  - https://www.pexels.com/video/a-man-delivering-a-package-to-a-woman-13456113/
