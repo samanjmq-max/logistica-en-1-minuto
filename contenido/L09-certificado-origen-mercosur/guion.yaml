@@ -1,0 +1,324 @@
+titulo: "CERTIFICADO DE ORIGEN: cómo no pagar arancel en el Mercosur y los 7 errores que lo invalidan 🧾"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Saber si su producto califica como originario del Mercosur (las 3 formas del artículo 4, la regla de su NCM y la cuenta del valor máximo de materiales no originarios con el valor CIF de los insumos sobre el valor FOB del producto), pedir la prueba de origen en Uruguay en el orden correcto (declaración jurada, entidad habilitada, certificado digital, plazos de 180 días y 12 meses) y revisar los 7 errores que hacen que el comprador pague el arancel de afuera."
+  util: 5
+  llamativo: 4
+  gancho: "Vendés a Brasil, el Mercosur dice arancel cero, y tu cliente igual paga el arancel completo, como si la mercadería viniera de China: porque el Mercosur no es arancel cero automático, es arancel cero con prueba de origen."
+  aprendi: "Que desde el 18/7/2024 rige un nuevo Régimen de Origen del Mercosur (Decisión CMC 05/23) y cambió plazos que muchos siguen recitando mal: la prueba de origen se emite hasta 180 días desde la fecha de la factura comercial (antes 60) y vale 12 meses desde que se emite (artículo 27). Que ya no se mide el contenido regional sino el valor máximo de materiales no originarios: el valor CIF de importación de esos insumos dividido por el valor FOB del producto (artículo 3 y Apéndice I). Que hay una tolerancia del 10 % del valor FOB para insumos que no cumplen el cambio de clasificación (artículo 6), salvo textiles de los capítulos 50 a 63. Que Uruguay tiene un tratamiento diferenciado: puede usar hasta 50 % de materiales no originarios en los requisitos marcados con asterisco, hasta el 31/12/2032 (Decisión CMC 06/23). Que una entidad no puede emitir el certificado sin una declaración jurada de origen que lo respalde (artículo 31), y que la factura puede venir de un tercer operador, incluso de otro país, si se informa como manda el régimen (artículo 19)."
+  referencia: "Mecanismo de la regla 22, sin copiar texto (vidIQ con 1 crédito, no alcanza para outliers; se usó WebSearch): lo que más aparece esta semana sobre origen son noticias de simplificación de la prueba de origen (Argentina, julio de 2026; el acuerdo interino UE-Mercosur, aplicado en forma provisoria desde el 1/5/2026). Se toman tres mecanismos: 'desmentir lo que te dijeron' (el Mercosur no es arancel cero automático), plata que perdés en el primer cuadro (tu cliente paga el arancel de afuera) y la noticia del nicho con fecha y fuente oficial como gancho de la segunda mitad (plazos nuevos del régimen y el acuerdo con Europa). Estructura de 'checklist de errores' al final, numerada, para abrir un gancho nuevo cada 2 a 3 minutos."
+miniatura:
+  arriba: "MERCOSUR ≠ ARANCEL 0"
+  abajo: "Certificado de origen sin errores"
+escenas:
+  # --- Intro
+  - capitulo: "El Mercosur no es arancel cero automático"
+    grande: "MERCOSUR: TU CLIENTE PAGA ARANCEL IGUAL"
+    resaltar: "PAGA ARANCEL"
+    chico: "Sin prueba de origen válida, paga como si la mercadería viniera de afuera"
+    narracion: "Vendés a Brasil. El Mercosur dice arancel cero. Y tu cliente igual paga el arancel completo, como si la mercadería viniera de China. ¿Qué pasó? Que el Mercosur no es arancel cero automático."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+  - grande: "ARANCEL CERO = CON PRUEBA DE ORIGEN"
+    resaltar: "PRUEBA DE ORIGEN"
+    chico: "Certificado de origen o declaración de origen, según el Régimen de Origen del Mercosur"
+    narracion: "Es arancel cero con prueba de origen. Si el papel que demuestra que tu producto es del Mercosur falta, está vencido, o tiene un dato que no coincide con la factura, la aduana de Brasil cobra el arancel de afuera. Y la próxima compra se la hacen a otro."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 6
+  - grande: "LAS REGLAS CAMBIARON EN 2024"
+    resaltar: "CAMBIARON"
+    chico: "Nuevo Régimen de Origen del Mercosur: Decisión CMC 05/23, vigente desde el 18/7/2024"
+    narracion: "Y ojo, porque las reglas cambiaron. Desde el dieciocho de julio de dos mil veinticuatro rige un nuevo Régimen de Origen del Mercosur, y muchos siguen repitiendo los plazos viejos."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 2
+  - grande: "EN ESTE VIDEO"
+    chico: "Cuándo tu producto es del Mercosur · la cuenta del 'máximo de materiales de afuera' · cómo se pide en Uruguay · si importás · 7 errores"
+    narracion: "En este video vas a ver cuándo tu producto cuenta como del Mercosur, la cuenta que decide si califica, un ejemplo con números de una fábrica uruguaya, cómo se pide el certificado en Uruguay paso a paso, qué revisar si importás, y los siete errores que lo invalidan."
+    clip: https://videos.pexels.com/video-files/7183495/7183495-hd_2048_1080_24fps.mp4
+  # --- Qué es
+  - capitulo: "Qué es la prueba de origen y para qué sirve"
+    grande: "PRUEBA DE ORIGEN = PASAPORTE DEL PRODUCTO"
+    resaltar: "PASAPORTE"
+    chico: "Demuestra que el producto cumple las reglas de origen del acuerdo"
+    narracion: "La prueba de origen es como el pasaporte del producto. No dice dónde se embarcó, ni de dónde es la empresa que lo vende: dice que el producto cumple las reglas de origen del acuerdo. Sin eso, no hay preferencia."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "2 FORMAS: CERTIFICADO O DECLARACIÓN"
+    resaltar: "CERTIFICADO O DECLARACIÓN"
+    chico: "Certificado: lo emite una entidad habilitada · Declaración: la firma el exportador (en Uruguay, optativa desde el 1/10/2026)"
+    narracion: "El régimen admite dos formas. El certificado de origen, que emite una entidad habilitada. Y la declaración de origen, la autocertificación, que firma el propio exportador. En Uruguay, la declaración se puede usar en el Mercosur desde el primero de octubre de dos mil veintiséis, en forma optativa."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+    desde: 2
+  - grande: "63.824 CERTIFICADOS EN UN AÑO"
+    resaltar: "63.824"
+    chico: "Uruguay, 2024: el 63 % para el Mercosur (MEF)"
+    narracion: "No es un trámite raro. En dos mil veinticuatro, Uruguay emitió sesenta y tres mil ochocientos veinticuatro certificados de origen. Casi dos de cada tres fueron para el Mercosur."
+    clip: https://videos.pexels.com/video-files/3817901/3817901-hd_1280_720_30fps.mp4
+    desde: 3
+  # --- Las 3 formas
+  - capitulo: "Las 3 formas de ser 'del Mercosur'"
+    grande: "A. TOTALMENTE OBTENIDO"
+    resaltar: "TOTALMENTE"
+    chico: "Cosechado, nacido y criado, pescado o extraído en un país del Mercosur (artículos 4 y 5)"
+    narracion: "Ahora, la pregunta clave: ¿tu producto es del Mercosur? El régimen da tres caminos. El primero: productos totalmente obtenidos en la región. Lo que se cosecha, los animales nacidos y criados acá, la pesca, los minerales."
+    clip: https://videos.pexels.com/video-files/11564291/11564291-hd_1280_720_30fps.mp4
+  - grande: "B. SOLO CON MATERIALES ORIGINARIOS"
+    resaltar: "SOLO"
+    chico: "Fabricado en la región exclusivamente con insumos que ya son del Mercosur"
+    narracion: "El segundo: productos fabricados en la región solamente con materiales que ya son originarios. Por ejemplo, un queso hecho con leche uruguaya, o un mueble hecho con madera y herrajes del Mercosur."
+    clip: https://videos.pexels.com/video-files/10416700/10416700-hd_1280_720_50fps.mp4
+    desde: 2
+  - grande: "C. CON INSUMOS DE AFUERA + PROCESO SUFICIENTE"
+    resaltar: "PROCESO SUFICIENTE"
+    chico: "Tiene que cumplir el requisito específico de su código NCM (Apéndice II)"
+    narracion: "Y el tercero, el más común: productos que usan insumos de afuera del Mercosur. Esos califican solo si el proceso que hiciste acá es suficiente. Y qué es suficiente lo decide una regla específica para el código NCM de tu producto."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+  - grande: "NO ALCANZA CON EMBALAR"
+    resaltar: "EMBALAR"
+    chico: "Embalar, fraccionar, separar, marcar, armar surtidos o montajes simples no dan origen (artículo 8)"
+    narracion: "Y una advertencia. Comprar en China, cambiar la caja y poner tu etiqueta no hace uruguayo a nada. Embalar, fraccionar, separar, marcar o hacer un montaje simple no dan origen."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+  # --- La regla de tu NCM
+  - capitulo: "La regla de tu NCM y la cuenta del 'máximo de afuera'"
+    grande: "BUSCÁ TU NCM EN EL APÉNDICE II"
+    resaltar: "APÉNDICE II"
+    chico: "Requisito específico de origen: cambio de clasificación y/o máximo de materiales no originarios"
+    narracion: "Entonces, el primer paso práctico: buscá tu código NCM en el Apéndice dos del régimen. Ahí vas a encontrar uno de dos tipos de regla, o los dos juntos."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 12
+  - grande: "REGLA 1: CAMBIO DE PARTIDA"
+    resaltar: "CAMBIO"
+    chico: "Los insumos de afuera tienen que tener un código distinto al del producto final"
+    narracion: "La primera es el cambio de clasificación. Los insumos de afuera tienen que entrar con un código y el producto tiene que salir con otro. Tela importada que se convierte en mochila: cambió de código, hubo transformación."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - grande: "TOLERANCIA: 10 % DEL FOB"
+    resaltar: "10 %"
+    chico: "Insumos que no cumplen el cambio de código: hasta 10 % del valor FOB (salvo textiles, capítulos 50 a 63)"
+    narracion: "Y si algún insumo de afuera no cumple el cambio de código, hay una tolerancia: puede llegar hasta el diez por ciento del valor FOB del producto. Menos en textiles, donde esa tolerancia no se aplica."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "REGLA 2: MÁXIMO DE MATERIALES DE AFUERA"
+    resaltar: "MÁXIMO"
+    chico: "Valor CIF de los insumos no originarios ÷ valor FOB del producto × 100"
+    narracion: "La segunda regla es un porcentaje máximo de materiales de afuera. La cuenta es simple: el valor CIF al que importaste los insumos de afuera, dividido el valor FOB del producto que exportás, por cien. Ese resultado no puede pasar el máximo de tu código."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "URUGUAY: HASTA 50 % HASTA 2032"
+    resaltar: "50 %"
+    chico: "Tratamiento diferenciado (Decisión CMC 06/23): en los requisitos con asterisco, hasta el 31/12/2032"
+    narracion: "Y un dato que muchos no conocen. Uruguay tiene un tratamiento diferenciado: en los requisitos marcados con asterisco, puede usar hasta cincuenta por ciento de materiales de afuera, hasta el treinta y uno de diciembre de dos mil treinta y dos. Fijate si tu código tiene asterisco."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 9
+  # --- Ejemplo
+  - capitulo: "Ejemplo: una fábrica de Canelones vende a Brasil"
+    grande: "EJEMPLO: MOCHILAS A BRASIL"
+    resaltar: "BRASIL"
+    chico: "Números de ejemplo · supongamos un máximo de 40 % de materiales de afuera para ese código"
+    narracion: "Vamos a un ejemplo. Los números son ilustrativos. Una fábrica de Canelones hace mochilas y vende un lote a Brasil por veinte mil dólares FOB. Supongamos que la regla de su código pide cambio de partida y un máximo de cuarenta por ciento de materiales de afuera."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  - grande: "9.000 ÷ 20.000 = 45 %"
+    resaltar: "45 %"
+    chico: "La tela vino de China: 9.000 USD CIF · máximo 40 % → NO CALIFICA"
+    narracion: "La tela vino de China, y le costó nueve mil dólares CIF. Nueve mil dividido veinte mil: cuarenta y cinco por ciento. Se pasó del cuarenta. No califica, y su cliente en Brasil paga el arancel de afuera."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 2
+  - grande: "¿CUÁNTO PIERDE? EL ARANCEL ENTERO"
+    resaltar: "ENTERO"
+    chico: "Ejemplo: con un arancel de afuera de 18 %, son 3.600 USD por lote de 20.000"
+    narracion: "¿Y cuánto se pierde? Si el arancel de afuera para ese producto fuera, digamos, de dieciocho por ciento, son tres mil seiscientos dólares por cada lote. Plata que paga tu cliente, y que la próxima vez te descuenta del precio o se la ahorra comprándole a otro."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 7
+  - grande: "SOLUCIÓN: MITAD DE LA TELA DEL MERCOSUR"
+    resaltar: "MERCOSUR"
+    chico: "4.500 USD de afuera ÷ 20.000 = 22,5 % → CALIFICA (pedí el certificado de origen de la tela)"
+    narracion: "¿La solución? Si compra la mitad de la tela en Brasil o en Argentina, con su propio certificado de origen, lo de afuera baja a cuatro mil quinientos dólares. Veintidós coma cinco por ciento. Ahora sí califica. Y la cuenta se hace antes de cotizar, no cuando el camión está en la frontera."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 6
+  # --- Cómo se pide en Uruguay (suscripción)
+  - capitulo: "Cómo se pide en Uruguay, paso a paso"
+    grande: "AHORA, EL TRÁMITE (Y LOS PLAZOS NUEVOS)"
+    resaltar: "PLAZOS NUEVOS"
+    chico: "Declaración jurada · entidad habilitada · certificado digital · 180 días · 12 meses"
+    narracion: "Hasta acá, si tu producto califica. Ahora viene lo que más plata ahorra: cómo se pide, con los plazos nuevos, y los siete errores que lo invalidan. Si esto te sirve, suscribite a Logística en 1 Minuto. Cada semana, una guía como esta."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 14
+  - grande: "PASO 1: DECLARACIÓN JURADA DE ORIGEN"
+    resaltar: "DECLARACIÓN JURADA"
+    chico: "La entidad no puede emitir el certificado sin una declaración jurada que lo respalde (artículo 31)"
+    narracion: "Paso uno: la declaración jurada de origen. El productor declara qué insumos usa, de dónde vienen y cuánto cuestan. Sin esa declaración, la entidad no puede emitir el certificado. Hacela una vez por producto, bien hecha, y actualizala si cambiás de proveedor."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 8
+  - grande: "PASO 2: UNA ENTIDAD HABILITADA"
+    resaltar: "ENTIDAD"
+    chico: "Cámara de Industrias · Cámara Mercantil · Cámara Nacional de Comercio y Servicios · Unión de Exportadores · MIEM · MGAP (Decreto 182/016)"
+    narracion: "Paso dos: pedís el certificado a una entidad habilitada. En Uruguay son la Cámara de Industrias, la Cámara Mercantil de Productos del País, la Cámara Nacional de Comercio y Servicios, la Unión de Exportadores, y los ministerios de Industria y de Ganadería."
+    clip: https://videos.pexels.com/video-files/8170593/8170593-hd_1920_1080_25fps.mp4
+  - grande: "PASO 3: DIGITAL, NO PAPEL"
+    resaltar: "DIGITAL"
+    chico: "Certificado de origen digital obligatorio de Uruguay a Argentina y Brasil (desde 2020) y a Paraguay (desde 2024)"
+    narracion: "Paso tres: el certificado sale digital. Para exportar a Argentina y a Brasil, el certificado de origen digital es obligatorio desde dos mil veinte. Para Paraguay, desde abril de dos mil veinticuatro. El papel queda para excepciones."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 18
+  - grande: "180 DÍAS DESDE LA FACTURA"
+    resaltar: "180 DÍAS"
+    chico: "Plazo para emitir la prueba de origen, contado desde la factura comercial (antes eran 60) · artículo 27"
+    narracion: "Y los plazos nuevos. La prueba de origen se puede emitir hasta ciento ochenta días después de la fecha de la factura comercial. Antes eran sesenta. Si alguien te dice que tenés dos meses, te está hablando del régimen viejo."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+    desde: 5
+  - grande: "VALE 12 MESES"
+    resaltar: "12 MESES"
+    chico: "Validez desde la emisión (antes 180 días) · artículo 27"
+    narracion: "Y una vez emitida, vale doce meses. Antes eran ciento ochenta días. Igual, no lo dejes para el final: el origen se declara en el despacho, así que tiene que estar listo antes de que la mercadería cruce."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+    desde: 3
+  - grande: "ANTES DE QUE CRUCE: COMPARÁ 4 DATOS"
+    resaltar: "4 DATOS"
+    chico: "Código NCM · número y fecha de factura · descripción · fecha de emisión y vencimiento, contra el despacho"
+    narracion: "Y antes de que la mercadería cruce, poné el certificado al lado de la factura y del despacho, y compará cuatro datos: el código NCM, el número y la fecha de la factura, la descripción del producto, y las fechas de emisión y vencimiento. Si uno no coincide, se corrige ahora, no en la aduana de destino."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 3
+  # --- Si importás
+  - capitulo: "Si importás desde Brasil o Argentina"
+    grande: "SI IMPORTÁS: PEDILO ANTES DE PAGAR"
+    resaltar: "ANTES DE PAGAR"
+    chico: "Sin prueba de origen, en tu despacho pagás el arancel de afuera"
+    narracion: "¿Y si estás del otro lado, importando desde Brasil o Argentina? Pedí el certificado de origen antes de pagar, y que esté en la orden de compra. Si llega sin él, en tu despacho pagás el arancel de afuera."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "PEDILE AL PROVEEDOR UNA COPIA ANTES DEL EMBARQUE"
+    resaltar: "ANTES DEL EMBARQUE"
+    chico: "Revisá emisor, código, factura y fechas mientras todavía se puede corregir"
+    narracion: "Un consejo práctico: pedile al proveedor una copia del certificado antes de que embarque, y pasásela a tu despachante. Si tiene un error, en origen se arregla en un día. En tu despacho, con la mercadería parada, cuesta mucho más."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+    desde: 10
+  - grande: "VIAJE DIRECTO (O TRÁNSITO CONTROLADO)"
+    resaltar: "DIRECTO"
+    chico: "Puede pasar por otro país solo bajo control aduanero, sin otras operaciones que cargar, descargar o conservar (artículo 18)"
+    narracion: "Revisá también el viaje. La mercadería tiene que ir directo de un país del Mercosur al otro. Puede pasar por un tercer país, pero bajo control aduanero, y sin más operaciones que cargar, descargar o conservarla."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 4
+  - grande: "¿FACTURA DE OTRO PAÍS? SE PUEDE"
+    resaltar: "SE PUEDE"
+    chico: "Tercer operador del Mercosur o de afuera: se acepta si se informa como pide el régimen (artículo 19)"
+    narracion: "¿Y si la factura te la manda una empresa de otro país, por ejemplo la casa matriz en Panamá? Se puede. El régimen acepta un tercer operador, siempre que figure como manda el instructivo del certificado. Lo que no vale es que un distribuidor revenda algo fabricado fuera del Mercosur como si fuera de acá."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 9
+  # --- Errores
+  - capitulo: "Los 7 errores que lo invalidan"
+    grande: "ERRORES 1 Y 2"
+    chico: "1. El código NCM del certificado no coincide con el del despacho · 2. Número o fecha de factura distintos (por ejemplo, después de refacturar)"
+    narracion: "Y los siete errores que lo invalidan. Uno: el código NCM del certificado es distinto del que figura en el despacho. Dos: el número o la fecha de la factura no coinciden, algo muy común cuando se refactura después de emitir el certificado."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 24
+  - grande: "ERRORES 3 Y 4"
+    chico: "3. Emitido fuera de plazo o vencido al despachar · 4. Descripción tan genérica que no se puede vincular con la factura"
+    narracion: "Tres: certificado emitido fuera de plazo, o vencido cuando se hace el despacho. Cuatro: una descripción tan genérica, como repuestos o mercadería varia, que la aduana no puede vincularla con la factura."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 14
+  - grande: "ERRORES 5, 6 Y 7"
+    chico: "5. Criterio de origen equivocado para ese código · 6. Productos de afuera solo embalados o revendidos · 7. Viaje con operaciones en un tercer país"
+    narracion: "Cinco: marcar un criterio de origen que no corresponde a ese código. Seis: certificar algo que solo se embaló o se revendió. Y siete: un viaje que pasó por otro país y allí lo manipularon fuera de control aduanero."
+    clip: https://videos.pexels.com/video-files/3817901/3817901-hd_1280_720_30fps.mp4
+    desde: 8
+  - grande: "¿SE ARREGLA? A VECES"
+    resaltar: "A VECES"
+    chico: "Un error formal puede corregirse con un certificado de reemplazo · si no califica, se cobran los aranceles de terceros países y hay sanciones (artículo 43)"
+    narracion: "¿Tiene arreglo? A veces. Un error de forma se puede corregir con un certificado de reemplazo, y el nuevo régimen pone el foco en lo sustancial, no en la coma. Pero si se comprueba que el producto no califica, se cobran los aranceles de afuera y hay sanciones."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+    desde: 6
+  - grande: "GUARDÁ TODO 5 AÑOS"
+    resaltar: "5 AÑOS"
+    chico: "Facturas de insumos, costos y listas de materiales: la aduana puede verificar después (artículo 32)"
+    narracion: "Y guardá los papeles que respaldan tu origen, como facturas de insumos, costos y listas de materiales, por cinco años. La verificación puede llegar mucho después del embarque."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+  # --- Europa
+  - capitulo: "Bonus: si exportás a Europa"
+    grande: "EUROPA: OTRO ACUERDO, OTRA PRUEBA"
+    resaltar: "OTRA PRUEBA"
+    chico: "Acuerdo interino UE-Mercosur, aplicación provisional desde el 1/5/2026 (Agencia Tributaria de España)"
+    narracion: "Un bonus, si vendés a Europa. Desde el primero de mayo de dos mil veintiséis se aplica en forma provisoria el acuerdo interino entre la Unión Europea y el Mercosur. Y ahí la prueba es otra: una comunicación sobre el origen que hace el exportador."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+    desde: 6
+  - grande: "CON TU RUT Y TU FIRMA"
+    resaltar: "RUT"
+    chico: "El exportador uruguayo indica su RUT, nombre y firma · la UE acepta además un certificado durante 3 años de transición"
+    narracion: "El exportador uruguayo tiene que poner su RUT, su nombre y su firma, sea cual sea el valor del envío. Durante tres años de transición, Europa también acepta un certificado de origen. Las reglas de origen son las de ese acuerdo, no las del Mercosur: revisalas aparte."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+    desde: 10
+  # --- Cierre
+  - capitulo: "Resumen"
+    grande: "CALIFICA → DECLARÁ → CERTIFICÁ → REVISÁ"
+    resaltar: "REVISÁ"
+    chico: "Regla de tu NCM · declaración jurada · entidad y certificado digital · NCM, factura y fechas iguales al despacho"
+    narracion: "En resumen: primero hacé la cuenta con la regla de tu código, después la declaración jurada, después el certificado, y antes de que cruce, compará código, factura y fechas con el despacho. Si querés una guía y una planilla para calcular tus costos de comercio exterior, el link está en la descripción. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+    desde: 8
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Vendés a Brasil, el Mercosur dice arancel cero y tu cliente igual paga el arancel de afuera: el Mercosur no es arancel cero automático, es arancel cero con prueba de origen. En este video: las 3 formas de que un producto sea originario del Mercosur, la regla de tu código NCM y la cuenta del máximo de materiales no originarios, un ejemplo con números de una fábrica de Canelones que vende a Brasil, cómo se pide el certificado en Uruguay paso a paso con los plazos nuevos, qué revisar si importás y los 7 errores que lo invalidan.
+
+  Datos clave (Régimen de Origen del Mercosur, Decisión CMC 05/23, vigente desde el 18/7/2024):
+  · Tres criterios (artículo 4): totalmente obtenidos; elaborados solo con materiales originarios; elaborados con materiales no originarios que cumplen el requisito específico de su NCM (Apéndice II).
+  · Embalar, fraccionar, separar, marcar o montajes simples no confieren origen (artículo 8).
+  · Valor de materiales no originarios: el valor CIF de importación de esos materiales; el máximo se calcula sobre el valor FOB del producto (artículo 3 y Apéndice I).
+  · Tolerancia del 10 % del valor FOB para el cambio de clasificación, salvo los capítulos 50 a 63 (artículo 6).
+  · Uruguay: hasta 50 % de materiales no originarios en los requisitos con asterisco, hasta el 31/12/2032 (Decisión CMC 06/23).
+  · La prueba de origen se emite dentro de los 180 días desde la factura comercial y vale 12 meses desde su emisión (artículo 27).
+  · Las entidades no pueden emitir un certificado sin una declaración jurada de origen que lo sustente (artículo 31). Los respaldos se archivan 5 años (artículo 32).
+  · Expedición directa (artículo 18) y terceros operadores (artículo 19).
+  · Entidades habilitadas en Uruguay (Decreto 182/016): Cámara de Industrias del Uruguay, Cámara Mercantil de Productos del País, Cámara Nacional de Comercio y Servicios, Unión de Exportadores del Uruguay, Dirección Nacional de Industrias (MIEM) y MGAP.
+  · Certificado de origen digital obligatorio de Uruguay a Argentina y Brasil (desde el 1/2/2020) y a Paraguay (desde el 1/4/2024) (MEF).
+  · Autocertificación (declaración de origen) optativa en Uruguay desde el 1/10/2026 en el ACE 18, ACE 2 y ACE 57 (MEF).
+  · Acuerdo interino UE-Mercosur: aplicación provisional desde el 1/5/2026; el exportador uruguayo indica su RUT, nombre y firma en la comunicación sobre el origen (Agencia Tributaria de España).
+
+  El ejemplo de las mochilas usa números ilustrativos y un máximo supuesto de 40 %: el requisito real depende del código NCM de cada producto. Esto es información general, no asesoramiento: confirmá tu caso con la entidad certificadora o tu despachante.
+
+  Fuentes: Régimen de Origen del Mercosur (Decisión CMC 05/23 y Preguntas frecuentes del Mercosur), Decisión CMC 06/23, MEF Uruguay (régimen de origen, certificación de origen digital y autocertificación), Decreto 182/016 (IMPO), Cámara Mercantil de Productos del País, Agencia Tributaria de España.
+
+  Imágenes de stock (Pexels): los autores de los clips, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  #CertificadoDeOrigen #Mercosur #ComercioExterior #Exportar
+fuentes:
+  - https://www.gub.uy/ministerio-economia-finanzas/regimen-origen-del-mercosur-ace-18
+  - https://web.tarifar.com/sistema/leyes/43690
+  - https://www.mercosur.int/politica-comercial/regimen-de-origen-del-mercosur/preguntas-frecuentes-rom
+  - https://camaramercantil.com.uy/wp-content/uploads/2024/07/2024.07.01_Comunicado-nuevo-ROM.pdf
+  - https://www.argentina.gob.ar/normativa/nacional/norma-402016/texto
+  - https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/mercosur-moderniza-su-regimen-origen-establece-nuevos-plazos-tratamiento
+  - https://impo.com.uy/bases/decretos/182-2016/1
+  - https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/certificacion-origen-digital
+  - https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/autocertificacion-origen
+  - https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-10/Meta%202%20-Informe%20-%20Certificados%20de%20Origen%20emitidos%20-%20%28versi%C3%B3n%20no%20confidencial%29.pdf
+  - https://www.comex-consultores.com.ar/certificado-origen-mercosur/
+  - https://sede.agenciatributaria.gob.es/Sede/eu_es/aduanas/novedades/2026/abril/27/acuerdo-interino-ue-mercosur.html
+creditos:
+  - https://www.pexels.com/video/production-line-machine-part-10416700/
+  - https://www.pexels.com/video/a-loaded-grain-truck-entering-a-processing-plant-11564291/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/
+  - https://www.pexels.com/video/commercial-trucks-lining-up-on-a-weighing-scale-for-crops-valuation-3817901/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/a-man-scanning-stocks-in-the-warehouse-4292300/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/woman-writing-on-box-6169096/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/aerial-shot-of-a-highway-7183495/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/group-of-people-shaking-hands-8170593/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
