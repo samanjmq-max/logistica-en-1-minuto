@@ -216,7 +216,7 @@ Para sumar horas de reproducción y cobrar más por vista. Cada uno junta y ampl
 | L06 | EXPORTAR DESDE Uruguay: 7 pasos, los papeles y el certificado de origen que ahora hacés vos (TU Exporta, autocertificación desde el 1/10/2026) | Publicado (2026-12-01 20:30) por vidIQ (9:08 min; https://www.youtube.com/watch?v=f_G0VPL2gk8, post d78c051b) |
 | L07 | INVENTARIO SIN errores: cómo hacer un conteo cíclico paso a paso (sin cerrar el depósito) | Publicado (2026-12-04 20:30) por vidIQ (8:23 min; https://www.youtube.com/watch?v=d-sUfIdxOAs, post 7b5f2138) |
 | L08 | FLETE INTERNACIONAL: cómo leer tu cotización línea por línea y no pagar 1.000 dólares de más (BAF, THC, GRI, recargos y 6 preguntas para comparar dos ofertas) | Programado 2026-12-08 20:30 por vidIQ (8:30 min; https://www.youtube.com/watch?v=gONvl12Vm48, post de01f675) |
-| L09 | CERTIFICADO DE ORIGEN Mercosur: cuándo te ahorra el arancel, cómo se pide en Uruguay y los errores que lo invalidan | En producción (2026-12-10, para el 2026-12-11 20:30) |
+| L09 | CERTIFICADO DE ORIGEN Mercosur: cuándo te ahorra el arancel, cómo se pide en Uruguay y los errores que lo invalidan | Programado 2026-12-11 20:30 por vidIQ (8:51 min; https://www.youtube.com/watch?v=Y1gVGCV7Imk, post 911d139c) |
 | L10 | SEGURO DE CARGA: cuánto cuesta, qué cubre cada cláusula (A, B, C) y cómo reclamar un daño paso a paso | Pendiente |
 | L11 | ENVIAR AL EXTERIOR desde Uruguay: correo, courier o Exporta Fácil, cuánto cuesta y qué papeles lleva tu paquete | Pendiente |
 | L12 | DESPACHANTE DE ADUANA: qué hace, cuánto cobra y cómo elegir uno en Uruguay (y cuándo no lo necesitás) | Pendiente |
