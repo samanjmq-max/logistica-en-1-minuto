@@ -1,0 +1,76 @@
+titulo: "ETIQUETA FRÁGIL: llegó roto y no te pagan 📦"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Embalar un regalo para que aguante golpes y caídas: 5 cm de relleno entre el regalo y cada pared, caja dentro de caja si es vidrio y cinta de embalar en todas las uniones, porque la etiqueta 'frágil' no cambia cómo lo tratan y si se rompe por mal embalaje la empresa no paga."
+  util: 5
+  llamativo: 4
+  gancho: "Le pusiste 'frágil' a tu regalo y llegó roto: la etiqueta sola no lo protege."
+  aprendi: "Las condiciones de servicio de UPS dicen textualmente que no dan manejo especial a los envíos marcados 'Fragile' ni a las flechas de 'este lado arriba' (sección 8), y que no responden por daños de un embalaje inadecuado (exclusión 55.3). Además, que acepten el paquete en el mostrador no significa que esté bien embalado. En el correo de EE. UU. el manejo especial 'frágil' es un servicio extra pago y es 'en la medida de lo posible'."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): desmentir lo que creés (la etiqueta 'frágil' te protege), plata que perdés en los primeros 3 s (llegó roto y no te pagan), número en la escena 2 y 3 (sección de las condiciones y 5 cm), gancho desde quien envía en temporada de regalos (regla 1) y objeto visible en el primer cuadro (plato envuelto en plástico de burbujas). En el nicho hispano el tema aparece como tutoriales largos de 'cómo embalar' y páginas de ayuda de las empresas; el ángulo propio es la letra chica que nadie lee. Referencia por WebSearch."
+escenas:
+  - grande: "ETIQUETA FRÁGIL"
+    resaltar: "FRÁGIL"
+    chico: "Tu regalo llegó roto · y la etiqueta no te sirve para reclamar"
+    narracion: "Le pusiste frágil a tu regalo y llegó roto. La etiqueta sola no lo protege."
+    clip: https://videos.pexels.com/video-files/7217137/7217137-hd_1080_1920_24fps.mp4
+  - grande: "SIN TRATO ESPECIAL"
+    resaltar: "SIN TRATO"
+    chico: "Condiciones de UPS: sin manejo especial por “Fragile” (sección 8) · no responde por embalaje inadecuado (55.3)"
+    narracion: "UPS lo dice en sus condiciones: no da trato especial a lo marcado frágil. Y si se rompe por mal embalaje, no paga."
+    clip: https://videos.pexels.com/video-files/7463930/7463930-hd_1080_1920_30fps.mp4
+  - grande: "5 CM POR LADO"
+    resaltar: "5 CM"
+    chico: "Papel arrugado o relleno: mínimo 5 cm entre el regalo y la caja exterior (guía de UPS)"
+    narracion: "La regla: cinco centímetros de relleno entre el regalo y cada pared de la caja."
+    clip: https://videos.pexels.com/video-files/7876236/7876236-hd_1080_2048_25fps.mp4
+  - grande: "CAJA DENTRO DE CAJA"
+    resaltar: "2 CAJAS"
+    chico: "Vidrio o cerámica: 7,6 cm de relleno alrededor de la caja interior"
+    narracion: "Si es vidrio, caja dentro de caja, con relleno entre las dos."
+    clip: https://videos.pexels.com/video-files/7463925/7463925-hd_1080_1920_30fps.mp4
+  - grande: "CINTA DE EMBALAR"
+    resaltar: "CINTA"
+    chico: "En todas las uniones · nada de cinta de papel, de enmascarar ni celofán"
+    narracion: "Cerrá con cinta de embalar en todas las uniones, nunca con cinta de papel."
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+  - grande: "EMBALÁ PARA UNA CAÍDA"
+    resaltar: "CAÍDA"
+    chico: "Que acepten el paquete no significa que esté bien embalado · Seguí Logística en 1 Minuto"
+    narracion: "Embalá para que aguante una caída. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6342199/6342199-hd_1080_1920_24fps.mp4
+descripcion: |
+  ETIQUETA FRÁGIL: llegó roto y no te pagan 📦
+
+  La etiqueta "frágil" no cambia cómo se maneja tu paquete. Lo que lo protege es el embalaje, y si se rompe por un mal embalaje, el reclamo no prospera.
+  · Condiciones de servicio de UPS (EE. UU.), sección 8: UPS no da manejo especial a los envíos con "Fragile", flechas de orientación ("este lado arriba") ni marcas parecidas. Que acepte el paquete no indica que esté bien embalado.
+  · Sección 55.3: UPS no responde por pérdidas o daños causados por un embalaje inadecuado o inseguro.
+  · En el correo de EE. UU. (USPS), el manejo especial "frágil" es un servicio extra pago, con preferencia "en la medida de lo posible", y no es un seguro.
+  · Cómo embalar (guía de UPS): caja rígida; al menos 5 cm de relleno entre el contenido y la caja exterior; para vidrio o cerámica, caja dentro de caja con 7,6 cm de relleno alrededor de la interior; cinta de embalar en uniones y costuras (nada de cinta de enmascarar, celofán ni papel engomado); quitá etiquetas viejas y poné una copia de la dirección adentro.
+  · En otras empresas y correos, las reglas están en sus condiciones: leelas antes de mandar algo frágil.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: Blue Bird, RDNE Stock project, MART PRODUCTION y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Embalaje #Envíos #Paquetería
+fuentes:
+  - https://ups.com/assets/resources/media/terms_service_us.pdf
+  - https://www.ups.com/ar/es/support/shipping-support/packaging-tips
+  - https://www.ups.com/mx/en/support/shipping-support/packaging-tips
+  - https://about.usps.com/postal-bulletin/2017/pb22473/html/info_002.htm
+creditos:
+  - https://www.pexels.com/video/a-woman-wrapping-a-plate-with-bubble-wrap-7217137/
+  - https://www.pexels.com/video/man-tranferring-glass-in-the-box-7463930/
+  - https://www.pexels.com/video/video-of-a-bubble-wrap-and-bottles-7876236/
+  - https://www.pexels.com/video/a-man-putting-glasses-on-a-box-7463925/
+  - https://www.pexels.com/video/a-man-taping-a-package-7463914/
+  - https://www.pexels.com/video/woman-packing-a-cardboard-box-6342199/
