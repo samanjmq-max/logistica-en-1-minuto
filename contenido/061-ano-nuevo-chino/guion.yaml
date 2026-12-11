@@ -1,0 +1,62 @@
+titulo: "AÑO NUEVO CHINO: tu fábrica cierra en enero 🏮"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa de China, hoy le pide al proveedor por escrito su fecha de cierre y de carga lista por el Año Nuevo Chino 2027 y confirma la reserva del barco en diciembre, porque el cierre real empieza en enero y la producción vuelve recién entre mediados y fines de febrero."
+  util: 5
+  llamativo: 4
+  gancho: "Pedido a China: si no sale antes del Año Nuevo Chino, puede quedar parado hasta fines de febrero."
+  aprendi: "El feriado oficial de 2027 dura 9 días (5 al 13 de febrero, Consejo de Estado de China), pero el problema empieza antes: Maersk avisa que las fábricas se preparan para cerrar durante enero, que los camioneros viajan a su casa antes del feriado y que los itinerarios previos se ajustan desde principios o mediados de enero. La fecha que importa no es la del feriado, es la de carga lista. Y China recupera días trabajando dos domingos (31/1 y 14/2)."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): noticia del nicho con fuente oficial y fecha (aviso del Consejo de Estado del 5/11/2026 y actualización de Maersk del 3/12/2026), nombre propio en las dos primeras palabras del título (como TEMU u ORMUZ); fórmula de 'fecha límite' que circula en notas y columnas sobre importar antes del Año Nuevo Chino ('para vender en marzo, el pedido se cierra en...'), con el ángulo propio de que el cierre real es en enero; consecuencia en la escena 2 (regla 5). El aviso del PSS de Maersk a USD 750/1.500 desde el 10/12 (prioridad del 18/12) no apareció en maersk.com: no se usa. vidIQ con 1 crédito: referencia por WebSearch."
+escenas:
+  - grande: "AÑO NUEVO CHINO"
+    resaltar: "CHINO"
+    chico: "Pedido a China · si no sale antes del feriado, puede quedar parado hasta fines de febrero"
+    narracion: "Pedido a China: si no sale antes del Año Nuevo Chino, puede quedar parado hasta fines de febrero."
+    clip: https://videos.pexels.com/video-files/38362060/16290365_1080_1920_30fps.mp4
+  - grande: "5 AL 13 DE FEBRERO"
+    resaltar: "5 AL 13"
+    chico: "Feriado oficial 2027: 9 días (Consejo de Estado de China) · la producción vuelve de a poco"
+    narracion: "El feriado oficial de 2027 es del cinco al trece de febrero, y la producción vuelve de a poco entre mediados y fines de mes."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - grande: "EL CIERRE ES EN ENERO"
+    resaltar: "ENERO"
+    chico: "Maersk: fábricas que cierran en enero, camioneros que viajan antes y menos lugar en barcos"
+    narracion: "Pero el cierre empieza antes: hay fábricas que paran en enero y los camioneros viajan a su casa antes del feriado."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+  - grande: "PEDÍ LA FECHA HOY"
+    resaltar: "HOY"
+    chico: "Por escrito: cierre, reapertura y carga lista · reservá el barco en diciembre · Seguí Logística en 1 Minuto"
+    narracion: "Hoy pedile a tu proveedor por escrito su fecha de cierre y de carga lista, y confirmá el barco en diciembre. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+descripcion: |
+  AÑO NUEVO CHINO: tu fábrica cierra en enero 🏮
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si importás de China, el Año Nuevo Chino 2027 cae el 6 de febrero. El feriado oficial en China continental va del 5 al 13 de febrero (9 días), y China trabaja el domingo 31 de enero y el domingo 14 de febrero para compensar (aviso del Consejo de Estado del 5/11/2026).
+  · El cierre empieza antes: Maersk avisa que las fábricas se preparan para cerrar durante enero, que los camioneros empiezan a viajar a su casa antes del feriado y que los itinerarios previos al feriado se ajustan desde principios o mediados de enero (menos lugar).
+  · La vuelta es gradual: la producción y la logística se retoman entre mediados y fines de febrero, y el cierre de cada fábrica puede durar más que el feriado oficial.
+  · En Vietnam, el Tet también es a principios de febrero.
+  · Acción: hoy pedile a tu proveedor por escrito su fecha de cierre, de reapertura y de carga lista, y confirmá la reserva del barco en diciembre.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: Dmitriy Steinke y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #ImportarDeChina #AñoNuevoChino #ComercioExterior
+fuentes:
+  - https://www.gov.cn/zhengce/content/202611/content_7085101.htm
+  - https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december
+  - https://www.maersk.com/news/articles/2026/12/08/latin-america-market-update-december
+creditos:
+  - https://www.pexels.com/video/industrial-textile-manufacturing-process-38362060/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
