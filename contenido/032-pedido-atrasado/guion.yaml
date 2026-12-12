@@ -1,0 +1,65 @@
+titulo: "PEDIDO ATRASADO: 4 de cada 100 y Amazon te frena 📦"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Calcular su hora de corte (hora en que pasa el camión, menos lo que tarda en preparar un pedido, menos un margen) para no despachar tarde, sabiendo que Amazon mide el atraso por la confirmación del envío y que arriba del 4 % puede limitarle la cuenta."
+  util: 4
+  llamativo: 4
+  gancho: "Despachás tarde más de 4 de cada 100 pedidos y Amazon te puede limitar la cuenta."
+  aprendi: "Para Amazon un pedido es tardío si la confirmación del envío se hace después de la fecha prevista de envío, aunque el paquete llegue a tiempo: mide cuándo confirmás, no cuándo entrega el correo. Y lo calcula en ventanas de 10 y de 30 días: arriba del 4 % puede perder o limitar el permiso para vender. Una semana mala de fiestas pesa mucho en la de 10 días."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): número concreto y consecuencia de plata en el gancho (4 de cada 100 → la cuenta), desmentir lo que creés (llegó a tiempo y cuenta tarde), cuenta de ejemplo en pantalla aplicable hoy (como el 038). Estructura de la serie 2: problema → causa → solución. vidIQ con 0 créditos: referencia por WebSearch; en el nicho hispano el despacho a tiempo aparece como consejo genérico en blogs de marketplaces (UpSeller, notas para vendedores), casi nunca con la regla de la confirmación ni con una cuenta de hora de corte. Las páginas de Mercado Libre no se pudieron abrir para verificar sus umbrales: no se usan."
+escenas:
+  - grande: "PEDIDO ATRASADO"
+    resaltar: "ATRASADO"
+    chico: "Amazon, pedidos que envía el vendedor · tasa de envíos con retraso"
+    narracion: "Despachás tarde más de cuatro de cada cien pedidos, y Amazon te puede limitar la cuenta."
+    clip: https://videos.pexels.com/video-files/20654627/20654627-hd_1080_1920_30fps.mp4
+  - grande: "A TIEMPO Y CUENTA TARDE"
+    resaltar: "CUENTA TARDE"
+    chico: "Mide la confirmación del envío después de la fecha prevista · en 10 y 30 días · tope 4 %"
+    narracion: "Cuenta tarde aunque llegue a tiempo: mide cuándo confirmás el envío, no cuándo llega."
+    clip: https://videos.pexels.com/video-files/6214218/6214218-hd_1080_1920_30fps.mp4
+  - grande: "HORA DE CORTE"
+    resaltar: "CORTE"
+    chico: "Hora del camión − tiempo de preparar un pedido − margen"
+    narracion: "La solución es una hora de corte: la hora del camión, menos lo que tardás en preparar, menos un margen."
+    clip: https://videos.pexels.com/video-files/6342199/6342199-hd_1080_1920_24fps.mp4
+  - grande: "CORTE A LAS 15:00"
+    resaltar: "15:00"
+    chico: "El camión pasa a las 17 · preparar lleva 1:30 · margen 0:30 → cortás a las 15"
+    narracion: "Si el camión pasa a las cinco y preparar te lleva una hora y media, con media hora de margen, cortás a las tres."
+    clip: https://videos.pexels.com/video-files/6170313/6170313-hd_1080_1920_25fps.mp4
+  - grande: "LO DE DESPUÉS, MAÑANA"
+    resaltar: "MAÑANA"
+    chico: "Avisale al cliente y confirmá cada envío el mismo día · Seguí Logística en 1 Minuto"
+    narracion: "Lo que entra después sale mañana, y se lo avisás al cliente. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+descripcion: |
+  PEDIDO ATRASADO: 4 de cada 100 y Amazon te frena 📦
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Problema: el camión pasó y el pedido quedó en la mesa.
+  · Lo que cuesta: Amazon pide a los vendedores que envían sus propios pedidos una tasa de envíos con retraso menor al 4 %, medida en 10 y en 30 días. Arriba de eso puede limitar o quitar el permiso para vender.
+  · Lo que pocos saben: un pedido cuenta como tardío si la confirmación del envío se hace después de la fecha prevista de envío, aunque el paquete llegue a tiempo.
+  · Solución: hora de corte = hora en que pasa el camión − tiempo de preparar un pedido − margen.
+  · Ejemplo: el camión pasa a las 17:00, preparar lleva 1:30 y dejás 0:30 de margen → hora de corte 15:00. Lo que entra después sale al día siguiente: avisale al cliente y confirmá cada envío el mismo día que sale.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #HoraDeCorte #VenderEnAmazon #Ecommerce
+fuentes:
+  - https://m.media-amazon.com/images/G/03/B2B/MFN/Changes_to_Order_Performance_Program_Policy_-_UK.pdf
+  - https://sellercentral.amazon.com/gp/help/external/200285190
+creditos:
+  - https://www.pexels.com/video/a-truck-is-parked-in-front-of-a-building-20654627/
+  - https://www.pexels.com/video/miniatures-of-shopping-cart-and-cardboard-boxes-6214218/
+  - https://www.pexels.com/video/woman-packing-a-cardboard-box-6342199/
+  - https://www.pexels.com/video/young-female-delivery-service-staff-organizing-courier-boxes-in-racks-6170313/
+  - https://www.pexels.com/video/a-man-taping-a-package-7463914/
