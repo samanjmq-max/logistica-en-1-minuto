@@ -1,0 +1,70 @@
+titulo: "ENVÍO A CASA: el barco cobra 1 y tu puerta 6,50 🏠"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "La parte cara de un envío es la entrega en la puerta de una casa (UPS en EE. UU. suma USD 6,50 por paquete solo por ser vivienda, contra menos de 1 dólar por caja del barco desde Asia): si te dejan elegir, mandá o pedí el envío a un punto de retiro y juntá las compras en un solo paquete."
+  util: 4
+  llamativo: 5
+  gancho: "Tu caja cruzó el océano por menos de un dólar y la entrega en tu casa le suma seis cincuenta."
+  aprendi: "UPS cobra un recargo fijo por paquete (USD 6,50 en Ground en 2026) solo porque la dirección es una vivienda, y ese recargo no corre en los envíos a un UPS Access Point (que no tiene cargo). Con el flete de Shanghái a Los Ángeles de esta semana (USD 6.523 por 40 pies, Drewry) y un contenedor lleno de cajas de zapatos, el barco cuesta unos 87 centavos por caja: el último tramo sale más que cruzar el Pacífico."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): plata que perdés con contraste en 3 s (1 dólar vs. 6,50), desmentir lo que creés (lo caro es el viaje largo), número en la escena 2, gancho desde quien compra en temporada de fiestas (como 045 y 060) y una acción para hoy. vidIQ con 0 créditos hasta el 31/12: referencia por WebSearch; en el nicho hispano la última milla aparece como tema de empresas ('el tramo más caro de la cadena', informes de consultoras), casi nunca con el recargo residencial ni con la cuenta por caja."
+escenas:
+  - grande: "ENVÍO A CASA"
+    resaltar: "A CASA"
+    chico: "Lo que cuesta el último tramo hasta tu puerta"
+    narracion: "Tu caja cruzó el océano por menos de un dólar, y la entrega en tu casa le suma seis cincuenta."
+    clip: https://videos.pexels.com/video-files/7362668/7362668-hd_1080_1920_24fps.mp4
+  - grande: "+6,50 USD POR CASA"
+    resaltar: "6,50 USD"
+    chico: "UPS en EE. UU., tarifas 2026 · recargo residencial por paquete (Ground)"
+    narracion: "En Estados Unidos, UPS le suma seis dólares y medio a cada paquete solo porque la dirección es una casa."
+    clip: https://videos.pexels.com/video-files/6406035/6406035-hd_1080_1920_25fps.mp4
+  - grande: "BARCO: 0,87 POR CAJA"
+    resaltar: "0,87"
+    chico: "Shanghái–Los Ángeles USD 6.523 por 40 pies (Drewry, 10/12/2026) ÷ 7.500 cajas de zapatos, contenedor lleno"
+    narracion: "El barco reparte su costo entre miles de cajas. El camión de reparto hace una parada por cada paquete."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+  - grande: "RETIRO EN UN PUNTO"
+    resaltar: "PUNTO"
+    chico: "UPS Access Point: sin cargo y sin recargo residencial · lockers y sucursales"
+    narracion: "Si te dejan elegir, mandalo a un punto de retiro: en UPS no paga recargo por casa."
+    clip: https://videos.pexels.com/video-files/6170313/6170313-hd_1080_1920_25fps.mp4
+  - grande: "JUNTÁ EN UN ENVÍO"
+    resaltar: "UN ENVÍO"
+    chico: "El recargo es por paquete, no por kilo · Seguí Logística en 1 Minuto"
+    narracion: "Y juntá las compras en un solo paquete: el recargo es por paquete. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+descripcion: |
+  ENVÍO A CASA: el barco cobra 1 y tu puerta 6,50 🏠
+
+  Lo caro de tu compra no es cruzar el océano: es el último tramo hasta la puerta de tu casa.
+  · Recargo residencial: en la guía de tarifas 2026 de UPS (EE. UU.), cada paquete entregado en una vivienda suma USD 6,50 en UPS Ground (USD 7,00 en aéreo), por paquete.
+  · El barco: el flete de Shanghái a Los Ángeles fue de USD 6.523 por contenedor de 40 pies (Drewry World Container Index, 10/12/2026). En un 40 pies entran 67,7 m³ (Hapag-Lloyd): unas 7.500 cajas de zapatos de 30 × 20 × 15 cm → unos 87 centavos por caja, con el contenedor lleno (cuenta de ejemplo).
+  · Por qué: el barco reparte su costo entre miles de cajas; el camión de reparto hace una parada por cada paquete.
+  · Qué hacer: si la tienda o el courier te deja elegir, pedí el envío a un punto de retiro, locker o sucursal. En UPS, el envío a un UPS Access Point no tiene cargo y no lleva recargo residencial. Y juntá las compras en un solo paquete: el recargo es por paquete, no por kilo.
+  · Otras empresas y países tienen sus propias tarifas: mirá las opciones de entrega antes de pagar.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #UltimaMilla #RecargoResidencial #ComprasOnline
+fuentes:
+  - https://assets.ups.com/adobe/assets/urn:aaid:aem:356d938a-4f0a-4c71-b50e-bdd890f50b47/original/as/daily-rates-us-en.pdf
+  - https://www.ups.com/assets/resources/media/ShiptoaUPSAccessPointlocation_US_EN.pdf
+  - https://www.drewry.co.uk/WCI
+  - https://epub.sub.uni-hamburg.de/epub/volltexte/2018/78453/pdf/17038_Update_Container_Specification_engl_sRGB.pdf
+creditos:
+  - https://www.pexels.com/video/a-delivery-man-leaves-the-package-infront-of-the-door-7362668/
+  - https://www.pexels.com/video/a-man-delivering-package-6406035/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
+  - https://www.pexels.com/video/young-female-delivery-service-staff-organizing-courier-boxes-in-racks-6170313/
+  - https://www.pexels.com/video/a-man-taping-a-package-7463914/
