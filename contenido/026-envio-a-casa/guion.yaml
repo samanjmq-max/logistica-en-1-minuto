@@ -26,7 +26,7 @@ escenas:
   - grande: "BARCO: 0,87 POR CAJA"
     resaltar: "0,87"
     chico: "Shanghái–Los Ángeles USD 6.523 por 40 pies (Drewry, 10/12/2026) ÷ 7.500 cajas de zapatos, contenedor lleno"
-    narracion: "El barco reparte su costo entre miles de cajas. El camión de reparto hace una parada por cada paquete."
+    narracion: "El barco reparte su costo entre miles de cajas; el camión para una vez por cada paquete."
     clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
   - grande: "RETIRO EN UN PUNTO"
     resaltar: "PUNTO"
