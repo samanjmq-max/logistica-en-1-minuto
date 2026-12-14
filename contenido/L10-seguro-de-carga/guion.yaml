@@ -1,0 +1,326 @@
+titulo: "SEGURO DE CARGA: qué cubre la A, la B y la C, y cómo reclamar sin perder la plata 🛡️"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Saber cuánto le paga la naviera si pierde la carga sin seguro (2 DEG por kilo o 666,67 por bulto, y nada si fue tormenta o incendio sin culpa), calcular el valor asegurado (CIF más 10 %) y la prima, elegir entre las cláusulas A, B y C sabiendo qué no cubre ninguna (embalaje y estiba propia, vicio propio, demora, guerra y huelga sin cláusula aparte) y reclamar paso a paso: recibo con observaciones, aviso a la aseguradora en 24 horas, carta a la naviera dentro de 3 días si el daño no se ve, inspección, documentos y el plazo de un año."
+  util: 5
+  llamativo: 4
+  gancho: "Tu contenedor se quema en el barco, la mercadería vale 47.000 dólares, y la naviera te paga cero. Y encima te pide que pongas plata para que te devuelvan lo que se salvó."
+  aprendi: "Que con las Reglas de La Haya-Visby la naviera no responde por incendio salvo culpa real del transportista, ni por los peligros del mar (artículo IV, regla 2), y aun con culpa paga como máximo 2 DEG por kilo o 666,67 por bulto: en el ejemplo de DHL, una carga de 70.000 dólares y 2.850 kilos cobra unos 8.000. Que si el conocimiento de embarque solo dice '1 contenedor', el contenedor cuenta como un solo bulto (regla 5 c). Que en el incendio del Maersk Honam (2018) se pidió a cada dueño de carga el 54 % del valor (42,5 % de garantía de salvamento y 11,5 % de avería gruesa) para liberarla. Que en la cláusula A 'embalaje' incluye la estiba en el contenedor hecha por el asegurado (4.3), que la demora está excluida aunque la cause un riesgo cubierto (4.5), y que la C no cubre robo, agua de lluvia ni la caída de un bulto al cargar. Que en Uruguay una póliza de transporte (MAPFRE) pide aviso en 24 horas bajo pena de caducidad y denuncia formal en 5 días hábiles."
+  referencia: "Regla 22 sin copiar texto (vidIQ con 0 créditos hasta el 31/12; se usó WebSearch). Lo que circula del tema son guías de forwarders (DHL, C. H. Robinson, iContainers) y noticias de avería gruesa tras incendios en portacontenedores (ONE Henry Hudson, 2025; Maersk Frankfurt, 2024). Mecanismos que se toman: plata que perdés con contraste en el primer cuadro (47.000 dólares contra cero), desmentir lo que creés ('la naviera es responsable', 'con la A estoy cubierto de todo'), la noticia del nicho con cifra real y fuente (54 % del Maersk Honam) como gancho de la mitad, y estructura de 'paso a paso + errores numerados' para abrir un gancho nuevo cada 2 a 3 minutos."
+miniatura:
+  arriba: "LA NAVIERA TE PAGA $0"
+  abajo: "Seguro de carga: A, B o C"
+escenas:
+  # --- Intro
+  - capitulo: "La naviera no te paga lo que perdiste"
+    grande: "SEGURO DE CARGA: LA NAVIERA TE PAGA CERO"
+    resaltar: "CERO"
+    chico: "Mercadería de 47.000 USD · incendio a bordo sin culpa del transportista"
+    narracion: "Tu contenedor se quema en el barco. La mercadería vale cuarenta y siete mil dólares. Y la naviera te paga cero."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+  - grande: "Y ENCIMA TE PIDEN PLATA"
+    resaltar: "PLATA"
+    chico: "Avería gruesa: para liberar la carga que se salvó, la naviera pide una garantía"
+    narracion: "Y encima, para devolverte lo que se salvó, te piden que pongas plata. Si tenías seguro, de eso se encarga tu aseguradora. Si no tenías, sale de tu bolsillo."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 6
+  - grande: "EN ESTE VIDEO"
+    chico: "Cuánto paga la naviera · cuánto asegurar · cláusulas A, B y C · lo que ninguna cubre · ejemplo con números · cómo reclamar · 8 errores"
+    narracion: "En este video vas a ver cuánto te paga de verdad la naviera, cuánto asegurar y cuánto cuesta, qué cubre cada cláusula, la A, la B y la C, lo que no cubre ninguna, un ejemplo con números de un importador de Montevideo, cómo reclamar paso a paso, y los ocho errores que te dejan sin cobrar."
+    clip: https://videos.pexels.com/video-files/7183495/7183495-hd_2048_1080_24fps.mp4
+  # --- Responsabilidad de la naviera
+  - capitulo: "Cuánto te paga la naviera sin seguro"
+    grande: "LA NAVIERA NO ES TU SEGURO"
+    resaltar: "NO ES"
+    chico: "Reglas de La Haya-Visby: la responsabilidad del transportista tiene excepciones y un tope"
+    narracion: "Empecemos por lo que casi todos creen: si la naviera me rompe la carga, la naviera paga. Falso. Muchos conocimientos de embarque se rigen por las Reglas de La Haya-Visby, y ahí la responsabilidad tiene excepciones y un tope."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 8
+  - grande: "INCENDIO, TORMENTA, ERROR DEL CAPITÁN: NO RESPONDE"
+    resaltar: "NO RESPONDE"
+    chico: "Artículo IV, regla 2: incendio (salvo culpa real del transportista), peligros del mar, errores de navegación"
+    narracion: "Las excepciones: la naviera no responde por un incendio, salvo que haya culpa real del transportista. Tampoco por los peligros del mar, ni por los errores del capitán al navegar."
+    clip: https://videos.pexels.com/video-files/6618025/6618025-hd_1920_1080_24fps.mp4
+  - grande: "TOPE: 2 DEG POR KILO"
+    resaltar: "2 DEG"
+    chico: "O 666,67 DEG por bulto, lo que sea mayor · 1 DEG ≈ 1,40 USD (DHL)"
+    narracion: "Y aunque tenga la culpa, paga como máximo dos derechos especiales de giro por kilo, o seiscientos sesenta y seis con sesenta y siete por bulto, lo que dé más. Cada derecho especial de giro vale alrededor de un dólar con cuarenta."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "70.000 USD → TE PAGAN 8.000"
+    resaltar: "8.000"
+    chico: "Ejemplo de DHL: carga de 70.000 USD y 2.850 kg, transportista culpable, Haya-Visby"
+    narracion: "DHL lo muestra con un ejemplo: una carga de setenta mil dólares y dos mil ochocientos cincuenta kilos. Aun probando la culpa de la naviera, te devuelven unos ocho mil. Y ojo: si el conocimiento de embarque dice solo un contenedor, el contenedor entero cuenta como un solo bulto."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 2
+  # --- Cuánto asegurar
+  - capitulo: "Cuánto asegurar y cuánto cuesta"
+    grande: "VALOR ASEGURADO = CIF + 10 %"
+    resaltar: "+ 10 %"
+    chico: "Costo de la mercadería + seguro + flete, más un 10 % para gastos imprevistos (Maersk)"
+    narracion: "Primero, cuánto asegurar. La regla del mercado es el valor CIF más diez por ciento: el costo de la mercadería, más el flete, más el seguro, y un diez por ciento extra para gastos que no ves venir, como volver a enviar."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "SI ASEGURÁS SOLO EL FOB, COBRÁS SOLO EL FOB"
+    resaltar: "SOLO EL FOB"
+    chico: "El flete ya pagado y los gastos también se pierden si la carga no llega"
+    narracion: "Error clásico: asegurar solo lo que pagaste al proveedor. Si la carga se pierde, también perdiste el flete que ya pagaste. Si no lo aseguraste, no lo cobrás."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 7
+  - grande: "PRIMA = % DEL VALOR ASEGURADO"
+    resaltar: "PRIMA"
+    chico: "La tasa depende de la mercadería, el embalaje, la ruta, los trasbordos, la cláusula y el deducible"
+    narracion: "¿Y cuánto cuesta? La prima es un porcentaje del valor asegurado. Ese porcentaje no es fijo: depende de qué mandás, cómo va embalado, la ruta, los trasbordos, la cláusula que elegís y el deducible. Pedí la tasa por escrito y compará por lo menos dos aseguradoras."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "DE ALMACÉN A ALMACÉN"
+    resaltar: "ALMACÉN"
+    chico: "Empieza cuando la carga se mueve en el depósito de origen · termina al entregarla o a los 60 días de la descarga (cláusula 8)"
+    narracion: "Y fijate cuándo empieza y cuándo termina. Las cláusulas del Instituto cubren de almacén a almacén: desde que la carga se mueve en el depósito de origen, hasta que llega a tu depósito, o hasta sesenta días después de descargada del barco, lo que pase primero."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 4
+  # --- C
+  - capitulo: "Cláusula C: la mínima"
+    grande: "C = SOLO GRANDES DESASTRES"
+    resaltar: "GRANDES DESASTRES"
+    chico: "Institute Cargo Clauses (C), 1/1/2009: riesgos nombrados, nada más"
+    narracion: "Ahora, las tres cláusulas. La C es la mínima: cubre solo una lista cerrada de desastres. Si no está en la lista, no está cubierto."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "INCENDIO · VARADURA · CHOQUE · VUELCO · ECHAZÓN"
+    resaltar: "INCENDIO"
+    chico: "También: descarga en puerto de arribada forzosa y sacrificio de avería gruesa"
+    narracion: "¿Qué cubre? Incendio o explosión. Que el barco encalle, se hunda o vuelque. Que vuelque o descarrile el camión o el tren. Un choque. La descarga en un puerto de emergencia. Y la carga tirada al mar para salvar el barco."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "LA C NO CUBRE ROBO NI LLUVIA"
+    resaltar: "ROBO NI LLUVIA"
+    chico: "Tampoco agua de mar que entra al contenedor ni el bulto que se cae al cargar"
+    narracion: "Y lo que no cubre te va a sorprender: ni el robo, ni el agua de lluvia, ni el agua de mar que entra al contenedor, ni el pallet que se cae de la grúa al cargar. Ojo: si comprás en CIF, el vendedor solo está obligado a contratar esta, la C."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 4
+  - grande: "CIF = C · CIP = A"
+    resaltar: "CIF = C"
+    chico: "Incoterms 2020: en CIF, cobertura mínima (C) por el 110 % del precio; en CIP, la A (ICC)"
+    narracion: "Así lo dicen los Incoterms dos mil veinte: en CIF, cobertura mínima, la C, por al menos el ciento diez por ciento del precio. En CIP, en cambio, la A. Si comprás en CIF, pedí que te mejoren la cobertura, o asegurá vos la diferencia."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  # --- B
+  - capitulo: "Cláusula B: la intermedia"
+    grande: "B = C + AGUA + CAÍDAS"
+    resaltar: "AGUA"
+    chico: "Suma: terremoto, volcán o rayo · ola que se lleva la carga · agua de mar, lago o río · bulto perdido al cargar o descargar"
+    narracion: "La B es la intermedia. Cubre todo lo de la C, y suma: terremoto, volcán o rayo. Que una ola se lleve la carga de cubierta. Que entre agua de mar, de lago o de río al barco o al contenedor. Y el bulto que se cae y se pierde entero al cargar o descargar."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 14
+  - grande: "LA B TAMPOCO CUBRE ROBO"
+    resaltar: "ROBO"
+    chico: "Ni el daño intencional de un tercero (exclusión 4.7 de B y C)"
+    narracion: "Pero la B tampoco cubre el robo, ni el daño que alguien hace a propósito."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  # --- A
+  - capitulo: "Cláusula A y lo que no cubre ninguna"
+    grande: "A = TODO RIESGO… CON EXCLUSIONES"
+    resaltar: "EXCLUSIONES"
+    chico: "Cubre todos los riesgos de pérdida o daño, salvo lo excluido en las cláusulas 4, 5, 6 y 7"
+    narracion: "La A es la que se llama todo riesgo. Cubre cualquier pérdida o daño, robo incluido, salvo lo que está excluido. Y ahí está la letra chica que hace perder los reclamos."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 14
+  - grande: "EMBALAJE Y ESTIBA TUYOS: NO"
+    resaltar: "NO"
+    chico: "Exclusión 4.3: 'embalaje' incluye la estiba en el contenedor hecha por el asegurado o su personal"
+    narracion: "Exclusión uno: embalaje insuficiente. Y para el seguro, embalaje incluye cómo cargaste el contenedor. Si lo cargaste vos y la carga se movió porque estaba mal atada, ni la A te paga."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+    desde: 6
+  - grande: "DEMORA, VICIO PROPIO, MERMA NORMAL: NO"
+    resaltar: "DEMORA"
+    chico: "Exclusiones 4.2, 4.4 y 4.5: la demora queda fuera aunque la cause un riesgo cubierto"
+    narracion: "Tampoco cubre la demora, aunque la cause un riesgo cubierto. Ni el vicio propio, como fruta que madura en el viaje. Ni la merma normal de peso o volumen. Si tu mercadería llega tarde y perdés la temporada, el seguro de carga no paga."
+    clip: https://videos.pexels.com/video-files/5738746/5738746-hd_1280_720_30fps.mp4
+  - grande: "GUERRA Y HUELGA: CLÁUSULA APARTE"
+    resaltar: "APARTE"
+    chico: "Cláusulas de guerra (CL385) y de huelgas (CL386) del Instituto · clave en rutas por el mar Rojo u Ormuz"
+    narracion: "Y guerra y huelga quedan afuera, también en la A. Se contratan con cláusulas aparte, la de guerra y la de huelgas. Si tu carga pasa por el mar Rojo o por Ormuz, preguntalo antes de embarcar, no después."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+    desde: 6
+  # --- Avería gruesa
+  - capitulo: "Avería gruesa: cuando te piden plata para liberar tu carga"
+    grande: "AVERÍA GRUESA: PAGÁS AUNQUE TU CARGA ESTÉ SANA"
+    resaltar: "ESTÉ SANA"
+    chico: "Los gastos para salvar el barco se reparten entre el buque y todas las cargas"
+    narracion: "Y ahora, lo que más plata hace perder a quien viaja sin seguro: la avería gruesa. Cuando hay un incendio o un accidente grave, los gastos para salvar el barco se reparten entre el dueño del buque y todas las cargas. También la tuya, aunque esté sana."
+    clip: https://videos.pexels.com/video-files/6618025/6618025-hd_1920_1080_24fps.mp4
+    desde: 10
+  - grande: "MAERSK HONAM: 54 % DEL VALOR"
+    resaltar: "54 %"
+    chico: "Incendio de 2018: 42,5 % de garantía de salvamento + 11,5 % de avería gruesa para liberar la carga (Supply Chain Dive)"
+    narracion: "Un caso real: el incendio del Maersk Honam, en dos mil dieciocho. Para liberar la carga, a cada dueño le pidieron el cincuenta y cuatro por ciento de su valor: cuarenta y dos y medio de garantía de salvamento, y once y medio de avería gruesa."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 20
+  - grande: "CON SEGURO, GARANTIZA LA ASEGURADORA"
+    resaltar: "LA ASEGURADORA"
+    chico: "Las tres cláusulas cubren la avería gruesa y el salvamento (cláusula 2) · sin seguro, la garantía sale de tu bolsillo"
+    narracion: "Las tres cláusulas, la A, la B y la C, cubren la avería gruesa y el salvamento. Con seguro, avisás a tu aseguradora y ella da la garantía. Sin seguro, tu carga queda retenida hasta que pongas la plata."
+    clip: https://videos.pexels.com/video-files/8170593/8170593-hd_1920_1080_25fps.mp4
+  # --- Ejemplo
+  - capitulo: "Ejemplo: un importador de Montevideo"
+    grande: "EJEMPLO: 8 MÁQUINAS DESDE CHINA"
+    resaltar: "8 MÁQUINAS"
+    chico: "Números ilustrativos · FOB 40.000 USD · flete 3.000 USD · 6.000 kg en 8 cajones"
+    narracion: "Vamos a un ejemplo, con números ilustrativos. Un importador de Montevideo compra ocho máquinas en China, en FOB, por cuarenta mil dólares. El flete le sale tres mil. Pesan seis mil kilos, en ocho cajones."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    desde: 10
+  - grande: "(40.000 + 3.000) × 1,10 = 47.300"
+    resaltar: "47.300"
+    chico: "Valor asegurado · con una tasa supuesta de 0,3 %, la prima sería de unos 142 USD"
+    narracion: "Valor asegurado: cuarenta mil más tres mil, por uno coma diez. Cuarenta y siete mil trescientos dólares. Si la tasa fuera, por ejemplo, del cero coma tres por ciento, la prima sería de unos ciento cuarenta y dos dólares."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 5
+  - grande: "SIN SEGURO: 0 A 16.800 USD"
+    resaltar: "0 A 16.800"
+    chico: "Por kilo: 6.000 × 2 = 12.000 DEG (≈ 16.800 USD) · por bulto: 8 × 666,67 = 5.333 DEG · incendio sin culpa: 0"
+    narracion: "¿Y sin seguro? Si la naviera tiene la culpa, el tope es dos por seis mil kilos, doce mil derechos de giro, unos dieciséis mil ochocientos dólares. Si fue un incendio sin culpa, cero. Y si se declara avería gruesa, tiene que poner miles de dólares en garantía para que le devuelvan las máquinas."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 3
+  - grande: "142 USD CONTRA 47.300 USD"
+    resaltar: "142"
+    chico: "Por eso, si comprás en FOB o EXW, el seguro lo contratás vos antes de que la carga se mueva"
+    narracion: "Ciento cuarenta y dos dólares contra cuarenta y siete mil. Si comprás en FOB o en EXW, el seguro lo contratás vos, y antes de que el riesgo pase a ser tuyo."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 4
+  # --- Reclamo
+  - capitulo: "Cómo reclamar, paso a paso"
+    grande: "AHORA, EL RECLAMO (DONDE SE PIERDE LA PLATA)"
+    resaltar: "RECLAMO"
+    chico: "Recibo · aviso · carta a la naviera · inspección · documentos · plazos"
+    narracion: "Hasta acá, cómo contratar. Ahora viene lo que más plata salva: cómo reclamar sin que te rechacen, y los ocho errores que te dejan sin cobrar. Si esto te sirve, suscribite a Logística en 1 Minuto: cada semana, una guía como esta."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+    desde: 10
+  - grande: "PASO 1: NO FIRMES 'CONFORME'"
+    resaltar: "NO FIRMES"
+    chico: "Si el estado es dudoso, anotá el daño en el recibo o firmá 'bajo protesta' por escrito"
+    narracion: "Paso uno, en el momento de la entrega. Mirá los bultos y el precinto antes de firmar. Si algo está golpeado, mojado o abierto, no firmes conforme: anotá el daño en el recibo, o firmá bajo protesta."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+  - grande: "PASO 2: AVISÁ A LA ASEGURADORA YA"
+    resaltar: "YA"
+    chico: "Ejemplo Uruguay (póliza de transporte MAPFRE): aviso en 24 horas bajo pena de caducidad, denuncia formal en 5 días hábiles"
+    narracion: "Paso dos: avisá a la aseguradora enseguida. Leé tu póliza, porque el plazo puede ser muy corto. Por ejemplo, una póliza de transporte de MAPFRE en Uruguay pide aviso en veinticuatro horas, bajo pena de perder el derecho, y la denuncia formal en cinco días hábiles."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "PASO 3: CARTA A LA NAVIERA EN 3 DÍAS"
+    resaltar: "3 DÍAS"
+    chico: "Haya-Visby, artículo III, regla 6: al retirar la carga, o dentro de 3 días si el daño no se veía"
+    narracion: "Paso tres: el reclamo por escrito al transportista. Al retirar la carga si el daño se ve, o dentro de los tres días si no se veía. Aunque tengas seguro: tu aseguradora después le va a cobrar a la naviera, y necesita que vos hayas cuidado ese derecho."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 6
+  - grande: "PASO 4: FOTOS, Y NO TIRES NADA"
+    resaltar: "NO TIRES"
+    chico: "Guardá la mercadería y el embalaje hasta la inspección · separá lo sano para que el daño no crezca (cláusula 16)"
+    narracion: "Paso cuatro: fotos del contenedor, del precinto y del daño. No tires nada ni repares nada hasta que lo vea el inspector. Pero sí separá lo sano y evitá que el daño crezca: es una obligación de la póliza."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+  - grande: "PASO 5: INSPECCIÓN"
+    resaltar: "INSPECCIÓN"
+    chico: "La aseguradora designa un inspector · si se puede, inspección conjunta con el transportista"
+    narracion: "Paso cinco: la inspección. La aseguradora manda a un inspector que mide el daño y busca la causa. Si se puede, que sea conjunta con el transportista: con una inspección conjunta, ya no hace falta la carta de los tres días."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - grande: "PASO 6: LA CARPETA DEL RECLAMO"
+    resaltar: "CARPETA"
+    chico: "Póliza o certificado · factura · conocimiento de embarque · lista de empaque · recibo con observaciones · informe de inspección · carta a la naviera y su respuesta"
+    narracion: "Paso seis: armá la carpeta. Póliza o certificado, factura, conocimiento de embarque, lista de empaque, el recibo con tus observaciones, el informe del inspector, y la carta a la naviera con su respuesta."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 4
+  - grande: "PASO 7: UN AÑO PARA DEMANDAR"
+    resaltar: "UN AÑO"
+    chico: "Haya-Visby, artículo III, regla 6: la acción contra el transportista vence al año de la entrega"
+    narracion: "Y paso siete, el reloj. Contra la naviera, la acción vence al año de la entrega. Si tu aseguradora te paga, ella sigue el reclamo; si no tenías seguro, ese año es tuyo, y se pasa rápido."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 9
+  # --- Errores
+  - capitulo: "Los 8 errores que te dejan sin cobrar"
+    grande: "ERRORES 1 Y 2"
+    chico: "1. Creer que la naviera paga todo · 2. Comprar en CIF y quedarte con la cláusula C del vendedor"
+    narracion: "Y los ocho errores. Uno: creer que la naviera paga todo. Dos: comprar en CIF y quedarte con la cláusula mínima que contrató el vendedor, sin saber qué cubre."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "ERRORES 3 Y 4"
+    chico: "3. Asegurar solo el valor FOB · 4. Cargar mal el contenedor vos mismo y esperar que la A lo pague"
+    narracion: "Tres: asegurar solo el valor de la factura, sin flete y sin el diez por ciento. Cuatro: cargar vos el contenedor, atarlo mal, y esperar que la A lo pague."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+    desde: 12
+  - grande: "ERRORES 5 Y 6"
+    chico: "5. Firmar el recibo sin observaciones · 6. Dejar pasar los plazos de aviso (24 horas, 3 días)"
+    narracion: "Cinco: firmar el recibo sin observaciones. Seis: dejar pasar los plazos, las veinticuatro horas de la póliza o los tres días de la naviera."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+    desde: 4
+  - grande: "ERRORES 7 Y 8"
+    chico: "7. Tirar o reparar la mercadería antes de la inspección · 8. Pensar que la A cubre demora, guerra o huelga"
+    narracion: "Siete: tirar o arreglar la mercadería antes de la inspección. Y ocho: pensar que la A cubre la demora, la guerra o la huelga. No las cubre."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 8
+  # --- Cierre
+  - capitulo: "Resumen"
+    grande: "CIF + 10 % · CLÁUSULA A · RECIBO · 24 H · 3 DÍAS"
+    resaltar: "CLÁUSULA A"
+    chico: "Asegurá el valor completo, elegí la cobertura antes de embarcar y reclamá a tiempo"
+    narracion: "En resumen: asegurá el CIF más diez, elegí la cláusula antes de que la carga se mueva, y si algo llega mal, recibo con observaciones, aviso enseguida y carta a la naviera en tres días. Si querés una guía y una planilla para calcular tus costos de importación, el link está en la descripción. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+    desde: 16
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Tu contenedor se quema en el barco y la naviera te paga cero: con las Reglas de La Haya-Visby, el transportista no responde por incendio sin culpa real ni por los peligros del mar, y aun con culpa tiene un tope. En este video: cuánto te paga la naviera sin seguro, cuánto asegurar (CIF + 10 %) y de qué depende la prima, qué cubren las cláusulas A, B y C, lo que no cubre ninguna, la avería gruesa, un ejemplo con números de un importador de Montevideo, cómo reclamar paso a paso y los 8 errores que te dejan sin cobrar.
+
+  Datos clave:
+  · Reglas de La Haya-Visby: el transportista no responde por incendio (salvo culpa real), peligros del mar ni errores de navegación (art. IV, regla 2). Tope: 2 DEG por kilo o 666,67 DEG por bulto, lo que sea mayor (DHL; 1 DEG ≈ 1,40 USD según DHL). Si el conocimiento de embarque no enumera los bultos, el contenedor cuenta como uno (art. IV, regla 5 c).
+  · Ejemplo de DHL: carga de 70.000 USD y 2.850 kg, transportista culpable: unos 8.000 USD.
+  · Aviso por escrito al transportista al retirar la carga, o dentro de 3 días si el daño no es aparente; la acción vence al año de la entrega (art. III, regla 6).
+  · CIF + 10 %: costo + seguro + flete, más 10 % para gastos imprevistos (Maersk).
+  · Incoterms 2020: en CIF, cobertura mínima de las cláusulas (C) por al menos el 110 % del precio; en CIP, cláusulas (A) (ICC).
+  · Institute Cargo Clauses 2009: (A) CL382, (B) CL383, (C) CL384. Cubren de almacén a almacén y hasta 60 días después de la descarga (cláusula 8). Las tres cubren avería gruesa y salvamento (cláusula 2). Exclusiones: embalaje insuficiente, incluida la estiba en el contenedor hecha por el asegurado (4.3), merma normal (4.2), vicio propio (4.4), demora (4.5); guerra y huelgas, con cláusulas aparte (CL385 y CL386).
+  · Maersk Honam (2018): 42,5 % de garantía de salvamento + 11,5 % de avería gruesa = 54 % del valor de la carga para liberarla (Supply Chain Dive).
+  · Uruguay, ejemplo de póliza de transporte (MAPFRE): aviso en 24 horas bajo pena de caducidad, denuncia formal en 5 días hábiles, aviso escrito al transportista dentro de 3 días si el daño no era aparente.
+
+  El ejemplo del importador usa números ilustrativos y una tasa de prima supuesta de 0,3 %: la tasa real depende de la mercadería, el embalaje, la ruta, la cláusula y el deducible. Esto es información general, no asesoramiento: confirmá tu caso con tu aseguradora o corredor de seguros.
+
+  Fuentes: Institute Cargo Clauses (A), (B) y (C) 2009 (TT Club y MSIG), Reglas de La Haya-Visby, DHL Global Forwarding, Maersk, ICC Academy, Trade Finance Global, Supply Chain Dive, MAPFRE Uruguay, iContainers.
+
+  Imágenes de stock (Pexels): los autores de los clips, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  #SeguroDeCarga #ComercioExterior #Importar #Logistica
+fuentes:
+  - https://www.ttclub.com/fileadmin/uploads/tt-club/Documents/ICC.pdf
+  - https://www.msig.com.hk/sites/msig_hk/files/Cover%20comparison%20between%20ICC%20%28A%29%28B%29%28C%29%20_1.pdf
+  - https://maritimecyprus.com/wp-content/uploads/2024/04/1968_hague-visby_rules.pdf
+  - https://www.dhl.com/us-en/home/global-forwarding/freight-forwarding-education-center/limited-freight-liability.html
+  - https://www.maersk.com/support/faqs/2025/08/11/what-does-cif-10-mean
+  - https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/
+  - https://www.tradefinanceglobal.com/incoterms/cif/
+  - https://www.flexport.com/help/2304-cargo-insurance-cost/
+  - https://www.dpworld.com/en/insights/freight-cargo-insurance-guide
+  - https://www.supplychaindive.com/news/maersk-honam-fire-cargo-risk-shipper-payment/524076/
+  - https://www.mapfre.com.uy/media/cgp-transporte.pdf
+  - https://www.icontainers.com/es/ayuda/seguro-de-carga/
+creditos:
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/aerial-shot-of-a-highway-7183495/
+  - https://www.pexels.com/video/a-video-footage-of-a-smokestack-6618025/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
+  - https://www.pexels.com/video/machine-picking-products-from-shelf-5738746/
+  - https://www.pexels.com/video/group-of-people-shaking-hands-8170593/
+  - https://www.pexels.com/video/delivery-man-counting-the-boxes-in-a-cargo-van-5044417/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/a-man-scanning-stocks-in-the-warehouse-4292300/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/

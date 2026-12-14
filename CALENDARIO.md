@@ -233,7 +233,7 @@ Para sumar horas de reproducción y cobrar más por vista. Cada uno junta y ampl
 | L07 | INVENTARIO SIN errores: cómo hacer un conteo cíclico paso a paso (sin cerrar el depósito) | Publicado (2026-12-04 20:30) por vidIQ (8:23 min; https://www.youtube.com/watch?v=d-sUfIdxOAs, post 7b5f2138) |
 | L08 | FLETE INTERNACIONAL: cómo leer tu cotización línea por línea y no pagar 1.000 dólares de más (BAF, THC, GRI, recargos y 6 preguntas para comparar dos ofertas) | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-08 20:30 por vidIQ (8:30 min; https://www.youtube.com/watch?v=gONvl12Vm48, post de01f675) |
 | L09 | CERTIFICADO DE ORIGEN Mercosur: cuándo te ahorra el arancel, cómo se pide en Uruguay y los errores que lo invalidan | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-11 20:30 por vidIQ (8:51 min; https://www.youtube.com/watch?v=Y1gVGCV7Imk, post 911d139c) |
-| L10 | SEGURO DE CARGA: cuánto cuesta, qué cubre cada cláusula (A, B, C) y cómo reclamar un daño paso a paso | Pendiente |
+| L10 | SEGURO DE CARGA: qué cubre la A, la B y la C, cuánto paga la naviera sin seguro y cómo reclamar paso a paso | Renderizando (2026-12-14), para el 2026-12-15 20:30 por vidIQ |
 | L11 | ENVIAR AL EXTERIOR desde Uruguay: correo, courier o Exporta Fácil, cuánto cuesta y qué papeles lleva tu paquete | Pendiente |
 | L12 | DESPACHANTE DE ADUANA: qué hace, cuánto cobra y cómo elegir uno en Uruguay (y cuándo no lo necesitás) | Pendiente |
 | L13 | COMPRAS EN EE. UU.: cuánto pagás por un paquete después del fin del de minimis y cómo calcularlo antes de comprar | Pendiente |
