@@ -1,0 +1,70 @@
+titulo: "REGALO A ESPAÑA: el queso y el chorizo no llegan 🎁"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de mandarle un regalo a alguien en España (o en cualquier país de la UE) desde fuera de la Unión: nada de carne ni lácteos, porque también por correo se confiscan y se destruyen, y como regalo entre particulares entra sin impuestos solo hasta 45 euros en total, con cada cosa declarada con su valor real."
+  util: 5
+  llamativo: 5
+  gancho: "Mandás queso y chorizo a tu familia en España, y en la aduana los tiran."
+  aprendi: "La prohibición de carne y lácteos de la UE no es solo para la valija: la Comisión Europea dice textual que vale también para lo que te mandan por correo o comprás online, y se confisca y destruye (puede haber multa). Y la exención de regalo de España (art. 36 de la Ley del IVA) exige que el valor GLOBAL del envío no pase de 45 euros, sin pago del destinatario y de forma ocasional; escribir 'regalo' en la declaración no exime nada (FedEx)."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): serie reconocible con el prefijo del Short más visto del canal (045 'REGALO A EE. UU.') y del 060 'REGALO A MÉXICO', país en las dos primeras palabras, gancho desde quien envía en la semana de Navidad, consecuencia (lo tiran) con contraste en 3 s, la regla en la escena 2 y una acción para hoy. En el nicho hispano el tema aparece como notas de 'cuánto fernet, yerba y dulce de leche puedo llevar a Europa' (viajeros, no encomiendas): se toma la fórmula de nombrar los productos típicos que la gente manda. vidIQ con 0 créditos hasta el 31/12: referencia por WebSearch."
+escenas:
+  - grande: "REGALO A ESPAÑA"
+    resaltar: "ESPAÑA"
+    chico: "Lo que no llega y lo que paga impuestos"
+    narracion: "Mandás queso y chorizo a tu familia en España, y en la aduana los tiran."
+    clip: https://videos.pexels.com/video-files/6342199/6342199-hd_1080_1920_24fps.mp4
+  - grande: "CARNE Y LÁCTEOS: NO"
+    resaltar: "NO"
+    chico: "Desde fuera de la UE, también por correo · se confiscan y se destruyen (Comisión Europea)"
+    narracion: "Desde fuera de la Unión Europea no entra carne ni lácteos, tampoco por correo: se confiscan y se destruyen."
+    clip: https://videos.pexels.com/video-files/6169986/6169986-hd_1080_1920_25fps.mp4
+  - grande: "REGALO: HASTA 45 €"
+    resaltar: "45 €"
+    chico: "España, Ley del IVA art. 36: de particular a particular, gratis, ocasional y valor total del envío"
+    narracion: "Y el regalo entra sin impuestos solo hasta cuarenta y cinco euros en total. Si pasás, pagás."
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+  - grande: "NUNCA SOLO REGALO"
+    resaltar: "REGALO"
+    chico: "Cada cosa con su descripción y su valor real · escribir 'regalo' no exime"
+    narracion: "En la declaración poné qué es cada cosa y cuánto vale; escribir solo regalo no te exime de nada."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+  - grande: "ROPA O LIBROS, SÍ"
+    resaltar: "SÍ"
+    chico: "Nada de carne ni lácteos · menos de 45 € en total · Seguí Logística en 1 Minuto"
+    narracion: "Mandá ropa o libros, por menos de cuarenta y cinco euros. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6406035/6406035-hd_1080_1920_25fps.mp4
+descripcion: |
+  REGALO A ESPAÑA: el queso y el chorizo no llegan 🎁
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si le mandás un regalo a alguien en España (o en otro país de la Unión Europea) desde fuera de la UE, por correo o courier:
+  · Carne y lácteos: desde fuera de la UE no se puede traer carne ni productos lácteos, y la regla vale también para lo que te mandan por correo o comprás online. Lo que se encuentra se confisca y se destruye, y puede haber multa (Comisión Europea). Excepción: leche en polvo para bebés y alimentos especiales, menos de 2 kg, en envase comercial y sin necesidad de frío. No aplica a envíos desde Andorra, Islandia, Liechtenstein, Noruega, San Marino o Suiza.
+  · Regalos: en España, un envío de particular a particular entra sin IVA si es ocasional, gratuito, de uso personal y el valor global no pasa de 45 euros (Ley 37/1992 del IVA, art. 36). Tabaco, alcohol, perfume, café y té tienen además sus propios topes.
+  · Declaración: describí cada cosa (qué es, marca si tiene) y su valor real. Escribir solo "regalo" no exime de impuestos (FedEx).
+  · Acción: ropa, libros o juguetes, sin comida de origen animal, y por menos de 45 euros en total.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Aduana #EnvíosInternacionales #España
+fuentes:
+  - https://food.ec.europa.eu/animals/animal-products-movements/personal-imports_en
+  - https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_es.htm
+  - https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/alimentos-origen-animal.html
+  - https://www.iberley.es/legislacion/articulo-36-ley-impuesto-sobre-valor-anadido-iva
+  - https://www.fedex.com/es-es/how-to/ship/gifts-abroad.html
+creditos:
+  - https://www.pexels.com/video/woman-packing-a-cardboard-box-6342199/
+  - https://www.pexels.com/video/cardboard-boxes-and-packages-on-warehouse-shelves-6169986/
+  - https://www.pexels.com/video/a-man-taping-a-package-7463914/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+  - https://www.pexels.com/video/a-man-delivering-package-6406035/
