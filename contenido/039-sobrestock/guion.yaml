@@ -1,0 +1,68 @@
+titulo: "SOBRESTOCK CARO: ahorrás 600 y gastás 1.300 💸"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de aceptar un descuento por comprar de más, aplicar una regla rápida: por cada mes extra de stock, el descuento tiene que ser de al menos 1 %; si no, guardar la mercadería cuesta más de lo que se ahorra."
+  util: 5
+  llamativo: 4
+  gancho: "Compraste stock para todo el año por un 5 % de descuento, y perdiste plata."
+  aprendi: "El descuento por volumen tiene un punto de equilibrio fácil de recordar: con un costo de guardar del 25 % anual, cada mes extra de stock se come alrededor de 1 % (comprar 12 meses en vez de 1 recién empata con un 10,2 % de descuento). Un 5 % por comprar todo el año, que suena a buen negocio, pierde 700 dólares sobre una compra de 12.000."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): desmentir lo que creés (el descuento conviene), plata con contraste en el título (600 contra 1.300), número concreto y cuenta en la escena 2, como el 038 QUIEBRE DE STOCK (el más visto de los medidos en la semana 7-13/12). En el nicho hispano los descuentos por volumen se explican desde quien vende (rework.com: cómo subir el pedido promedio), sin nombrar lo que le cuesta guardar al que compra: ese es el hueco. vidIQ con 0 créditos hasta el 31/12: referencia por WebSearch."
+  cuenta: "Compra anual 12.000 USD, costo de guardar 25 % anual sobre el stock promedio (la mitad de cada compra). Mes a mes: 1.000/2 × 25 % = 125. Todo junto con 5 % off: 11.400/2 × 25 % = 1.425. Diferencia 1.300 contra 600 de ahorro: pierde 700. Equilibrio: 1 mes extra 1,02 %; 2 meses 2,02 %; 5 meses 4,9 %; 11 meses 10,2 %."
+escenas:
+  - grande: "SOBRESTOCK CARO"
+    resaltar: "SOBRESTOCK"
+    chico: "Stock para todo el año por un 5 % de descuento"
+    narracion: "Compraste stock para todo el año por un cinco por ciento de descuento. Y perdiste plata."
+    clip: https://videos.pexels.com/video-files/6169087/6169087-hd_1080_1920_25fps.mp4
+  - grande: "600 CONTRA 1.300"
+    resaltar: "1.300"
+    chico: "Ahorrás 600, pero guardarla cuesta 1.300 más (ejemplo: USD 12.000 por año, todo junto o mes a mes)"
+    narracion: "En doce mil dólares ahorrás seiscientos, pero guardarla cuesta mil trescientos más que comprar mes a mes."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+  - grande: "GUARDAR: 25 % AL AÑO"
+    resaltar: "25 %"
+    chico: "Estimación usual: 20 a 30 % del valor del stock · plata parada, espacio, seguro, roturas y vencidos"
+    narracion: "Porque guardar cuesta cerca del veinticinco por ciento del valor por año: plata parada, espacio, seguro y lo que se vence."
+    clip: https://videos.pexels.com/video-files/6169986/6169986-hd_1080_1920_25fps.mp4
+  - grande: "1 MES EXTRA = 1 %"
+    resaltar: "1 %"
+    chico: "Descuento mínimo para empatar, con un costo de guardar del 25 % anual"
+    narracion: "La regla: por cada mes extra de stock, pedí al menos uno por ciento de descuento."
+    clip: https://videos.pexels.com/video-files/7250824/7250824-hd_1080_1920_25fps.mp4
+  - grande: "6 MESES EXTRA: 6 %"
+    resaltar: "6 %"
+    chico: "Si te ofrecen menos, comprá menos · Seguí Logística en 1 Minuto"
+    narracion: "¿Seis meses de más? Seis por ciento, o comprá menos. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/16971219/16971219-hd_1080_1920_30fps.mp4
+descripcion: |
+  SOBRESTOCK CARO: ahorrás 600 y gastás 1.300 💸
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Problema: el proveedor te da 5 % de descuento si comprás todo el año junto, y parece un buen negocio.
+  · Lo que cuesta guardar: las estimaciones usuales van del 20 al 30 % del valor del stock por año (NetSuite): plata parada, espacio, seguro, manipulación, roturas y lo que queda viejo. Cambia mucho según el producto: calculá el tuyo.
+  · La cuenta (ejemplo con 25 %): necesitás USD 12.000 de mercadería por año. Comprando mes a mes tenés en promedio 500 guardados y te cuesta 125. Comprando todo junto con 5 % de descuento pagás 11.400, tenés en promedio 5.700 guardados y te cuesta 1.425. Son 1.300 más para ahorrar 600: perdés 700.
+  · Regla rápida: por cada mes extra de stock, al menos 1 % de descuento para empatar.
+  · Ojo: la cuenta no incluye el flete ni el costo de hacer cada pedido. Si comprar más junto también te baja el flete, sumalo al ahorro. Si el producto vence o pasa de moda, pedí más descuento.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels: Sarah Chai, Tima Miroshnichenko y otros (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Sobrestock #Inventario #Compras
+fuentes:
+  - https://www.netsuite.com/portal/resource/articles/inventory-management/inventory-carrying-costs.shtml
+  - https://apicsprsjorg.starchapter.com/blog/id/6
+  - https://people.brunel.ac.uk/~mastjjb/jeb/or/invent.html
+  - https://ecampusontario.pressbooks.pub/fundamentalsopsmgmt/chapter/8-4-relevant-costs/
+creditos:
+  - https://www.pexels.com/video/storage-shelves-packages-shipping-6169087/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+  - https://www.pexels.com/video/cardboard-boxes-and-packages-on-warehouse-shelves-6169986/
+  - https://www.pexels.com/video/checking-store-supplies-7250824/
+  - https://www.pexels.com/video/racks-16971219/

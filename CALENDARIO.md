@@ -180,7 +180,7 @@ Formato: **problema → causa → solución**. Un problema típico de un área l
 | 036 | Importación | Carga trabada en aduana por documentos | Un error en la factura y la carga no sale | Publicado (2026-11-20 19:00 por vidIQ en YouTube, Instagram y TikTok) |
 | 037 | Importación | Demurrage por retirar tarde el contenedor (enfoque: la tarifa sube por tramos) | DEMURRAGE POR TRAMOS: calculaste 3.900 y pagás 4.700 | Publicado (2026-11-26 19:00 por vidIQ en YouTube, Instagram y TikTok; 36 s; pin de Pinterest 19:05 en Metricool) |
 | 038 | Inventario | Quiebres de stock (enfoque: 4 de cada 10 clientes se van y casi la mitad de los quiebres viene de pedir mal; punto de pedido con stock de seguridad) | QUIEBRE DE STOCK: 4 de cada 10 se van | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-09 19:00 por vidIQ en YouTube, Instagram y TikTok (26,1 s; https://www.youtube.com/watch?v=xPNj6TrMy2U, posts 25860722 y 125c1960; pin de Pinterest 19:05 en Metricool) |
-| 039 | Inventario | Sobrestock | Plata parada en la estantería | Pendiente |
+| 039 | Inventario | Sobrestock (enfoque: el descuento por comprar de más; guardar cuesta ~25 % del valor por año; regla: 1 % de descuento por cada mes extra) | SOBRESTOCK CARO: ahorrás 600 y gastás 1.300 | Renderizado, NO publicado |
 | 040 | Gestión | Medir sin KPIs | Si no lo medís, no lo podés mejorar | Pendiente |
 | 041 | Seguridad | Accidentes con autoelevadores | El riesgo número uno del depósito | Pendiente |
 | 042 | Devoluciones | Logística inversa desordenada | Las devoluciones que se comen el depósito | Pendiente |
