@@ -1,0 +1,74 @@
+titulo: "ADUANA MÉXICO: se acaba el margen del 50 % 🛃"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa a México, desde el 1/1/2027 un valor declarado más bajo que el de mercadería similar obliga a la aduana a revisar y la ley ya no exige 50 % de diferencia para embargar: juntar hoy el comprobante de pago, el contrato y el descuento por escrito, y saber que tiene 10 días hábiles para pedir liberar la carga con un depósito."
+  util: 5
+  llamativo: 4
+  gancho: "Compraste barato, con factura real, y en México igual te pueden embargar la carga."
+  aprendi: "El riesgo no es solo para quien miente en la factura: un buen precio real también dispara la revisión de oficio (art. 144, fr. XII, sin porcentaje mínimo). El 20 % que circula en las notas no es el nuevo piso para embargar: decide con qué podés liberar la carga (menos de 20 %, efectivo o cuenta de garantía; 20 % o más, solo efectivo)."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): noticia del nicho con fecha y fuente oficial (DOF 23/10/2026), país en las dos primeras palabras como 045 y 060, pérdida con contraste en 3 s (factura real y carga embargada), desmentir lo que creés (solo embargan al que miente), número en título y escena 2. En el nicho el tema está en despachos y consultoras (PwC, Baker Tilly, Nauta) en lenguaje legal; el hueco es decirlo para el importador en 30 s. vidIQ con 0 créditos hasta el 31/12: referencia por WebSearch."
+escenas:
+  - grande: "ADUANA MÉXICO 2027"
+    resaltar: "MÉXICO"
+    chico: "Precio bajo con factura real: igual te pueden embargar la carga"
+    narracion: "Compraste barato, con factura real, y en México igual te pueden embargar la carga."
+    clip: https://videos.pexels.com/video-files/37651090/15960178_1080_1920_30fps.mp4
+  - grande: "CHAU AL 50 %"
+    resaltar: "50 %"
+    chico: "Piso de diferencia para embargar por valor: sale de la ley el 1/1/2027 · Las reglas por mercancía deben publicarse antes del 31/12"
+    narracion: "Hoy, para eso, tenés que declarar al menos cincuenta por ciento menos que mercadería similar. El primero de enero ese piso sale de la ley."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+  - grande: "REVISIÓN OBLIGATORIA"
+    resaltar: "OBLIGATORIA"
+    chico: "Si el valor declarado es menor al de mercancías idénticas o similares (art. 144, fr. XII)"
+    narracion: "Y si declarás menos que lo similar, la aduana está obligada a revisarte, aunque la diferencia sea chica."
+    clip: https://videos.pexels.com/video-files/12909001/12909001-hd_720_1280_24fps.mp4
+  - grande: "10 DÍAS HÁBILES"
+    resaltar: "10"
+    chico: "Para pedir el cambio por un depósito · Menos de 20 % de diferencia: efectivo o cuenta de garantía · 20 % o más: solo efectivo"
+    narracion: "¿Te embargan? Tenés diez días hábiles para pedir liberarla con un depósito."
+    clip: https://videos.pexels.com/video-files/6700011/6700011-hd_1080_1920_25fps.mp4
+  - grande: "PROBÁ TU PRECIO"
+    resaltar: "PROBÁ"
+    chico: "Comprobante de pago + contrato + descuento por escrito · Seguí Logística en 1 Minuto"
+    narracion: "Guardá hoy el comprobante de pago, el contrato y el descuento por escrito. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6100897/6100897-hd_1080_2048_30fps.mp4
+descripcion: |
+  ADUANA MÉXICO: se acaba el margen del 50 % 🛃
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Noticia: el 1 de enero de 2027 entra en vigor la reforma de la Ley Aduanera de México (DOF, 23/10/2026).
+  · Revisión: si el valor declarado es menor al de mercancías idénticas o similares, la aduana inicia de oficio la comprobación (art. 144, fr. XII). No hay porcentaje mínimo.
+  · Embargo precautorio: hasta hoy hacía falta una diferencia de 50 % o más. Ese piso sale de la ley (art. 151, fr. VII). A qué mercancías se aplica y con qué porcentajes lo definen reglas que deben publicarse a más tardar el 31/12/2026: revisalas con tu agente aduanal.
+  · Si te embargan: 10 días hábiles para pedir sustituirlo por un depósito. Con menos de 20 % de diferencia, en efectivo o cuenta aduanera de garantía; con 20 % o más, solo en efectivo (art. 154).
+  · Un precio bajo no es una infracción por sí solo: si probás el valor, se resuelve sin sanciones (art. 153).
+  · Acción: juntá por cada compra factura, comprobante de pago, contrato, descuentos por escrito, flete y seguro.
+
+  Información general, no es asesoría legal.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #AduanaMexico #Importar #ComercioExterior
+fuentes:
+  - https://sidof.segob.gob.mx/notas/docFuente/5802077
+  - https://www.pwc.com/mx/es/impuestos/novedades-fiscales/reforma-ley-aduanera-2027.html
+  - https://www.bakertilly.mx/opinion/reforma-a-la-ley-aduanera-cambios-en-embargo-precautorio-y-subvaluacion
+  - https://expansion.mx/economia/2026/09/14/aduanas-endurecera-combate-importaciones-subvaluacion
+  - https://www.nautaglobaltrade.com/blog/reforma-a-la-ley-aduanera-2027-que-cambia-en-el-embargo-por-valor-y-como-preparar-a-tu-empresa
+  - https://www.logycom.mx/blog/manifestacion-de-valor-fundamentos-importacion
+creditos:
+  - https://www.pexels.com/video/industrial-forklift-operation-at-shipping-yard-37651090/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
+  - https://www.pexels.com/video/woman-searching-through-boxes-in-an-office-12909001/
+  - https://www.pexels.com/video/a-person-counting-money-6700011/
+  - https://www.pexels.com/video/a-person-flipping-some-documents-6100897/
