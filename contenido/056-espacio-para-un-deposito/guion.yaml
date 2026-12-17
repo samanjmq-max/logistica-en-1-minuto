@@ -1,0 +1,68 @@
+titulo: "ALQUILAR DEPÓSITO: pagás 4 metros y usás 1 📦"
+formato: short
+serie: "Cómo hacerlo"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Calcular cuántos metros de depósito alquilar: pallets del mes más cargado ÷ alturas de estantería × 1,2 m² ÷ 0,25, más 20 % de margen."
+  util: 5
+  llamativo: 4
+  gancho: "De cada cuatro metros de depósito que alquilás, solo uno guarda mercadería."
+  aprendi: "La superficie de los pallets es apenas un cuarto de lo que hay que alquilar: 60 pallets apoyan 72 m², pero en el piso y con acceso a cada uno piden unos 288. Pasar a tres alturas baja la cuenta a 96 m² con la misma mercadería: conviene mirar la altura útil del techo antes que los metros."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): proporción concreta en el título como el 038 ('4 de cada 10', el más visto de los medidos en la semana 7-13/12), plata que perdés con contraste en 3 s y cuenta de ejemplo en pantalla. En el nicho hispano aparecen notas sobre negocios de trasteros y cálculo de oficinas, no la cuenta para un depósito propio: ese es el hueco (WebSearch; vidIQ con 0 créditos hasta el 31/12)."
+  cuenta: "Pallet 1,20 × 1,00 = 1,2 m². En el piso: 60 × 1,2 ÷ 0,25 = 288 m². Tres alturas: 60 ÷ 3 = 20; 20 × 1,2 ÷ 0,25 = 96 m². Con 20 % de margen: 115 m². Control propio por geometría (estantería simple, pasillo de 3 m): unos 3 m² por pallet de piso = 60 a 66 m², más recepción y pasillo de cruce: coherente con 96."
+escenas:
+  - grande: "PAGÁS 4 m², USÁS 1"
+    resaltar: "USÁS 1"
+    chico: "En un depósito, cerca de un cuarto del piso guarda mercadería"
+    narracion: "De cada cuatro metros de depósito que alquilás, solo uno guarda mercadería."
+    clip: https://videos.pexels.com/video-files/15170997/15170997-hd_1080_1920_30fps.mp4
+  - grande: "60 PALLETS ≠ 72 m²"
+    resaltar: "72 m²"
+    chico: "Apoyados ocupan 72 m², pero faltan pasillos, recepción y despacho"
+    narracion: "Sesenta pallets ocupan setenta y dos metros. Si alquilás justo eso, no queda pasillo para sacarlos."
+    clip: https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4
+  - grande: "EN EL PISO: 288 m²"
+    resaltar: "288 m²"
+    chico: "60 pallets × 1,2 m² ÷ 0,25 (con acceso a cada pallet)"
+    narracion: "La cuenta: esos metros, dividido cero veinticinco. Todo en el piso, doscientos ochenta y ocho."
+    clip: https://videos.pexels.com/video-files/7033604/7033604-hd_1080_1920_25fps.mp4
+  - grande: "3 ALTURAS: 96 m²"
+    resaltar: "96 m²"
+    chico: "60 ÷ 3 = 20 pallets de piso · antes, medí la altura libre del techo"
+    narracion: "Con estanterías de tres alturas, noventa y seis. La misma mercadería en un tercio del espacio."
+    clip: https://videos.pexels.com/video-files/16971219/16971219-hd_1080_1920_30fps.mp4
+  - grande: "TU MES PICO + 20 %"
+    resaltar: "+ 20 %"
+    chico: "Contá los pallets del mes más cargado, no el promedio · Seguí Logística en 1 Minuto"
+    narracion: "Antes de firmar, contá los pallets de tu mes más cargado y sumá veinte por ciento. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7250824/7250824-hd_1080_1920_25fps.mp4
+descripcion: |
+  ALQUILAR DEPÓSITO: pagás 4 metros y usás 1 📦
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Duda: ¿cuántos metros de depósito necesito? La mercadería usa cerca de un cuarto del piso; el resto son pasillos, recepción, preparación y despacho.
+  · La cuenta rápida: pallets ÷ alturas de estantería × superficie del pallet ÷ 0,25.
+  · Ejemplo con 60 pallets de 1,20 × 1,00 m (1,2 m² cada uno). Todo en el piso y con acceso a cada pallet: 60 × 1,2 ÷ 0,25 = 288 m². Con estanterías de tres alturas: 20 × 1,2 ÷ 0,25 = 96 m².
+  · Margen: usá los pallets de tu mes más cargado, no el promedio, y sumá 20 a 30 % para crecer durante el contrato. En el ejemplo, unos 115 m².
+  · Antes de firmar: medí la altura libre en el punto más bajo (vigas, luces, rociadores) y confirmá que tu equipo llega a la tercera altura y gira en el pasillo.
+  · Ojo: es una estimación de arranque, no un plano. Con poca variedad podés apilar en bloque y usar menos metros; con muchos códigos, o si recibís y despachás a la vez, vas a necesitar más. Las oficinas van aparte.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels: Rolan Muradov, Tiger Lily y otros (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Depósito #Almacén #Logística
+fuentes:
+  - https://www.linklogistics.com/news-insights/industrial-real-estate-101/warehouse-size-guide-how-much-space-do-you-need/
+  - https://camcode.com/blog/how-to-calculate-warehouse-space-utilization/
+  - https://www.cisco-eagle.com/blog/2014/08/18/how-to-measure-and-improve-industrial-storage-space-efficiency
+creditos:
+  - https://www.pexels.com/video/workers-at-a-warehouse-15170997/
+  - https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/
+  - https://www.pexels.com/video/a-macro-shot-of-a-steel-tape-measure-7033604/
+  - https://www.pexels.com/video/racks-16971219/
+  - https://www.pexels.com/video/checking-store-supplies-7250824/
