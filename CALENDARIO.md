@@ -235,9 +235,12 @@ Para sumar horas de reproducción y cobrar más por vista. Cada uno junta y ampl
 | L08 | FLETE INTERNACIONAL: cómo leer tu cotización línea por línea y no pagar 1.000 dólares de más (BAF, THC, GRI, recargos y 6 preguntas para comparar dos ofertas) | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-08 20:30 por vidIQ (8:30 min; https://www.youtube.com/watch?v=gONvl12Vm48, post de01f675) |
 | L09 | CERTIFICADO DE ORIGEN Mercosur: cuándo te ahorra el arancel, cómo se pide en Uruguay y los errores que lo invalidan | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-11 20:30 por vidIQ (8:51 min; https://www.youtube.com/watch?v=Y1gVGCV7Imk, post 911d139c) |
 | L10 | SEGURO DE CARGA: qué cubre la A, la B y la C, cuánto paga la naviera sin seguro y cómo reclamar paso a paso | Programado 2026-12-15 20:30 por vidIQ (8:20 min; https://www.youtube.com/watch?v=tMOJufqd7qQ, post 8e61f228) |
-| L11 | ENVIAR AL EXTERIOR desde Uruguay: correo, courier o Exporta Fácil, cuánto cuesta y qué papeles lleva tu paquete | Pendiente |
+| L11 | ENVIAR PAQUETES al exterior desde Uruguay: los 4 caminos (Correo, courier, Exporta Fácil, TU Exporta), peso volumétrico, declaración, impuestos en destino y 8 errores | En producción (2026-12-17) |
 | L12 | DESPACHANTE DE ADUANA: qué hace, cuánto cobra y cómo elegir uno en Uruguay (y cuándo no lo necesitás) | Pendiente |
 | L13 | COMPRAS EN EE. UU.: cuánto pagás por un paquete después del fin del de minimis y cómo calcularlo antes de comprar | Pendiente |
+| L14 | COSTO REAL de importar: cómo calcular cuánto te queda cada unidad puesta en tu depósito (flete, seguro, tributos, despacho y gastos locales) con una planilla paso a paso | Pendiente |
+| L15 | CARGA CONSOLIDADA o contenedor completo: desde cuántos metros cúbicos conviene cada uno y los gastos que aparecen en destino | Pendiente |
+| L16 | CANAL ROJO: qué revisa la aduana, cuánto demora, quién paga y cómo bajar el riesgo de que frenen tu carga | Pendiente |
 
 ## Producto propio y afiliados (links para las descripciones)
 

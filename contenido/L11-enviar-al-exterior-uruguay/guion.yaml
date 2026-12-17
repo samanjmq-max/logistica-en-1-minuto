@@ -1,0 +1,325 @@
+titulo: "ENVIAR PAQUETES al exterior desde Uruguay: pesa 2 kilos y te cobran 5 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Elegir entre los 4 caminos para mandar un paquete al exterior desde Uruguay (Correo, courier, Exporta Fácil, TU Exporta) con dos preguntas (¿regalo o venta?, ¿más de 200 USD o de 20 kg?), calcular el peso volumétrico antes de cerrar la caja, completar bien la declaración y saber cuánto puede pagar el que recibe en España y Estados Unidos."
+  util: 5
+  llamativo: 4
+  gancho: "Tu regalo pesa dos kilos, lo ponés en una caja grande y te cobran cinco: 83 dólares más por mandar aire."
+  aprendi: "Que con la guía 2026 de UPS Uruguay la misma mercadería de 2 kg a España pasa de 186,20 a 269,10 USD en una caja de 40×30×20, y a 213,60 en una de 30×25×20. Que el Correo Uruguayo (aviso del 9/12/2026) no acepta mercadería a Estados Unidos salvo por Express Internacional. Que corregir una dirección mal escrita cuesta 19,86 USD por paquete en UPS. Que un particular puede mandar más de 200 USD por el despachante del Correo, pero hasta 2 veces por año y 7.000 USD. Que las fuentes oficiales de TU Exporta no coinciden en el tope de peso (sin límite según sus preguntas frecuentes; 20 kg según una guía de Uruguay XXI)."
+  referencia: "Regla 22 sin copiar texto (vidIQ con 0 créditos hasta el 31/12; se usó WebSearch). Lo que aparece del tema son cotizadores de courier para mandar HACIA Uruguay (Packlink, Eurosender), páginas de ayuda de UPS y FedEx y la noticia de El Telégrafo sobre las restricciones postales con Estados Unidos: casi nada explica cómo mandar DESDE Uruguay. Mecanismos que se toman: proporción concreta en el título (como el 038 y el 056 del canal), plata con contraste en el primer cuadro (186 contra 269), desmentir lo que creés (se paga lo que marca la balanza), noticia con fecha y fuente oficial, ejemplo con números y errores numerados para abrir un gancho cada 2 a 3 minutos."
+miniatura:
+  arriba: "PESA 2, PAGÁS 5 KG"
+  abajo: "Enviar al exterior sin pagar aire"
+escenas:
+  - capitulo: "Tu caja pesa 2 kilos y te cobran 5"
+    grande: "PESA 2 KILOS, TE COBRAN 5"
+    resaltar: "TE COBRAN 5"
+    chico: "Caja de 40 × 30 × 20 cm · courier, de Uruguay a España"
+    narracion: "Tu regalo pesa dos kilos. Lo ponés en una caja grande, lo mandás a España por courier, y te cobran cinco kilos."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+  - grande: "186 USD → 269 USD"
+    resaltar: "269 USD"
+    chico: "UPS Express Saver desde Uruguay a España, guía 2026: 2 kg = 186,20 · 5 kg = 269,10 (sin combustible ni recargos)"
+    narracion: "Con la tarifa de lista de UPS desde Uruguay, son doscientos sesenta y nueve dólares en lugar de ciento ochenta y seis. Ochenta y tres dólares más, por mandar aire."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "Los 4 caminos · qué papeles · cuánto cuesta · cuánto paga el que recibe · qué no mandar · ejemplo con números · 8 errores"
+    narracion: "En este video vas a ver los cuatro caminos para mandar un paquete al exterior desde Uruguay, qué papeles lleva, cómo calcular el precio antes de ir, cuánto puede pagar el que lo recibe, un ejemplo completo con números, y los ocho errores que encarecen o frenan el envío."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - capitulo: "Las dos preguntas que deciden el camino"
+    grande: "PREGUNTA 1: ¿REGALO O VENTA?"
+    resaltar: "¿REGALO O VENTA?"
+    chico: "Envío postal no comercial: sin despachante obligatorio (Código Aduanero, art. 15, literal A)"
+    narracion: "Antes de elegir empresa, dos preguntas. La primera: ¿es un regalo o una venta? El Código Aduanero uruguayo dice que un envío postal sin carácter comercial no necesita despachante de aduana."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "PREGUNTA 2: ¿MÁS DE 200 USD O DE 20 KG?"
+    resaltar: "200 USD"
+    chico: "Es el límite del procedimiento del Correo Uruguayo para el trámite simple"
+    narracion: "La segunda: ¿vale más de doscientos dólares, o pesa más de veinte kilos? Ese es el límite del trámite simple en el Correo Uruguayo. Por debajo, lo hacés vos en el mostrador. Por arriba, interviene un despachante."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  - grande: "4 CAMINOS"
+    resaltar: "4"
+    chico: "Correo, trámite simple · Courier privado · Exporta Fácil · TU Exporta"
+    narracion: "Con esas dos respuestas, los caminos son cuatro: el Correo con trámite simple, un courier privado, y dos regímenes para empresas chicas, Exporta Fácil y TU Exporta. Vamos uno por uno."
+    clip: https://videos.pexels.com/video-files/19896989/19896989-hd_1280_720_25fps.mp4
+  - capitulo: "Camino 1: el Correo Uruguayo"
+    grande: "HASTA 2 KG: PEQUEÑO PAQUETE"
+    resaltar: "HASTA 2 KG"
+    chico: "Simple o certificado · formulario CN 22, se pide en la oficina"
+    narracion: "Camino uno: el Correo. Hasta dos kilos, va como pequeño paquete, simple o certificado, con un formulario que se llama CN 22. Te lo dan en la oficina."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+  - grande: "MÁS DE 2 KG: ENCOMIENDA"
+    resaltar: "ENCOMIENDA"
+    chico: "Hasta 30 kg (20 kg en algunos países) · siempre certificada · formulario CP 72"
+    narracion: "Si pasa de dos kilos ya es encomienda: va siempre certificada, con otro formulario, el CP 72. El máximo es de treinta kilos, y en algunos países, veinte."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+  - grande: "EMS Y EXPRESS: LOS RÁPIDOS"
+    resaltar: "RÁPIDOS"
+    chico: "EMS: con seguimiento hasta la entrega · Express Internacional: hasta 2 kg de documentos o 30 kg de mercadería"
+    narracion: "Y hay dos servicios más rápidos: EMS, con seguimiento hasta la entrega, y Express Internacional, el más veloz del Correo, para mercadería de hasta treinta kilos."
+    clip: https://videos.pexels.com/video-files/5696874/5696874-hd_1280_720_30fps.mp4
+  - grande: "REGISTRALO ANTES EN AHÍVA"
+    resaltar: "AHÍVA"
+    chico: "ahiva.correo.com.uy · hasta 200 USD y 20 kg · sin límite de cantidad de envíos · se paga en el mostrador"
+    narracion: "El trámite simple es así: registrás el envío en Ahíva, la plataforma del Correo, lo llevás a la oficina y pagás en el mostrador. El Correo le informa a la Aduana. No hay límite de cantidad de envíos, y el Express lo podés llevar sin registro previo."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+  - grande: "SI VALE MÁS: DESPACHANTE Y 24 A 48 H"
+    resaltar: "DESPACHANTE"
+    chico: "Más de 200 USD o de 20 kg: registro en Exporta Fácil · un particular, hasta 7.000 USD y 2 veces por año"
+    narracion: "¿Y si vale más? Te registrás en Exporta Fácil y lo tramita el despachante del Correo, con aprobación en veinticuatro a cuarenta y ocho horas hábiles. Un particular puede hacerlo hasta dos veces por año y hasta siete mil dólares, y paga los honorarios."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "OJO CON ESTADOS UNIDOS"
+    resaltar: "ESTADOS UNIDOS"
+    chico: "Aviso del Correo, 9/12/2026: mercadería a EE. UU., solo por Express Internacional"
+    narracion: "Ojo con Estados Unidos. Según el aviso del Correo del nueve de diciembre de dos mil veintiséis, por EMS o certificado solo salen cartas y documentos. Si el paquete lleva mercadería, la única opción del Correo es Express Internacional."
+    clip: https://videos.pexels.com/video-files/13244608/13244608-hd_1920_1080_24fps.mp4
+  - capitulo: "Camino 2: courier privado"
+    grande: "COURIER: PUERTA A PUERTA"
+    resaltar: "PUERTA A PUERTA"
+    chico: "UPS, DHL, FedEx y otros · entrega exprés hasta 200 USD de valor en aduana: despachante no obligatorio"
+    narracion: "Camino dos: el courier privado, como UPS, DHL o FedEx. Para envíos de entrega exprés, el Código Aduanero tampoco exige despachante si el valor en aduana no pasa de doscientos dólares. Antes de ir, preguntá si atienden a particulares y qué documento piden."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "PESO REAL O VOLUMÉTRICO: EL MAYOR"
+    resaltar: "EL MAYOR"
+    chico: "Largo × ancho × alto en cm ÷ 5.000 · se redondea al medio kilo de arriba (UPS Uruguay)"
+    narracion: "Y acá está la trampa del principio. El courier compara dos pesos: el de la balanza y el volumétrico, que es largo por ancho por alto, en centímetros, dividido cinco mil. Te cobra el mayor, redondeado al medio kilo de arriba."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "40 × 30 × 20 ÷ 5.000 = 4,8"
+    resaltar: "4,8"
+    chico: "Se redondea a 5 kg, aunque la balanza marque 2"
+    narracion: "Probemos con la caja del regalo. Cuarenta por treinta por veinte, dividido cinco mil: cuatro coma ocho. Redondeado, cinco kilos. La balanza marca dos, la factura dice cinco."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "UNA CAJA MENOR: 213,60 USD"
+    resaltar: "213,60 USD"
+    chico: "30 × 25 × 20 cm = 3 kg · 55,50 USD menos que con la caja grande"
+    narracion: "Ahora la misma mercadería en una caja de treinta por veinticinco por veinte. Da tres kilos justos: doscientos trece con sesenta. Cincuenta y cinco dólares menos, solo por cambiar la caja."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "A ARGENTINA: 98,40 O 141,90 USD"
+    resaltar: "141,90 USD"
+    chico: "UPS Express Saver desde Uruguay, guía 2026: 2 kg = 98,40 · 5 kg = 141,90 (sin combustible ni recargos)"
+    narracion: "Y pasa con cualquier destino. A Argentina, dos kilos cuestan noventa y ocho con cuarenta, y cinco, ciento cuarenta y uno con noventa. Por eso, medí la caja antes de cerrarla: si la cuenta da más que la balanza, buscá una más chica."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+    desde: 8
+  - grande: "LOS RECARGOS QUE NO VISTE"
+    resaltar: "RECARGOS"
+    chico: "UPS Uruguay, guía 2026: entrega en residencia 5,52 USD · corregir la dirección 19,86 USD por paquete · combustible aparte"
+    narracion: "Y la tarifa no es el final. En la guía de UPS para Uruguay, entregar en una casa suma cinco con cincuenta y dos. Corregir una dirección mal escrita, casi veinte dólares por paquete. Y el combustible va aparte. Pedí siempre el precio final."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - capitulo: "Caminos 3 y 4: si vendés afuera"
+    grande: "EXPORTA FÁCIL: HASTA 7.000 USD"
+    resaltar: "7.000 USD"
+    chico: "Por el Correo · micro, pequeñas y medianas empresas · bultos de hasta 30 kg, sin límite de cantidad"
+    narracion: "¿Y si no es un regalo, sino que vendés? Camino tres: Exporta Fácil, también por el Correo. Es para micro, pequeñas y medianas empresas, hasta siete mil dólares por exportación, en bultos de hasta treinta kilos."
+    clip: https://videos.pexels.com/video-files/7018667/7018667-hd_2048_1080_25fps.mp4
+  - grande: "CON CERTIFICADO PYME, NO PAGÁS DESPACHANTE"
+    resaltar: "NO PAGÁS"
+    chico: "Además: 30 % menos en EMS, 15 % menos en Express, 80 % menos en el certificado de origen de las cámaras"
+    narracion: "La ventaja está en el certificado PYME. Con él, el despachante no te lo cobran, y tenés treinta por ciento de descuento en EMS, y quince en Express. Sin el certificado, pagás tarifa plena más honorarios. Sacalo antes del primer envío."
+    clip: https://videos.pexels.com/video-files/8170593/8170593-hd_1920_1080_25fps.mp4
+  - grande: "TU EXPORTA: HASTA 2.000 USD"
+    resaltar: "2.000 USD"
+    chico: "Por courier o transportista · micro y pequeñas empresas · certificado PYME, VUCE y firma electrónica"
+    narracion: "Camino cuatro: TU Exporta, hasta dos mil dólares por exportación, con courier privado. Es para micro y pequeñas empresas con certificado PYME, registro en la VUCE y firma electrónica. La declaración la hacés vos."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  - grande: "¿HAY TOPE DE PESO? LAS FUENTES NO COINCIDEN"
+    resaltar: "NO COINCIDEN"
+    chico: "Preguntas frecuentes de TU Exporta: sin restricción de peso · una guía de Uruguay XXI: 20 kg"
+    narracion: "Un detalle: las preguntas frecuentes de TU Exporta dicen que no hay límite de peso, y una guía de Uruguay XXI dice veinte kilos. Si tu caja pesa más, confirmalo por escrito antes de embalar."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - capitulo: "La declaración: el papel que frena paquetes"
+    grande: "LA DECLARACIÓN ES TUYA"
+    resaltar: "ES TUYA"
+    chico: "Unión Postal Universal: completarla es responsabilidad solo del remitente"
+    narracion: "Hasta acá, por dónde mandarlo. Ahora, el papel que más paquetes frena: la declaración de aduana. Según la Unión Postal Universal, completarla es responsabilidad solo del que envía. Si la llena otro por vos y está mal, el problema es tuyo."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+    desde: 5
+  - grande: "'REGALO' NO ES UNA DESCRIPCIÓN"
+    resaltar: "'REGALO'"
+    chico: "Mal: 'regalo', 'ropa' · Bien: '1 camiseta de algodón, usada, 10 USD'"
+    narracion: "El error típico es escribir regalo, y nada más. Eso dice por qué lo mandás, no qué hay adentro. Poné cada cosa en un renglón: una camiseta de algodón, un libro, un termo de acero, con cantidad, peso y valor real."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+    desde: 3
+  - grande: "EN INGLÉS, O EN UN IDIOMA DEL DESTINO"
+    resaltar: "EN INGLÉS"
+    chico: "Guía de la UPU: mejor en inglés; también en francés o en un idioma aceptado en origen y destino · incompleta: suelen abrir el paquete"
+    narracion: "¿En qué idioma? Preferentemente en inglés, o en uno que acepten los dos países. Para España, en español alcanza. Y si está incompleta o no se entiende, lo normal es que en destino abran el paquete para mirar. Más días, y más costo."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 5
+  - grande: "SI VENDÉS: FACTURA Y LISTA DE EMPAQUE"
+    resaltar: "FACTURA"
+    chico: "Factura comercial o proforma + lista de empaque · alimentos a EE. UU.: aviso previo a la FDA (Uruguay XXI)"
+    narracion: "Si es una venta, sumá la factura comercial y la lista de empaque. Y según el producto, permisos. Por ejemplo, para mandar alimentos a Estados Unidos hay que avisar antes a la FDA, la autoridad sanitaria."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 8
+  - capitulo: "Cuánto paga el que recibe"
+    grande: "EL PRECIO DEL ENVÍO NO INCLUYE LOS IMPUESTOS"
+    resaltar: "IMPUESTOS"
+    chico: "Los fija la aduana de destino, según el país, el valor y si es regalo o venta"
+    narracion: "Y ahora, lo que casi nadie avisa: el envío puede estar pago, y al que recibe le pueden cobrar impuestos igual. Los fija la aduana del país de destino. Si esto te sirve, suscribite a Logística en 1 Minuto, porque lo que viene es lo que más plata ahorra: los límites, el ejemplo con números, y los ocho errores."
+    clip: https://videos.pexels.com/video-files/4102389/4102389-hd_1920_1080_30fps.mp4
+  - grande: "ESPAÑA: REGALO HASTA 45 EUROS"
+    resaltar: "45 EUROS"
+    chico: "De particular a particular, ocasional, gratis y para uso personal · valor global del envío (Ley del IVA, art. 36)"
+    narracion: "España: un regalo entre particulares, ocasional y para uso personal, entra sin IVA hasta cuarenta y cinco euros. Es el valor de todo el envío, no de cada cosa."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "EE. UU.: REGALO HASTA 100 USD"
+    resaltar: "100 USD"
+    chico: "Por persona y por día (CBP) · la exención de 800 USD para compras está suspendida"
+    narracion: "Estados Unidos: hasta cien dólares en regalos, por persona y por día. La exención de ochocientos dólares que existía para cualquier paquete está suspendida. Si vendés a un cliente de allá, avisale que puede pagar desde el primer dólar."
+    clip: https://videos.pexels.com/video-files/13244608/13244608-hd_1920_1080_24fps.mp4
+    desde: 5
+  - grande: "SI LO QUERÉS PAGAR VOS, TAMBIÉN SE COBRA"
+    resaltar: "TAMBIÉN SE COBRA"
+    chico: "UPS Uruguay: 22,31 USD por envío por facturar los impuestos al remitente"
+    narracion: "¿Querés pagar vos los impuestos, para que el regalo sea regalo? Se puede, pero pedí el costo del servicio. UPS, por ejemplo, cobra veintidós dólares con treinta y uno por envío, además de los impuestos."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+    desde: 5
+  - capitulo: "Qué no mandar"
+    grande: "PERFUME, AEROSOL, ENCENDEDOR: NO"
+    resaltar: "NO"
+    chico: "Mercancías peligrosas, prohibidas en el correo aéreo internacional (UPU) · tampoco dinero en monedas ni objetos falsificados"
+    narracion: "¿Qué no va? En el correo internacional están prohibidos los perfumes, los aerosoles, los encendedores y los fósforos, porque son peligrosos en un avión. Tampoco monedas, ni productos falsificados."
+    clip: https://videos.pexels.com/video-files/5696874/5696874-hd_1280_720_30fps.mp4
+    desde: 5
+  - grande: "BATERÍA SUELTA: NO · QUESO A EUROPA: NO"
+    resaltar: "QUESO A EUROPA"
+    chico: "Batería de litio: solo instalada en el aparato, y si el Correo la acepta · carne y lácteos: prohibidos hacia la UE"
+    narracion: "Las baterías de litio, solo instaladas en el aparato, nunca sueltas, y preguntá antes si las aceptan. Y a la Unión Europea, nada de carne ni lácteos: el salame y el queso los confiscan y los destruyen, aunque sean para tu hijo."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+    desde: 6
+  - capitulo: "Ejemplo: un regalo de Montevideo a Madrid"
+    grande: "EJEMPLO: MONTEVIDEO → MADRID"
+    resaltar: "MADRID"
+    chico: "Un termo chico, un libro y una camiseta · 2 kg · 40 euros en total"
+    narracion: "Vamos al ejemplo. Lucía, de Montevideo, le manda a su hermana en Madrid un termo chico, un libro y una camiseta. Pesa dos kilos ya embalado, y todo vale cuarenta euros."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+    desde: 4
+  - grande: "PASO 1: SIN DESPACHANTE Y SIN IVA"
+    resaltar: "SIN DESPACHANTE"
+    chico: "Regalo, menos de 200 USD y de 20 kg · 40 euros: debajo de los 45 de España"
+    narracion: "Uno: es un regalo, vale menos de doscientos dólares y pesa menos de veinte kilos. No necesita despachante. Y como vale menos de cuarenta y cinco euros, cumple el límite de España para entrar sin IVA."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+    desde: 5
+  - grande: "PASO 2: COMPARAR EN LA MISMA CAJA"
+    resaltar: "COMPARAR"
+    chico: "Correo: calculadora en correo.com.uy/simulador (tarifas desde el 1/11/2026) · courier: peso volumétrico"
+    narracion: "Dos: compara los precios con la misma caja, la chica. En la web del Correo hay una calculadora, con tarifas vigentes desde el primero de noviembre. Ahí mira el pequeño paquete certificado, el EMS y el Express."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 5
+  - grande: "UPS: 213,60 + 5,52 = 219,12 USD"
+    resaltar: "219,12 USD"
+    chico: "Express Saver, 3 kg, zona de España + entrega en residencia · falta el combustible"
+    narracion: "Y el courier: doscientos trece con sesenta por tres kilos, más cinco con cincuenta y dos por entregar en una casa. Doscientos diecinueve con doce, y todavía falta el combustible. Más de cuatro veces lo que vale el regalo."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 5
+  - grande: "¿URGENTE? COURIER · ¿NO? CORREO CERTIFICADO"
+    resaltar: "¿URGENTE?"
+    chico: "Certificado: con reclamo hasta 6 meses desde el día siguiente al envío (Convenio de la UPU)"
+    narracion: "¿Qué elige? Si no hay apuro, certificado por el Correo. No el simple: lo certificado se puede reclamar hasta seis meses después. Si es urgente o no se puede perder, courier o Express. La urgencia tiene precio, y ahora sabés cuál es. En los dos casos, guardá el recibo y el número de seguimiento: sin eso no hay reclamo."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+  - grande: "¿Y SI LUCÍA VENDIERA?"
+    resaltar: "VENDIERA"
+    chico: "Ejemplo: 6 bolsos por 600 USD a una tienda de Chile → Exporta Fácil o TU Exporta"
+    narracion: "¿Y si Lucía tuviera una empresa y vendiera seis bolsos por seiscientos dólares a una tienda de Chile? Cambia todo: pasa los doscientos dólares y es comercial. Certificado PYME, y a elegir entre Exporta Fácil y TU Exporta."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+  - capitulo: "Los 8 errores"
+    grande: "ERRORES 1, 2 Y 3"
+    chico: "1. Caja grande con aire · 2. Escribir solo 'regalo' · 3. Declarar menos de lo que vale"
+    narracion: "Los ocho errores. Uno: usar una caja grande. Pero no saques la protección: dejá cinco centímetros de relleno por lado. Dos: describir el contenido como regalo. Tres: declarar menos de lo que vale. Es una declaración falsa, y si el paquete se pierde, ese papel dice que valía poco."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "ERRORES 4, 5 Y 6"
+    chico: "4. Dirección incompleta, sin teléfono del destinatario · 5. Mandar algo prohibido · 6. No avisar de los impuestos"
+    narracion: "Cuatro: la dirección incompleta, o sin teléfono del que recibe. Cinco: mandar algo prohibido. Y seis: no avisarle que puede tener que pagar impuestos. Si el paquete se rechaza y vuelve, puede que pagues otra vez."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+  - grande: "ERRORES 7 Y 8"
+    chico: "7. Mandar por correo simple algo que no querés perder · 8. Elegir por la tarifa y no por el precio final"
+    narracion: "Siete: mandar por correo simple algo que no querés perder. Y ocho: elegir por la tarifa, y no por el precio final, con recargos y combustible."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+    desde: 5
+  - capitulo: "Resumen"
+    grande: "MEDÍ LA CAJA ANTES DE CERRARLA"
+    resaltar: "MEDÍ LA CAJA"
+    chico: "Largo × ancho × alto ÷ 5.000 · 200 USD y 20 kg · describí cada cosa · avisá de los impuestos"
+    narracion: "En resumen: medí la caja, fijate en los doscientos dólares y los veinte kilos, describí cada cosa, y avisale al que recibe. Si vas a vender o a comprar afuera, en la descripción tenés una guía con planilla para comparar cotizaciones. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Tu regalo pesa 2 kilos, lo mandás en una caja grande y el courier te cobra 5. En este video: los 4 caminos para enviar un paquete al exterior desde Uruguay (Correo Uruguayo, courier, Exporta Fácil y TU Exporta), qué papeles lleva, cómo calcular el precio antes de ir, cuánto puede pagar el que lo recibe en España y en Estados Unidos, qué no se puede mandar, un ejemplo de Montevideo a Madrid con números y los 8 errores que encarecen o frenan el envío.
+
+  Datos clave:
+  · Sin despachante obligatorio: envíos postales no comerciales y envíos de entrega expresa de hasta 200 USD (Código Aduanero, art. 15).
+  · Correo, trámite simple: hasta 200 USD y 20 kg, registro en Ahíva. Por encima, con despachante (particulares: hasta 7.000 USD y 2 veces por año).
+  · Pequeño paquete: hasta 2 kg, formulario CN 22. Encomienda: hasta 30 kg (20 en algunos países), formulario CP 72.
+  · Mercadería a Estados Unidos por el Correo: solo Express Internacional (aviso del 9/12/2026).
+  · Peso volumétrico: largo × ancho × alto (cm) ÷ 5.000. UPS Express Saver de Uruguay a España: 2 kg 186,20 USD, 3 kg 213,60, 5 kg 269,10. Son precios de lista de la guía 2026, sin combustible ni recargos.
+  · Exporta Fácil: hasta 7.000 USD. TU Exporta: hasta 2.000 USD.
+  · Regalos sin impuestos: España, hasta 45 euros en total; Estados Unidos, hasta 100 USD por persona y por día.
+
+  Calculadora del Correo: https://www.correo.com.uy/simulador
+
+  El ejemplo es ilustrativo. Las tarifas y los requisitos cambian: confirmá el precio final y las condiciones con la empresa antes de enviar. Información general, no asesoramiento.
+
+  Fuentes: Correo Uruguayo, Código Aduanero (IMPO), UPS Uruguay (guía de tarifas 2026), Uruguay XXI, TU Exporta, Unión Postal Universal, Ley del IVA de España (art. 36), Comisión Europea, CBP, El Telégrafo.
+
+  Imágenes de stock (Pexels): los autores de los clips, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  #EnviosInternacionales #Uruguay #ComercioExterior #Logistica
+fuentes:
+  - https://www.correo.com.uy/paquetes-internacionales
+  - https://www.correo.com.uy/express-internacional
+  - https://www.correo.com.uy/documents/20182/0/Procedimiento+registro+de+env%C3%ADos+al+exterior/414bb9e6-75b3-42b8-a92c-339f7bb74d88
+  - https://www.correo.com.uy/noticias/-/asset_publisher/x68NfmqmDEKm/content/admision-de-envios-internacionales-de-correspondencia-y-paqueteria
+  - https://www.correo.com.uy/exportafacil
+  - https://www.correo.com.uy/tarifas
+  - https://www.impo.com.uy/bases/codigo-aduanero/19276-2014
+  - https://assets.ups.com/adobe/assets/urn:aaid:aem:40a245f1-63eb-4c48-8347-9f8f1b7c0b2d/original/as/rate-service-guide-uy-ar-es.pdf
+  - https://tuexportas.gub.uy/faq.html
+  - https://www.uruguayxxi.gub.uy/es/quiero-exportar/ecommerce/en-marketplaces-globales/metodos-de-exportacion/
+  - https://www.uruguayxxi.gub.uy/es/acuerdo-mercosur-union-europea/como-exportar/elegir-el-regimen-de-exportacion/
+  - https://www.upu.int/UPU/media/upu/files/postalSolutions/programmesAndServices/postalSupplyChain/customs/guideWcoUPUCustomsEn.pdf
+  - https://www.upu.int/UPU/media/upu/files/UPU/outreachAndCampaigns/Dangerous%20Goods%20Campaign/UPU_Flyer_es_web.pdf
+  - https://upu.int/UPU/media/upu/files/aboutUpu/acts/02-actsGeneralRegulations/11_Convention_1.pdf
+  - https://www.iberley.es/legislacion/articulo-36-ley-impuesto-sobre-valor-anadido-iva
+  - https://food.ec.europa.eu/animals/animal-products-movements/personal-imports_en
+  - https://cbp.gov/travel/us-citizens/know-before-you-go/shopping-abroad-duty-free-gifts-household-items
+  - https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other
+  - https://www.ups.com/ar/es/support/shipping-support/packaging-tips
+  - https://www.eltelegrafo.com/2026/01/ocho-meses-de-restricciones-postales-con-ee-uu-encarecen-envios-desde-uruguay/
+creditos:
+  - https://www.pexels.com/video/woman-writing-on-box-6169096/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/deposito-19896989/
+  - https://www.pexels.com/video/woman-counting-package-7835669/
+  - https://www.pexels.com/video/delivery-man-counting-the-boxes-in-a-cargo-van-5044417/
+  - https://www.pexels.com/video/people-unloading-the-cargo-on-the-airplane-5696874/
+  - https://www.pexels.com/video/a-man-scanning-stocks-in-the-warehouse-4292300/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/driving-vehicle-on-airport-tarmac-13244608/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/woman-checking-the-inventories-in-the-warehouse-7018667/
+  - https://www.pexels.com/video/group-of-people-shaking-hands-8170593/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/a-shot-of-the-airport-from-a-moving-vehicle-4102389/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/
+  - https://www.pexels.com/video/a-woman-working-in-a-depot-7018674/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
