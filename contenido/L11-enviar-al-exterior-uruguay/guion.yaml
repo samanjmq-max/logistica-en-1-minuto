@@ -14,7 +14,7 @@ chequeo:
   referencia: "Regla 22 sin copiar texto (vidIQ con 0 créditos hasta el 31/12; se usó WebSearch). Lo que aparece del tema son cotizadores de courier para mandar HACIA Uruguay (Packlink, Eurosender), páginas de ayuda de UPS y FedEx y la noticia de El Telégrafo sobre las restricciones postales con Estados Unidos: casi nada explica cómo mandar DESDE Uruguay. Mecanismos que se toman: proporción concreta en el título (como el 038 y el 056 del canal), plata con contraste en el primer cuadro (186 contra 269), desmentir lo que creés (se paga lo que marca la balanza), noticia con fecha y fuente oficial, ejemplo con números y errores numerados para abrir un gancho cada 2 a 3 minutos."
 miniatura:
   arriba: "PESA 2, PAGÁS 5 KG"
-  abajo: "Enviar al exterior sin pagar aire"
+  abajo: "Enviar al exterior: 4 caminos"
 escenas:
   - capitulo: "Tu caja pesa 2 kilos y te cobran 5"
     grande: "PESA 2 KILOS, TE COBRAN 5"
