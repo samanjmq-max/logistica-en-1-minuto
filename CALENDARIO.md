@@ -154,7 +154,7 @@ El 037 queda después del 013 para no repetir tema la misma semana.
 | 020 | Canal de Panamá y la sequía | Cuando falta agua, el comercio frena | Pendiente |
 | 021 | El Ever Given en el canal de Suez | Un barco trabado frenó al mundo | Pendiente |
 | 022 | Mar Rojo y el desvío por el Cabo de Buena Esperanza | Por qué tus compras tardan más | Pendiente |
-| 023 | Cross docking | La mercadería que nunca se guarda | Pendiente |
+| 023 | Cross docking (enfoque: guardar 15 % + preparar pedidos 55 % del costo del depósito; solo sirve con lo ya vendido; el cliente puede esperar más; probar con un producto) | CROSS DOCKING: guardar y buscar se come el 70 % | Renderizado, NO publicado (en producción 2026-12-18) |
 | 024 | FIFO y FEFO en un depósito | El orden que evita tirar mercadería | Pendiente |
 | 025 | El costo del picking | La parte más cara del depósito | Pendiente |
 | 026 | Última milla (enfoque consumidor: recargo residencial de UPS USD 6,50 por paquete vs. ~0,87 por caja en el barco Shanghái–Los Ángeles; punto de retiro sin recargo y juntar compras) | ENVÍO A CASA: el barco cobra 1 y tu puerta 6,50 | Programado 2026-12-20 19:00 por vidIQ en YouTube, Instagram y TikTok (27,7 s, 92 palabras; https://www.youtube.com/watch?v=F1v9ye-kh50, post ee676fa7; apertura 7362668 nunca usada para abrir; pin de Pinterest 19:05 en Metricool) |

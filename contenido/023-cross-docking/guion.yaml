@@ -1,0 +1,70 @@
+titulo: "CROSS DOCKING: guardar y buscar se come el 70 % 📦"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Saber qué producto conviene pasar directo de un camión al otro (solo el que ya tiene cliente) y probarlo con uno: bultos etiquetados por cliente desde el proveedor y camión de salida reservado antes de que llegue."
+  util: 4
+  llamativo: 4
+  gancho: "De cada diez dólares que gasta un depósito, siete se van en guardar la mercadería y después ir a buscarla."
+  aprendi: "Lo caro del depósito no es el espacio sino mover dos veces lo mismo: guardar (15 %) y preparar pedidos (55 %) suman cerca del 70 % del costo operativo. Y al revés de lo que se cree, el cross docking no siempre es más rápido para el cliente: como no hay stock a mano, el plazo de entrega puede ser más largo que con un depósito tradicional (Kevin Gue)."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): proporción concreta en título y gancho como el 038 ('4 de cada 10'), plata con contraste en 3 s y desmentir lo que creés (más rápido para todos). En el nicho hispano el tema aparece como definición con lista de ventajas y desventajas (blogs de software y mensajería); el hueco es cuándo NO sirve y cómo probarlo con un producto (WebSearch; vidIQ con 0 créditos hasta el 31/12)."
+  cuenta: "Bartholdi y Hackman: recibir ~10 %, guardar (put-away) ~15 %, preparar pedidos (order-picking) ~55 % del costo operativo típico. 15 + 55 = 70 %. No es el ahorro: el cross docking suma clasificación y coordinación (aclarado en pantalla y en la descripción)."
+escenas:
+  - grande: "GUARDAR Y BUSCAR: 70 %"
+    resaltar: "70 %"
+    chico: "Del costo operativo típico de un depósito: guardar 15 % + preparar pedidos 55 %"
+    narracion: "De cada diez dólares que gasta un depósito, siete se van en guardar la mercadería y después ir a buscarla."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+  - grande: "SALE EN MENOS DE 24 H"
+    resaltar: "24 H"
+    chico: "Cross docking: del camión que llega al que sale · no ahorrás todo el 70 %: sumás clasificar"
+    narracion: "El cross docking se saltea las dos: descargás, separás por cliente y sale en menos de un día."
+    clip: https://videos.pexels.com/video-files/37669830/15969746_1080_1920_30fps.mp4
+  - grande: "SOLO LO YA VENDIDO"
+    resaltar: "YA VENDIDO"
+    chico: "Si no sabés a qué cliente va cada bulto, termina en la estantería"
+    narracion: "Pero solo sirve con lo ya vendido. Si no sabés adónde va, terminás guardándolo igual."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "SIN STOCK, ESPERAN MÁS"
+    resaltar: "ESPERAN MÁS"
+    chico: "No lo uses con productos urgentes o de venta muy irregular"
+    narracion: "Y ojo: sin stock a mano, tu cliente puede esperar más."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "PROBÁ CON 1 PRODUCTO"
+    resaltar: "1 PRODUCTO"
+    chico: "Etiqueta con el cliente desde el proveedor + camión de salida reservado · Seguí Logística en 1 Minuto"
+    narracion: "Probá con un producto: que el proveedor etiquete cada bulto con el cliente, y reservá antes el camión de salida. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+descripcion: |
+  CROSS DOCKING: guardar y buscar se come el 70 % 📦
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Cross docking es pasar la mercadería del camión que llega al que sale, casi sin guardarla (en general, menos de 24 horas en el lugar).
+  · Por qué conviene: en un depósito típico, guardar se lleva cerca del 15 % del costo operativo y preparar pedidos, cerca del 55 % (Bartholdi y Hackman, Georgia Tech). Juntos, 7 de cada 10 dólares.
+  · Ojo: no es que ahorres todo el 70 %. Sumás trabajo de clasificar y coordinar, y si el manejo es malo, se come buena parte del ahorro.
+  · Cuándo sirve: mercadería que ya tiene cliente al llegar, o de venta alta y estable.
+  · Cuándo no: venta muy irregular, o productos en los que quedarte sin stock sale caro. Como no tenés stock a mano, el plazo de entrega puede ser más largo.
+  · Cómo probarlo: elegí un producto, pedile al proveedor que cada bulto venga etiquetado con el cliente final, reservá el camión de salida antes de que llegue el de entrada y dejá un espacio libre en el andén para separar.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #CrossDocking #Depósito #Logística
+fuentes:
+  - https://www2.isye.gatech.edu/~jjb/wh/book/editions/wh-sci-0.98.pdf
+  - https://www2.isye.gatech.edu/~spyros/courses/IE6202/Fall-2002/Bartholdi-Hackman.pdf
+  - https://www.cisco-eagle.com/vector/637/cross-docking-fundamentals
+  - https://www.scdigest.com/ONTARGET/11-01-11-1.php?cid=4082
+  - https://research.sabanciuniv.edu/20322/1/ertek_crossdocking_chapter_8_edited_ch_FINAL_Gurdal.pdf
+creditos:
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
+  - https://www.pexels.com/video/large-red-truck-unloading-shipping-container-37669830/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/woman-writing-on-box-6169096/
