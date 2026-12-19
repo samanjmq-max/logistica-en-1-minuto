@@ -1,0 +1,74 @@
+titulo: "DEVOLUCIÓN ONLINE: 14 días y te deben el envío 💸"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si devuelve una compra online hecha a una tienda de la Unión Europea: avisar por escrito dentro de los 14 días de recibirla, despacharla en los 14 días siguientes, reclamar también el envío de ida (el estándar) y guardar el comprobante del despacho."
+  util: 5
+  llamativo: 4
+  gancho: "Devolviste una compra online en Europa y te descontaron el envío. Esa plata también te la deben."
+  aprendi: "El reembolso incluye el envío de IDA estándar, no solo el producto; los 14 días son para avisar, no para que el paquete llegue (hay otros 14 para despacharlo); y si la tienda no te informó antes de comprar que la vuelta corre por tu cuenta, la paga ella. El comprobante de despacho destraba el reembolso: la tienda solo puede retenerlo hasta recibir el paquete o esa prueba, lo que ocurra primero."
+  referencia: "Mecanismos de la regla 22 (sin copiar texto): plata que te deben con contraste en 3 s, número en las primeras palabras del título (como 038), desmentir lo que creés ('el envío no se devuelve', 'tiene que llegar en 14 días') y tema de temporada (devoluciones después de Navidad). En el nicho hispano el tema aparece como guías largas ('los 14 días de desistimiento y quién paga el envío') y reclamos públicos en la OCU; el hueco es el envío de ida y el comprobante (WebSearch; vidIQ con 0 créditos hasta el 31/12)."
+escenas:
+  - grande: "TE DEBEN EL ENVÍO"
+    resaltar: "EL ENVÍO"
+    chico: "Devolución de una compra online en la Unión Europea"
+    narracion: "Devolviste una compra online en Europa y te descontaron el envío. Esa plata también te la deben."
+    clip: https://videos.pexels.com/video-files/12909001/12909001-hd_720_1280_24fps.mp4
+  - grande: "PRODUCTO + ENVÍO DE IDA"
+    resaltar: "ENVÍO DE IDA"
+    chico: "Se devuelve el envío estándar · si elegiste exprés, la diferencia no"
+    narracion: "La tienda tiene que devolverte el producto y el envío de ida estándar. Lo extra por exprés, no."
+    clip: https://videos.pexels.com/video-files/6406035/6406035-hd_1080_1920_25fps.mp4
+  - grande: "14 DÍAS PARA AVISAR"
+    resaltar: "14 DÍAS"
+    chico: "Desde que lo recibís, por escrito · después, otros 14 para despacharlo"
+    narracion: "Tenés catorce días para avisar por escrito, no para que llegue. Después, otros catorce para despacharlo."
+    clip: https://videos.pexels.com/video-files/6353353/6353353-hd_1080_1920_30fps.mp4
+  - grande: "¿QUIÉN PAGA LA VUELTA?"
+    resaltar: "LA VUELTA"
+    chico: "Vos, salvo que la tienda la ofrezca gratis o no te lo haya informado antes"
+    narracion: "La vuelta la pagás vos, salvo que no te lo hayan informado antes de comprar."
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+  - grande: "GUARDÁ EL COMPROBANTE"
+    resaltar: "COMPROBANTE"
+    chico: "En otros países cambian el plazo y quién paga: mirá la descripción · Seguí Logística en 1 Minuto"
+    narracion: "Y guardá el comprobante: sin esa prueba, pueden retener el reembolso hasta recibir el paquete. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/13456113/13456113-hd_720_1280_24fps.mp4
+descripcion: |
+  DEVOLUCIÓN ONLINE: 14 días y te deben el envío 💸
+
+  Si le compraste por internet a una tienda de la Unión Europea y devolvés el pedido completo, no hace falta que des un motivo:
+  · Para avisar: 14 días desde que lo recibís, por escrito. No es el plazo para que llegue el paquete.
+  · Para despacharlo: otros 14 días desde que avisaste.
+  · Qué te deben: lo que pagaste por el producto y también el envío de ida estándar. Si elegiste uno más caro (exprés), la diferencia no.
+  · Quién paga la vuelta: vos, salvo que la tienda la ofrezca gratis o no te haya informado ese costo antes de comprar.
+  · Cuándo pagan: como máximo 14 días desde tu aviso, pero pueden retener el reembolso hasta recibir el paquete o tu prueba de envío, lo que ocurra primero. Guardá el comprobante.
+  · No vale para todo: quedan afuera, entre otros, lo hecho a medida, los perecederos y lo comprado a un particular.
+
+  En otros países cambia: en Argentina, la ley pone los gastos de devolución a cargo del vendedor. En Uruguay, el plazo pasa de 5 días hábiles a 10 días corridos el 1 de enero de 2027, y la vuelta puede quedar a tu cargo. Es información general, no asesoramiento legal.
+
+  Seguí Logística en 1 Minuto: una guía rápida de logística, cada día.
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Imágenes de stock de Pexels (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Devoluciones #ComprasOnline #Envíos
+fuentes:
+  - https://www.iberley.es/legislacion/articulo-107-ley-defensa-consumidores-usuarios
+  - https://portal-cec.consumo.gob.es/informacion-general/compras-online/devoluciones
+  - https://portal-cec.consumo.gob.es/sites/default/files/documentos/FOLLETO_DERECHO_DESISTIMIENTO_JULIO_2026.pdf
+  - https://europa.eu/youreurope/citizens/consumers/shopping/returning-unwanted-goods/index_es.htm
+  - https://www.argentina.gob.ar/normativa/nacional/ley-24240-638/texto
+  - https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/udeco-informo-sobre-cambios-compras-web-nuevo-boton-arrepentimiento-10-dias
+  - https://impo.com.uy/bases/leyes/17250-2000/16
+creditos:
+  - https://www.pexels.com/video/woman-searching-through-boxes-in-an-office-12909001/
+  - https://www.pexels.com/video/a-man-delivering-package-6406035/
+  - https://www.pexels.com/video/woman-shopping-online-6353353/
+  - https://www.pexels.com/video/a-man-taping-a-package-7463914/
+  - https://www.pexels.com/video/a-man-delivering-a-package-to-a-woman-13456113/
