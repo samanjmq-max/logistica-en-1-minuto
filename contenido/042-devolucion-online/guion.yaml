@@ -17,10 +17,10 @@ escenas:
     resaltar: "EL ENVÍO"
     chico: "Devolución de una compra online en la Unión Europea"
     narracion: "Devolviste una compra online en Europa y te descontaron el envío. Esa plata también te la deben."
-    clip: https://videos.pexels.com/video-files/12909001/12909001-hd_720_1280_24fps.mp4
+    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
   - grande: "PRODUCTO + ENVÍO DE IDA"
     resaltar: "ENVÍO DE IDA"
-    chico: "Se devuelve el envío estándar · si elegiste exprés, la diferencia no"
+    chico: "Se devuelve el envío estándar · el extra por exprés, no"
     narracion: "La tienda tiene que devolverte el producto y el envío de ida estándar. Lo extra por exprés, no."
     clip: https://videos.pexels.com/video-files/6406035/6406035-hd_1080_1920_25fps.mp4
   - grande: "14 DÍAS PARA AVISAR"
@@ -32,7 +32,7 @@ escenas:
     resaltar: "LA VUELTA"
     chico: "Vos, salvo que la tienda la ofrezca gratis o no te lo haya informado antes"
     narracion: "La vuelta la pagás vos, salvo que no te lo hayan informado antes de comprar."
-    clip: https://videos.pexels.com/video-files/7463914/7463914-hd_720_1280_30fps.mp4
+    clip: https://videos.pexels.com/video-files/6170313/6170313-hd_1080_1920_25fps.mp4
   - grande: "GUARDÁ EL COMPROBANTE"
     resaltar: "COMPROBANTE"
     chico: "En otros países cambian el plazo y quién paga: mirá la descripción · Seguí Logística en 1 Minuto"
@@ -67,7 +67,7 @@ fuentes:
   - https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/udeco-informo-sobre-cambios-compras-web-nuevo-boton-arrepentimiento-10-dias
   - https://impo.com.uy/bases/leyes/17250-2000/16
 creditos:
-  - https://www.pexels.com/video/woman-searching-through-boxes-in-an-office-12909001/
+  - https://www.pexels.com/video/young-female-delivery-service-staff-organizing-courier-boxes-in-racks-6170313/
   - https://www.pexels.com/video/a-man-delivering-package-6406035/
   - https://www.pexels.com/video/woman-shopping-online-6353353/
   - https://www.pexels.com/video/a-man-taping-a-package-7463914/
