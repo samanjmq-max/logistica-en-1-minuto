@@ -168,7 +168,7 @@ Formato: **problema → causa → solución**. Un problema típico de un área l
 
 | # | Área | Problema | Gancho | Estado |
 | --- | --- | --- | --- | --- |
-| 027 | Depósito | Diferencias de inventario | El sistema dice 100 y en la estantería hay 87 | Pendiente |
+| 027 | Depósito | Diferencias de inventario (stock fantasma: el sistema cree que hay y no vuelve a pedir; 1 % sin registrar = 17 % de ventas perdidas en una simulación del MIT) | STOCK FANTASMA: falta 1 % y perdés 17 % de ventas | Renderizado, NO publicado |
 | 028 | Depósito | Errores de picking (enfoque: separar los parecidos y dígito de control en la ubicación, que hay que cambiar) | PICKING EQUIVOCADO: pagás 3 envíos por un pedido | Publicado (2026-11-30 19:00) por vidIQ en YouTube, Instagram y TikTok (34 s; pin de Pinterest 19:05 en Metricool) |
 | 029 | Depósito | Mercadería vencida (enfoque: FIFO por entrada falla, FEFO y la regla del tercio de Japón) | MERCADERÍA VENCIDA: entró última y vence primero | Publicado (2026-12-02 19:00) por vidIQ en YouTube, Instagram y TikTok (33 s; https://www.youtube.com/watch?v=ObsZeINg3k4; pin de Pinterest 19:05 en Metricool) |
 | 030 | Recepción | Camiones esperando en la puerta (enfoque: la espera se cobra; EE. UU. desde la hora 2, España por ley desde la hora 1; turnos con hora y andén listo) | CAMIÓN ESPERANDO: cada hora de más se paga | Publicado (verificado 2026-12-14: completed en vidIQ) 2026-12-12 19:00 por vidIQ en YouTube, Instagram y TikTok (27,6 s; https://www.youtube.com/watch?v=FN6KdYT4K4s, posts 1555383a y 071bcb1d; pin de Pinterest 19:05 en Metricool) |

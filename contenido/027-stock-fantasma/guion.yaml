@@ -1,0 +1,70 @@
+titulo: "STOCK FANTASMA: falta 1 % y perdés 17 % de ventas 👻"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Encontrar hoy el stock fantasma: sacar la lista de productos que figuran con stock y dejaron de venderse, ir a mirar la estantería y corregir el sistema, porque mientras el sistema crea que hay, no vuelve a pedir."
+  util: 5
+  llamativo: 4
+  gancho: "Tu sistema dice trece, la estantería está vacía. Perdés ventas y nadie te avisa."
+  aprendi: "El daño no es lo que falta, es la reposición que se congela: en la simulación de Kang y Gershwin (MIT, 2004), una pérdida sin registrar igual al 1 % de la demanda terminó en un 17 % de la demanda perdida, porque el registro queda por encima del punto de pedido y el sistema no pide más. Y un error de caja que no mueve un peso (escanear dos veces el mismo sabor) deja mal dos registros a la vez: uno de menos y otro de más."
+  referencia: "vidIQ outliers (Shorts en español, inventario y tienda): 'Nunca digas claro que sí hay' (Renata Guerra, publicidad de Treinta, 178x sobre su canal) y 'Stock mínimo y máximo con alerta automática' (Adhoc, 436x). Mecanismo que se toma, sin copiar texto: abrir en la situación del que vende, con el sistema diciendo una cosa y la estantería otra. Además, número con contraste en el título (1 % contra 17 %), el dato en la escena 2 como el 038, y desmentir lo que creés ('si falta, es robo'). Las notas del nicho hispano definen el inventario fantasma; el hueco es por qué se frena la reposición y cómo encontrarlo hoy."
+escenas:
+  - grande: "STOCK FANTASMA"
+    resaltar: "FANTASMA"
+    chico: "El sistema dice 13 · en la estantería hay 0"
+    narracion: "Tu sistema dice trece, la estantería está vacía. Perdés ventas y nadie te avisa."
+    clip: https://videos.pexels.com/video-files/7018664/7018664-hd_1080_2048_25fps.mp4
+  - grande: "FALTA 1 %, PERDÉS 17 %"
+    resaltar: "17 %"
+    chico: "Ventas perdidas en una simulación de un año sin recontar (Kang y Gershwin, MIT, 2004)"
+    narracion: "En una simulación, faltar una unidad de cada cien, sin anotarla, alcanzó para perder el diecisiete por ciento de las ventas."
+    clip: https://videos.pexels.com/video-files/29604470/12741016_1080_1920_24fps.mp4
+  - grande: "NO VUELVE A PEDIR"
+    resaltar: "NO"
+    chico: "El stock del sistema nunca baja al punto de pedido"
+    narracion: "¿Por qué? El sistema cree que hay, y no vuelve a pedir."
+    clip: https://videos.pexels.com/video-files/7250824/7250824-hd_1080_1920_25fps.mp4
+  - grande: "NO SIEMPRE ES ROBO"
+    resaltar: "ROBO"
+    chico: "Vendiste 1 limón y 1 frutilla, escanearon 2 limón: dos registros mal"
+    narracion: "Y no siempre es robo: si en la caja escanean dos veces el mismo sabor, la plata cierra, pero quedan mal dos productos."
+    clip: https://videos.pexels.com/video-files/6540258/6540258-hd_1080_1920_25fps.mp4
+  - grande: "CON STOCK Y SIN VENTAS"
+    resaltar: "SIN VENTAS"
+    chico: "Sacá esa lista, mirá la estantería y corregí el sistema · Seguí Logística en 1 Minuto"
+    narracion: "Hoy, listá lo que figura con stock y dejó de venderse. Andá a mirar y corregí. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7018679/7018679-hd_1080_2048_25fps.mp4
+descripcion: |
+  STOCK FANTASMA: falta 1 % y perdés 17 % de ventas 👻
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Stock fantasma es la mercadería que figura en el sistema y no está en la estantería.
+  · Por qué sale caro: si la reposición es automática, el sistema cree que hay, nunca llega al punto de pedido y deja de pedir. La estantería queda vacía y las ventas se pierden.
+  · El dato: en una simulación por computadora de Kang y Gershwin (MIT, 2004), una pérdida sin registrar igual al 1 % de la demanda terminó en un 17 % de la demanda perdida por falta de stock, en un año sin recontar. Es un modelo, no una medición de tu negocio: el número cambia según cuánto vendés y cómo reponés.
+  · Es común: en un estudio europeo de 2019 (ECR), cerca de 6 de cada 10 productos auditados no coincidían con el sistema.
+  · Causas: robo o rotura sin anotar, errores al recibir, producto guardado en otro lugar y escanear dos veces un artículo en vez de uno de cada uno.
+  · Qué hacer hoy: sacá la lista de productos que figuran con stock y hace días que no se venden, cuando antes se vendían. Andá a la estantería, mirá también en el fondo del depósito, corregí el sistema y anotá la causa.
+  · Ojo: si el producto se vende poco, varios días sin ventas pueden ser normales. Empezá por los que más rotan.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels: cottonbro studio, K, Tima Miroshnichenko y otros (autores y enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #StockFantasma #Inventario #Deposito
+fuentes:
+  - https://dspace.mit.edu/bitstream/handle/1721.1/74618/2-854-fall-2004/contents/lecture-notes/kang_gershwin_04.pdf
+  - https://orca.cardiff.ac.uk/142664/1/84486%20ECR%20Inventory%20Inaccuracy%20Report.pdf
+  - https://www.chicagobooth.edu/review/first-measure-then-manage
+  - https://www.circana.com/post/phantom-inventory-how-to-spot-stock-that-only-exists-in-the-system
+  - https://www.shopify.com/blog/phantom-inventory
+creditos:
+  - https://www.pexels.com/video/woman-checking-the-inventories-in-the-warehouse-7018664/
+  - https://www.pexels.com/video/navigating-warehouse-aisles-with-shopping-cart-29604470/
+  - https://www.pexels.com/video/checking-store-supplies-7250824/
+  - https://www.pexels.com/video/woman-paying-for-purchased-product-6540258/
+  - https://www.pexels.com/video/people-making-inventory-7018679/
