@@ -37,6 +37,8 @@ PRONUNCIA = {
     "DDP": "de de pe", "DAT": "dat", "ICC": "i se se", "TEU": "teu", "FEU": "feu",
     "B/L": "be ele", "BIC": "bic", "ISO": "iso", "VGM": "ve ge eme", "IMO": "imo",
     "IVA": "iva", "IMESI": "imesi", "UPS": "u pe ese", "EMS": "e eme ese",
+    "T-MEC": "te mec", "eBay": "ibei", "Houston": "jiuston", "import charges": "ímport charyis",
+    "import duty": "ímport diuti", "duties paid": "diutis peid",
 }
 
 

@@ -1,0 +1,316 @@
+titulo: "ARANCEL EE. UU.: comprás por 50 dólares y pagás 87 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Calcular antes de comprar (o de vender desde México) cuánto va a costar un paquete puesto en Estados Unidos: país donde está hecho + arancel del código + cargo de gestión del courier, y decidir si conviene pedir todo junto, comprar en un almacén de EE. UU. o no comprar."
+  util: 5
+  llamativo: 4
+  gancho: "Comprás cincuenta dólares de camisetas afuera, el paquete llega a Estados Unidos, y terminás pagando ochenta y siete."
+  aprendi: "Que en una compra chica el cargo de gestión del courier (mínimo 17,50 USD en DHL) puede pesar lo mismo o más que el arancel, y como es un mínimo, juntar 3 pedidos en uno ahorra casi 38 USD. Que en EE. UU. el flete internacional facturado aparte no paga arancel. Que desde el 24/7/2026 el cartero ya no cobra el arancel: alguien tiene que declararlo antes. Que desde el 20/1/2027 el correo exige entrada formal o electrónica a lo que paga aranceles adicionales, o sea a casi todo. Que lo pagado a courier por los aranceles que anuló la Corte Suprema se está devolviendo."
+  referencia: "Regla 22 sin copiar texto (vidIQ con 3 créditos, usados en clips; se usó WebSearch). Lo que aparece: noticias de 2025 sobre el fin de la exención (Telemundo, Expansión, Forbes México), calculadoras en inglés y el caso real de Telemundo de una compradora a la que le pidieron más de lo que valía el pedido. Casi nada en español hace la cuenta con las tasas de diciembre de 2026. Mecanismos: plata con contraste en título y primer cuadro (50 contra 87), desmentir lo que creés (el arancel no es lo único que pagás; no importa de dónde sale sino dónde está hecho), caso real a mitad, noticia con fecha y fuente oficial, fórmula en pasos y errores numerados."
+miniatura:
+  arriba: "COMPRÁS 50, PAGÁS 87"
+  abajo: "Paquetes a EE. UU.: la cuenta"
+escenas:
+  - capitulo: "Comprás por 50 y pagás 87"
+    grande: "COMPRÁS POR 50, PAGÁS 87"
+    resaltar: "PAGÁS 87"
+    chico: "Camisetas hechas en China, enviadas por courier a Estados Unidos (USD)"
+    narracion: "Comprás cincuenta dólares de camisetas en una tienda de afuera. El paquete llega a Estados Unidos, y terminás pagando ochenta y siete."
+    clip: https://videos.pexels.com/video-files/6715786/6715786-hd_1920_1080_25fps.mp4
+  - grande: "18,25 + 17,50 + 1,38"
+    resaltar: "17,50"
+    chico: "Arancel 18,25 · gestión del courier 17,50 (mínimo de DHL) · cargo de aduana 1,38"
+    narracion: "Dieciocho con veinticinco son de arancel. Y casi diecinueve son cargos por el trámite. O sea: el papeleo cuesta más que el impuesto."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "Qué cambió · la cuenta en 3 pasos · courier o correo · si vendés desde México · un ejemplo completo · 7 errores"
+    narracion: "En este video vas a aprender a hacer esa cuenta antes de comprar, en tres pasos. Vas a ver qué cambia si viene por courier o por correo, qué pasa si vendés desde México, un ejemplo completo, y siete errores que cuestan plata."
+    clip: https://videos.pexels.com/video-files/5981981/5981981-hd_2048_1080_25fps.mp4
+  - capitulo: "Qué cambió: ya no hay 800 dólares libres"
+    grande: "LOS 800 USD LIBRES YA NO EXISTEN"
+    resaltar: "YA NO EXISTEN"
+    chico: "Exención 'de minimis' suspendida para todos los países desde el 29/8/2025 · regla de CBP del 24/6/2026"
+    narracion: "Primero, qué cambió. Antes, un paquete de hasta ochocientos dólares entraba a Estados Unidos sin pagar. Esa exención está suspendida para todos los países desde agosto de dos mil veinticinco, y en junio de este año la aduana lo dejó escrito en su reglamento, sin fecha de vuelta."
+    clip: https://videos.pexels.com/video-files/13244608/13244608-hd_1920_1080_24fps.mp4
+  - grande: "SE PAGA DESDE EL PRIMER DÓLAR"
+    resaltar: "PRIMER DÓLAR"
+    chico: "Cada producto paga la tasa de su código arancelario, valga 10 o 700 USD"
+    narracion: "Hoy una compra de diez dólares y una de setecientos siguen la misma regla: cada producto paga la tasa que le toca, desde el primer dólar."
+    clip: https://videos.pexels.com/video-files/6667349/6667349-hd_1920_1080_25fps.mp4
+  - grande: "QUEDA LIBRE: EL REGALO DE HASTA 100"
+    resaltar: "REGALO"
+    chico: "Por persona y por día, de regalo de verdad · una compra tuya no es un regalo"
+    narracion: "Lo que sigue libre es el regalo entre particulares, hasta cien dólares por persona y por día. Pero ojo: algo que compraste vos para vos no es un regalo, aunque el vendedor te ofrezca escribirlo en la etiqueta."
+    clip: https://videos.pexels.com/video-files/6994900/6994900-hd_1920_1080_30fps.mp4
+  - capitulo: "Paso 1: dónde está hecho"
+    grande: "PASO 1: ¿DÓNDE ESTÁ HECHO?"
+    resaltar: "¿DÓNDE ESTÁ HECHO?"
+    chico: "Cuenta el país de fabricación, no el país desde donde sale el paquete"
+    narracion: "Vamos a la cuenta. Paso uno: averiguá dónde está hecho el producto. No desde dónde lo mandan: dónde está hecho. Una camiseta fabricada en China que sale de una tienda de España paga como china."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+  - grande: "10 % O 12,5 % ADICIONAL"
+    resaltar: "12,5 %"
+    chico: "Desde el 24/7/2026, 60 economías · 10 %: México, Canadá, Argentina, Ecuador, Guatemala, Honduras, El Salvador… · 12,5 %: China, Vietnam, Brasil, Colombia, Chile, Perú, Uruguay…"
+    narracion: "¿Por qué importa tanto? Porque desde el veinticuatro de julio Estados Unidos suma un arancel adicional según el país de origen. Son sesenta economías: diez por ciento para México, Argentina o Guatemala; doce y medio para China, Colombia, Chile, Perú y otras."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "EUROPA: SUMA HASTA LLEGAR A 10 %"
+    resaltar: "HASTA LLEGAR A 10 %"
+    chico: "Unión Europea y Taiwán: si el arancel base ya es de 10 % o más, no se agrega nada · Japón, Corea y Suiza: igual, hasta 12,5 %"
+    narracion: "La Unión Europea tiene una regla distinta: el adicional solo completa hasta diez. Si el producto ya pagaba diez por ciento o más, no se le suma nada."
+    clip: https://videos.pexels.com/video-files/7183495/7183495-hd_2048_1080_24fps.mp4
+  - grande: "PREGUNTALE AL VENDEDOR"
+    resaltar: "PREGUNTALE"
+    chico: "Mensaje: '¿En qué país está fabricado y qué código HS declaran?' · guardá la respuesta"
+    narracion: "Si la página no lo dice, preguntale al vendedor dos cosas: en qué país está fabricado, y qué código arancelario declara. Guardá la respuesta. Si después te cobran de más, es tu prueba."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - capitulo: "Paso 2: el arancel de tu producto"
+    grande: "PASO 2: PRECIO × TASA"
+    resaltar: "× TASA"
+    chico: "La tasa base está en hts.usitc.gov, el arancel oficial de EE. UU. (buscador gratis, en inglés)"
+    narracion: "Paso dos: el arancel. Entrá al buscador del arancel oficial, la dirección está en pantalla, y escribí el producto en inglés. La columna que se llama General te da la tasa base. A eso le sumás el adicional del país."
+    clip: https://videos.pexels.com/video-files/6994764/6994764-hd_1920_1080_30fps.mp4
+  - grande: "16,5 + 7,5 + 12,5 = 36,5 %"
+    resaltar: "36,5 %"
+    chico: "Camiseta de algodón hecha en China: base 16,5 · Sección 301 de 2019, 7,5 · adicional de 2026, 12,5"
+    narracion: "Con la camiseta de algodón: dieciséis y medio de base. Si es china, siete y medio más por un arancel de dos mil diecinueve que sigue vigente, y doce y medio del nuevo. Total: treinta y seis y medio por ciento. Sobre cincuenta dólares, dieciocho con veinticinco."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "LA MISMA CAMISETA, OTRO PAÍS"
+    resaltar: "OTRO PAÍS"
+    chico: "50 USD hecha en China: 18,25 · en México, sin T-MEC: 13,25 · en España: 8,25 · en México, con T-MEC: 0"
+    narracion: "Ahora mirá la misma camiseta de cincuenta dólares. Hecha en China, dieciocho con veinticinco. Hecha en México sin cumplir el tratado, trece con veinticinco. Hecha en España, ocho con veinticinco. Y hecha en México cumpliendo el tratado, cero."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+  - grande: "JUGUETE: 12,5 % · LIBRO: 0 %"
+    resaltar: "LIBRO: 0 %"
+    chico: "Juguete hecho en China: base 0 + 12,5 · libro impreso en España: base 0 y sin adicional (material informativo)"
+    narracion: "Y cambia con el producto. Un juguete chino paga doce y medio. Un libro impreso en España no paga nada, porque los libros tienen base cero, y el material informativo está fuera del adicional."
+    clip: https://videos.pexels.com/video-files/6031877/6031877-hd_2048_1080_24fps.mp4
+  - grande: "EL FLETE NO PAGA ARANCEL"
+    resaltar: "NO PAGA"
+    chico: "EE. UU. excluye del valor en aduana el flete y el seguro internacionales (19 CFR 152.103) · que figuren aparte en la factura"
+    narracion: "Un dato que casi nadie usa: en Estados Unidos, el flete internacional no entra en la base del arancel, a diferencia de muchos países de América Latina. Pero tiene que figurar aparte. Si la factura dice envío gratis y todo está en el precio, pagás arancel sobre todo."
+    clip: https://videos.pexels.com/video-files/5696874/5696874-hd_1280_720_30fps.mp4
+  - capitulo: "Paso 3: el cargo que nadie te avisa"
+    grande: "PASO 3: LA GESTIÓN DEL COURIER"
+    resaltar: "LA GESTIÓN"
+    chico: "La paquetería le paga el arancel a la aduana por vos, y cobra por adelantarlo"
+    narracion: "Paso tres, el que nadie te avisa. El courier, o paquetería, le paga el arancel a la aduana antes de entregarte la caja. Y por ese adelanto te cobra."
+    clip: https://videos.pexels.com/video-files/6682256/6682256-hd_1920_1080_25fps.mp4
+  - grande: "MÍNIMO 17,50 USD POR ENVÍO"
+    resaltar: "17,50 USD"
+    chico: "DHL Express EE. UU.: 2,5 % de lo adelantado, mínimo 17,50 · FedEx subió a lo mismo desde el 20/7/2026"
+    narracion: "En DHL es el dos y medio por ciento de lo que adelantó, con un mínimo de diecisiete con cincuenta. FedEx subió al mismo valor en julio. Y ese mínimo se cobra por envío, aunque el arancel sea de tres dólares."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "UPS: 12 USD MÁS SI PAGÁS EN LA PUERTA"
+    resaltar: "12 USD MÁS"
+    chico: "Pagando antes en ups.com, con el número de seguimiento, no se cobra ese recargo"
+    narracion: "UPS tiene su propia lista de cargos, y un detalle fácil de evitar: si esperás a pagarle al repartidor, suma doce dólares. Si pagás antes, en la web, con el número de seguimiento, no."
+    clip: https://videos.pexels.com/video-files/6715783/6715783-hd_1920_1080_25fps.mp4
+  - grande: "3 PEDIDOS O 1: 38 USD DE DIFERENCIA"
+    resaltar: "38 USD"
+    chico: "Tres envíos de 50 USD: 111,39 entre arancel y gestión · uno de 150 USD: 73,63 (camisetas hechas en China, DHL)"
+    narracion: "Acá está el ahorro. Si hacés tres pedidos de cincuenta dólares, pagás unos ciento once entre arancel y gestión. Si pedís lo mismo en un solo envío, unos setenta y cuatro. Son casi treinta y ocho dólares menos, por juntar."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - capitulo: "Temu, Shein, eBay: quién te cobra"
+    grande: "MIRÁ LA PANTALLA DE PAGO"
+    resaltar: "PANTALLA DE PAGO"
+    chico: "Buscá 'import charges' o 'import duty' antes de pagar"
+    narracion: "¿Y si comprás en Temu, Shein o eBay? Mirá la pantalla de pago. Si aparece un renglón que dice import charges, o import duty, la plataforma te está cobrando el arancel ahí."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+  - grande: "ALMACÉN EN EE. UU.: SIN COBRO APARTE"
+    resaltar: "SIN COBRO APARTE"
+    chico: "Lo que ya está en EE. UU. no se importa con tu pedido: filtrá por 'local warehouse' o 'ships from US'"
+    narracion: "Si el producto sale de un almacén que está en Estados Unidos, no hay importación en tu pedido, ni cargo de courier. A veces cuesta un poco más, y aun así conviene."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "SI NO DICE NADA, TE COBRAN AL RECIBIR"
+    resaltar: "AL RECIBIR"
+    chico: "eBay sugiere sumar de 5 a 30 USD de gestión a la cuenta del arancel"
+    narracion: "Y si la tienda no dice nada, preparate: lo más probable es que te cobre el courier al recibir. eBay les sugiere a sus compradores sumar entre cinco y treinta dólares de gestión."
+    clip: https://videos.pexels.com/video-files/6667255/6667255-hd_1920_1080_25fps.mp4
+  - capitulo: "Caso real: pidió 431 y le cobraron 657"
+    grande: "PIDIÓ 431, LE COBRARON 657"
+    resaltar: "LE COBRARON 657"
+    chico: "Cremas de Bélgica, 2025 · UPS aplicó una tasa de metales por aluminio de origen dudoso (Telemundo / NBC News)"
+    narracion: "Esto pasó de verdad, y lo contó Telemundo. Una mujer compró cremas a Bélgica por cuatrocientos treinta y un dólares. Le exigieron seiscientos cincuenta y siete: más que el pedido. ¿Por qué? Le aplicaron una tasa de metales, por aluminio de origen desconocido."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "LA FACTURA TIENE QUE DECIR 4 COSAS"
+    resaltar: "4 COSAS"
+    chico: "Qué es · de qué material · en qué país está hecho · cuánto vale"
+    narracion: "La lección: pedile al vendedor que la factura diga cuatro cosas. Qué es, de qué material, en qué país está hecho, y cuánto vale. Cuando falta un dato, alguien lo completa por vos, y no suele ser a tu favor."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "¿PAGASTE ENTRE 2025 Y FEBRERO DE 2026?"
+    resaltar: "¿PAGASTE"
+    chico: "La Corte Suprema anuló los aranceles de emergencia (IEEPA) el 20/2/2026 · UPS, FedEx y DHL dicen que devuelven a quien los pagó"
+    narracion: "Y una buena noticia. En febrero la Corte Suprema anuló los aranceles de emergencia. Si se los pagaste a UPS, FedEx o DHL, las tres dicen que lo devuelven cuando la aduana les reintegra. FedEx tiene un portal: buscá con tu número de seguimiento."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+    desde: 6
+  - grande: "MENSAJE CON LINK: ES ESTAFA"
+    resaltar: "ESTAFA"
+    chico: "La FTC avisa de falsos textos de USPS, FedEx o DHL · entrá siempre desde la web oficial, nunca desde el link"
+    narracion: "Pero si te llega un mensaje con un enlace para pagar o cobrar un arancel, no lo toques. La autoridad de consumo avisa que son una estafa común. Entrá vos a la web oficial. Y si esto te sirve, suscribite a Logística en 1 Minuto, porque ahora viene lo que cambia en enero, y el ejemplo completo."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+    desde: 7
+  - capitulo: "Si viene por correo: lo que cambia el 20 de enero"
+    grande: "EL CARTERO YA NO COBRA"
+    resaltar: "YA NO COBRA"
+    chico: "Desde el 24/7/2026 el arancel postal se declara y se paga ante CBP, no en la entrega"
+    narracion: "¿Y si no viene por courier, sino por correo postal? Desde el veinticuatro de julio, el arancel ya no se cobra en la entrega. Lo tiene que declarar el dueño, el comprador, o un agente aduanal, y con una fianza."
+    clip: https://videos.pexels.com/video-files/5044417/5044417-hd_1920_1080_30fps.mp4
+  - grande: "PEDÍ 'IMPUESTOS PAGADOS EN ORIGEN'"
+    resaltar: "PAGADOS EN ORIGEN"
+    chico: "En la tienda puede figurar como DDP o 'duties paid' · si no lo ofrecen, preguntá quién hace la declaración"
+    narracion: "Para vos, en la práctica: elegí vendedores que manden con los impuestos pagados en origen. Puede figurar como DDP, o duties paid. Si no lo ofrecen, preguntá quién hace la declaración, antes de pagar."
+    clip: https://videos.pexels.com/video-files/6994764/6994764-hd_1920_1080_30fps.mp4
+    desde: 4
+  - grande: "20 DE ENERO DE 2027: MÁS PAPELES"
+    resaltar: "20 DE ENERO"
+    chico: "Lo postal con aranceles adicionales o permisos necesitará entrada formal, o la electrónica tipo 13 (91 FR 66638)"
+    narracion: "Y anotá esta fecha: veinte de enero de dos mil veintisiete. Desde ese día, lo que venga por correo y pague aranceles adicionales va a necesitar una entrada formal, o una electrónica especial. Y hoy los adicionales alcanzan a casi todo. Si comprás por correo a un vendedor chico, preguntale si está listo."
+    clip: https://videos.pexels.com/video-files/4292300/4292300-hd_1920_1080_25fps.mp4
+  - capitulo: "Si vendés desde México"
+    grande: "¿VENDÉS DESDE MÉXICO?"
+    resaltar: "MÉXICO"
+    chico: "Si cumple la regla de origen del T-MEC: sin arancel base y sin el 10 % adicional"
+    narracion: "¿Y si estás del otro lado, y vendés desde México a un cliente de Estados Unidos? Si tu producto cumple la regla de origen del tratado, el T-MEC, no paga ni la base ni el diez por ciento adicional."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "SALIR DE MÉXICO NO ALCANZA"
+    resaltar: "NO ALCANZA"
+    chico: "Mercancía china revendida desde México: paga como china (36,5 % en la camiseta de algodón)"
+    narracion: "Pero salir de México no alcanza. Si revendés mercancía china, tu cliente paga como china: treinta y seis y medio en esa camiseta. Que la caja diga Puebla no cambia dónde se hizo."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+  - grande: "HASTA 2.500 USD, SIN PRESENTAR CERTIFICADO"
+    resaltar: "2.500 USD"
+    chico: "19 CFR 182.14 · igual tiene que ser originario y poder probarse · por correo, desde el 20/1/2027 pide entrada formal"
+    narracion: "Hasta dos mil quinientos dólares, la aduana no exige presentar el certificado de origen. Pero el producto tiene que cumplir igual, y tenés que poder probarlo. Escribilo en la factura, y avisale al courier que pedís el trato del tratado."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - capitulo: "Ejemplo completo: un pedido a Houston"
+    grande: "EJEMPLO: PEDIDO A HOUSTON"
+    resaltar: "HOUSTON"
+    chico: "Tienda de España · 4 camisetas hechas en China, 80 USD · un libro impreso en España, 40 USD · envío por DHL, 25 USD"
+    narracion: "Juntemos todo. Marta vive en Houston y compra en una tienda de España: cuatro camisetas por ochenta dólares, un libro por cuarenta, y veinticinco de envío por DHL. En la pantalla ve ciento cuarenta y cinco. ¿Cuánto paga de verdad?"
+    clip: https://videos.pexels.com/video-files/5981981/5981981-hd_2048_1080_25fps.mp4
+    desde: 2
+  - grande: "ARANCEL: 29,20 USD"
+    resaltar: "29,20 USD"
+    chico: "Camisetas chinas: 80 × 36,5 % = 29,20 · libro: 0 · flete aparte: 0"
+    narracion: "Camisetas: la tienda es española, pero están hechas en China. Ochenta por treinta y seis y medio por ciento: veintinueve con veinte. El libro, cero. El envío, cero, porque figura aparte."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 5
+  - grande: "145 → 193,08 USD"
+    resaltar: "193,08 USD"
+    chico: "29,20 + 17,50 de gestión + 1,38 de cargo de aduana = 48,08 USD más"
+    narracion: "Sumale diecisiete con cincuenta de gestión, y uno con treinta y ocho del cargo de aduana. Son cuarenta y ocho dólares más. El pedido de ciento cuarenta y cinco le cuesta ciento noventa y tres."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 5
+  - grande: "¿QUÉ LE CONVIENE?"
+    resaltar: "CONVIENE"
+    chico: "Camisetas hechas en España: 16 USD menos · camisetas en una tienda de EE. UU.: sin arancel aparte"
+    narracion: "¿Qué puede hacer? Si elige camisetas hechas en España, paga dieciséis dólares menos. Y si pide solo el libro afuera, y compra las camisetas en una tienda local, se ahorra el arancel entero. La cuenta le llevó dos minutos, y la hizo antes de pagar."
+    clip: https://videos.pexels.com/video-files/6667348/6667348-hd_1920_1080_25fps.mp4
+  - capitulo: "Los 7 errores"
+    grande: "ERRORES 1, 2 Y 3"
+    chico: "1. Mirar de dónde sale y no dónde está hecho · 2. Hacer muchos pedidos chicos · 3. Declarar una compra como regalo"
+    narracion: "Los siete errores. Uno: mirar de dónde sale el paquete, y no dónde está hecho. Dos: hacer muchos pedidos chicos, y pagar la gestión mínima cada vez. Tres: aceptar que pongan regalo en una compra. Es una declaración falsa."
+    clip: https://videos.pexels.com/video-files/6169096/6169096-hd_1920_1080_25fps.mp4
+  - grande: "ERRORES 4 Y 5"
+    chico: "4. Pagar dos veces: guardá el recibo de 'import charges' · 5. Rechazar la caja creyendo que te devuelven todo"
+    narracion: "Cuatro: pagar dos veces. Si la tienda ya te cobró el arancel, guardá el recibo y mostráselo al courier. Y cinco: rechazar la caja creyendo que te devuelven todo. En eBay, por ejemplo, la garantía no cubre rechazar un paquete por los cargos."
+    clip: https://videos.pexels.com/video-files/6682256/6682256-hd_1920_1080_25fps.mp4
+    desde: 6
+  - grande: "ERRORES 6 Y 7"
+    chico: "6. Olvidar los permisos: alimentos, cosméticos, medicinas · 7. Usar una tasa vieja: miralas el día que comprás"
+    narracion: "Seis: olvidar que alimentos, cosméticos o medicinas pueden tener otros controles, además del arancel. Y siete: usar una tasa vieja. El arancel adicional está discutido en la justicia, y hay otro propuesto para dos mil veintisiete. Revisá la tasa el día que comprás."
+    clip: https://videos.pexels.com/video-files/7018667/7018667-hd_2048_1080_25fps.mp4
+  - capitulo: "Resumen: la cuenta en una línea"
+    grande: "PRECIO × TASA + GESTIÓN"
+    resaltar: "+ GESTIÓN"
+    chico: "Dónde está hecho → tasa base + adicional → sumá 17,50 a 20 USD de gestión → recién ahí, compará"
+    narracion: "En resumen: dónde está hecho, precio por tasa, y sumale la gestión. Recién ahí, compará. Si importás o vendés afuera, en la descripción tenés una guía con planilla para comparar cotizaciones. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/6715786/6715786-hd_1920_1080_25fps.mp4
+    desde: 3
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Comprás 50 dólares de camisetas afuera, el paquete llega a Estados Unidos y terminás pagando 87. En este video: qué cambió con el fin de la exención de 800 dólares (de minimis), cómo calcular en 3 pasos el arancel y los cargos de la paquetería antes de comprar, qué pasa con Temu, Shein y eBay, qué cambia por correo el 20 de enero de 2027, qué paga tu cliente si vendés desde México con o sin T-MEC, un ejemplo completo y 7 errores.
+
+  La cuenta (USD): precio del producto × (tasa base + adicional del país donde está HECHO) + gestión del courier.
+  · Camiseta de algodón hecha en China: 16,5 % + 7,5 % + 12,5 % = 36,5 %. Hecha en España: 16,5 %. Hecha en México: 26,5 % sin T-MEC, 0 % si cumple la regla de origen.
+  · Adicional desde el 24/7/2026 (Sección 301, 60 economías): 10 % o 12,5 % según el país; con la UE y Taiwán solo completa hasta 10 %.
+  · Gestión: DHL Express, 2,5 % de lo adelantado con mínimo de 17,50, más 1,38 del cargo de aduana. FedEx: mismo mínimo desde el 20/7/2026. UPS: 12 más si pagás en la entrega.
+  · El flete internacional facturado aparte no paga arancel en EE. UU.
+  · Regalo entre particulares: libre hasta 100 por persona y por día.
+  · Buscá la tasa base (en inglés): https://hts.usitc.gov
+
+  Datos verificados al 21/12/2026. Las tasas cambian: el arancel adicional está en discusión en la Corte de Comercio Internacional y hay otro propuesto para 2027. El ejemplo de Houston es ilustrativo y no incluye impuestos estatales a la venta. Información general, no asesoramiento: ante la duda, consultá a un agente aduanal (customs broker).
+
+  Fuentes: CBP y Federal Register (91 FR 37801 y 91 FR 66638), USTR, arancel oficial de EE. UU. (HTS), 19 CFR 152.103 y 182.14, DHL Express, UPS, eBay, EY, Greenberg Traurig, CBS News, Telemundo / NBC News, FTC.
+
+  Imágenes de stock (Pexels): Kampus Production, kaboompics, ArtHouse Studio, Kindel Media, PNW Production, Mikhail Nilov y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  #Aranceles #EstadosUnidos #ComprasOnline #ComercioExterior
+fuentes:
+  - https://public-inspection.federalregister.gov/2026-12669.pdf
+  - https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other
+  - https://www.lexfed.com/federal-register/2026-21600
+  - https://www.legal500.com/intelligence/united-states/international-law/postal-de-minimis-rule-update-cbp-makes-the-january-20-2027-mail-entry-deadline-official-and-eases-pga-data-for-entry-type-13
+  - https://www.lexfed.com/federal-register/2026-15181
+  - https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor
+  - https://taxnews.ey.com/news/2026-1607-ustr-finalizes-section-301-forced-labor-tariffs-on-60-economies-additional-tariffs-of-10-percent-or-125-percent-take-effect-24-july-2026
+  - https://www.gtlaw.com/en/insights/2026/7/ustr-imposes-new-section-301-forced-labor-tariffs-on-imports-from-60-economies
+  - https://ecovadis.com/blog/section-301-china-tariffs/
+  - https://www.tariffstool.com/tariffs-from-china
+  - https://tariffwise.co/news/shein-temu-tariffs-2026/
+  - https://www.htshub.com/us-hs/detail/61091000
+  - https://learning.usitc.gov/hts-docs/documents/Chapter%2049.pdf
+  - https://www.law.cornell.edu/cfr/text/19/152.103
+  - https://www.govinfo.gov/content/pkg/CFR-2024-title19-vol2/pdf/CFR-2024-title19-vol2-sec182-12.pdf
+  - https://www.dhl.com/us-en/home/express/products-and-solutions/products-and-services-overview/customs-services.html
+  - https://support.spaceshipapp.com/en/upcoming-change-to-fedex-disbursement-fees-effective-july-20-2026
+  - https://www.ups.com/us/en/shipping/international-shipping/import-fees
+  - https://pages.ebay.com/tariffs/
+  - https://www.cbsnews.com/news/how-to-get-a-tariff-refund-ieepa/
+  - https://www.telemundo.com/noticias/noticias-telemundo/economia/cobros-sorpresa-por-los-aranceles-de-trump-golpean-a-compradores-en-la-rcna247885
+  - https://consumer.ftc.gov/node/88113
+  - https://shopappy.com/trade/tariffs-customs/cit-forced-labor-tariffs-hearing-ruling
+  - https://importcostcheck.com/guides/us-tariff-updates/
+creditos:
+  - https://www.pexels.com/video/woman-receiving-parcel-from-courier-6715786/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/woman-buying-on-internet-5981981/
+  - https://www.pexels.com/video/driving-vehicle-on-airport-tarmac-13244608/
+  - https://www.pexels.com/video/senior-woman-unboxing-online-order-6667349/
+  - https://www.pexels.com/video/woman-opening-a-box-6994900/
+  - https://www.pexels.com/video/a-woman-working-in-a-depot-7018674/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/aerial-shot-of-a-highway-7183495/
+  - https://www.pexels.com/video/a-person-typing-on-the-laptop-9218138/
+  - https://www.pexels.com/video/buying-online-6994764/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/woman-counting-package-7835669/
+  - https://www.pexels.com/video/woman-opening-a-package-6031877/
+  - https://www.pexels.com/video/people-unloading-the-cargo-on-the-airplane-5696874/
+  - https://www.pexels.com/video/a-man-delivering-a-parcel-6682256/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/woman-receiving-a-delivery-6715783/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/a-man-calling-while-holding-a-card-6898009/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/elderly-woman-receiving-packages-6667255/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/delivery-man-counting-the-boxes-in-a-cargo-van-5044417/
+  - https://www.pexels.com/video/a-man-scanning-stocks-in-the-warehouse-4292300/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/an-elderly-woman-unpacking-her-package-6667348/
+  - https://www.pexels.com/video/woman-writing-on-box-6169096/
+  - https://www.pexels.com/video/woman-checking-the-inventories-in-the-warehouse-7018667/
