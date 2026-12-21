@@ -13,16 +13,16 @@ chequeo:
   aprendi: "El ranking de más vendidos engaña para ordenar el depósito: lo que cuesta es cada visita a la estantería, no la cantidad que se agarra. Bartholdi y Hackman muestran que en una misma cadena de farmacias la lista de los primeros productos por cajas movidas, por visitas y por unidades vendidas es distinta. Y agarrar el producto es apenas el 10 % del tiempo."
   referencia: "vidIQ outliers (Shorts en español): 'Un ALMACÉN de 15.000 m² que se vaciaba cada DÍA' (Curro Rodríguez, 9,4x sobre su canal). Mecanismo que se toma, sin copiar texto: la cosa y un número con contraste en el título. Se suma plata en los 3 primeros segundos, el dato en la escena 2 como el 038 y desmentir lo que creés ('lo más vendido va adelante'). En el nicho, ordenar el depósito aparece como lista de consejos o definición de ABC; el hueco es con qué número se ordena."
 escenas:
-  - grande: "8 HORAS, 4 CAMINANDO"
-    resaltar: "4 CAMINANDO"
-    chico: "Tu depósito mal ordenado se paga en pasos"
+  - grande: "DEPÓSITO: 4 H A PIE"
+    resaltar: "4 H A PIE"
+    chico: "De cada 8 horas que pagás para preparar pedidos"
     narracion: "Pagás ocho horas a quien prepara pedidos, y más de cuatro se van caminando."
-    clip: https://videos.pexels.com/video-files/7018679/7018679-hd_1080_2048_25fps.mp4
+    clip: https://videos.pexels.com/video-files/7019173/7019173-hd_1080_2048_25fps.mp4
   - grande: "55 % ES CAMINAR"
     resaltar: "55 %"
     chico: "Buscar 15 % · agarrar 10 % · papeles y otros 20 % (reparto típico, Georgia Tech)"
     narracion: "Es lo típico: el cincuenta y cinco por ciento del tiempo es caminar. Agarrar el producto, apenas el diez."
-    clip: https://videos.pexels.com/video-files/7019173/7019173-hd_1080_2048_25fps.mp4
+    clip: https://videos.pexels.com/video-files/7018665/7018665-hd_1080_2048_25fps.mp4
   - grande: "NO MIRES UNIDADES"
     resaltar: "UNIDADES"
     chico: "El más vendido no siempre va adelante"
@@ -60,7 +60,7 @@ fuentes:
   - https://www.logisticsbureau.com/what-is-slotting/
   - https://redstagfulfillment.com/warehouse-slotting-strategies/
 creditos:
-  - https://www.pexels.com/video/people-making-inventory-7018679/
+  - https://www.pexels.com/video/female-mechanic-looking-for-repair-parts-7018665/
   - https://www.pexels.com/video/a-woman-holding-a-steel-frame-7019173/
   - https://www.pexels.com/video/worker-checking-delivery-boxes-6169411/
   - https://www.pexels.com/video/worker-checking-on-delivery-boxes-6170607/
