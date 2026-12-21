@@ -1,0 +1,67 @@
+titulo: "ORDENAR DEPÓSITO: pagás 8 horas y 4 son caminar 🚶"
+formato: short
+serie: "Cómo hacerlo"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Contar en cuántos pedidos aparece cada producto (no cuántas unidades vende) y poner los diez primeros al lado de la mesa de armado, a la altura de la cintura, para caminar menos."
+  util: 5
+  llamativo: 4
+  gancho: "Pagás ocho horas a quien prepara pedidos, y más de cuatro se van caminando."
+  aprendi: "El ranking de más vendidos engaña para ordenar el depósito: lo que cuesta es cada visita a la estantería, no la cantidad que se agarra. Bartholdi y Hackman muestran que en una misma cadena de farmacias la lista de los primeros productos por cajas movidas, por visitas y por unidades vendidas es distinta. Y agarrar el producto es apenas el 10 % del tiempo."
+  referencia: "vidIQ outliers (Shorts en español): 'Un ALMACÉN de 15.000 m² que se vaciaba cada DÍA' (Curro Rodríguez, 9,4x sobre su canal). Mecanismo que se toma, sin copiar texto: la cosa y un número con contraste en el título. Se suma plata en los 3 primeros segundos, el dato en la escena 2 como el 038 y desmentir lo que creés ('lo más vendido va adelante'). En el nicho, ordenar el depósito aparece como lista de consejos o definición de ABC; el hueco es con qué número se ordena."
+escenas:
+  - grande: "8 HORAS, 4 CAMINANDO"
+    resaltar: "4 CAMINANDO"
+    chico: "Tu depósito mal ordenado se paga en pasos"
+    narracion: "Pagás ocho horas a quien prepara pedidos, y más de cuatro se van caminando."
+    clip: https://videos.pexels.com/video-files/7018679/7018679-hd_1080_2048_25fps.mp4
+  - grande: "55 % ES CAMINAR"
+    resaltar: "55 %"
+    chico: "Buscar 15 % · agarrar 10 % · papeles y otros 20 % (reparto típico, Georgia Tech)"
+    narracion: "Es lo típico: el cincuenta y cinco por ciento del tiempo es caminar. Agarrar el producto, apenas el diez."
+    clip: https://videos.pexels.com/video-files/7019173/7019173-hd_1080_2048_25fps.mp4
+  - grande: "NO MIRES UNIDADES"
+    resaltar: "UNIDADES"
+    chico: "El más vendido no siempre va adelante"
+    narracion: "¿El error? Poner adelante lo que vende más unidades."
+    clip: https://videos.pexels.com/video-files/6169411/6169411-hd_1080_1920_25fps.mp4
+  - grande: "2 VIAJES O 80 VIAJES"
+    resaltar: "80 VIAJES"
+    chico: "500 unidades en 2 pedidos · 80 unidades en 80 pedidos"
+    narracion: "Quinientas unidades en dos pedidos son dos viajes. Ochenta unidades, de a una por pedido, son ochenta."
+    clip: https://videos.pexels.com/video-files/6170607/6170607-hd_1080_1920_25fps.mp4
+  - grande: "CONTÁ LOS PEDIDOS"
+    resaltar: "PEDIDOS"
+    chico: "Los 10 que más se repiten: junto a la mesa, a la altura de la cintura · Seguí Logística en 1 Minuto"
+    narracion: "Hoy, contá en cuántos pedidos aparece cada producto. Los diez primeros, al lado de la mesa y a la altura de la cintura. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6170313/6170313-hd_1080_1920_25fps.mp4
+descripcion: |
+  ORDENAR DEPÓSITO: pagás 8 horas y 4 son caminar 🚶
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Duda: ¿qué producto va más cerca en mi depósito?
+  · El dato: en el reparto típico del tiempo de quien prepara pedidos, el 55 % es caminar, el 15 % buscar, el 10 % agarrar el producto y el 20 % papeles y otras tareas (Bartholdi y Hackman, Georgia Tech). En 8 horas preparando pedidos, son unas 4 horas y media de caminata. Es una referencia general: en un depósito muy chico puede ser menos.
+  · El error: ordenar por unidades vendidas. Lo que cuesta es cada visita a la estantería, no cuántas unidades agarrás.
+  · Ejemplo (pedido por pedido): 500 unidades vendidas en 2 pedidos son 2 viajes; 80 unidades vendidas de a una son 80 viajes. El segundo va más cerca.
+  · Cómo hacerlo hoy: tomá los pedidos del último mes y contá en cuántos aparece cada producto. Ordená de mayor a menor y poné los 10 primeros al lado de la mesa donde armás, a la altura de la cintura. Lo pesado, nunca arriba.
+  · Repetí la cuenta cada 3 meses o cuando cambie la temporada.
+
+  Seguí Logística en 1 Minuto: una solución de logística por día.
+
+  Imágenes de stock de Pexels: cottonbro studio y Tima Miroshnichenko (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Deposito #Picking #Almacen
+fuentes:
+  - https://www2.isye.gatech.edu/~jjb/wh/book/editions/wh-sci-0.98.pdf
+  - https://www.logisticsbureau.com/what-is-slotting/
+  - https://redstagfulfillment.com/warehouse-slotting-strategies/
+creditos:
+  - https://www.pexels.com/video/people-making-inventory-7018679/
+  - https://www.pexels.com/video/a-woman-holding-a-steel-frame-7019173/
+  - https://www.pexels.com/video/worker-checking-delivery-boxes-6169411/
+  - https://www.pexels.com/video/worker-checking-on-delivery-boxes-6170607/
+  - https://www.pexels.com/video/young-female-delivery-service-staff-organizing-courier-boxes-in-racks-6170313/
