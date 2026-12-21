@@ -14,14 +14,14 @@ chequeo:
   referencia: "Regla 22 sin copiar texto (vidIQ con 3 créditos, usados en clips; se usó WebSearch). Lo que aparece: noticias de 2025 sobre el fin de la exención (Telemundo, Expansión, Forbes México), calculadoras en inglés y el caso real de Telemundo de una compradora a la que le pidieron más de lo que valía el pedido. Casi nada en español hace la cuenta con las tasas de diciembre de 2026. Mecanismos: plata con contraste en título y primer cuadro (50 contra 87), desmentir lo que creés (el arancel no es lo único que pagás; no importa de dónde sale sino dónde está hecho), caso real a mitad, noticia con fecha y fuente oficial, fórmula en pasos y errores numerados."
 miniatura:
   arriba: "COMPRÁS 50, PAGÁS 87"
-  abajo: "Paquetes a EE. UU.: la cuenta"
+  abajo: "La cuenta de tu paquete a EE. UU."
 escenas:
   - capitulo: "Comprás por 50 y pagás 87"
     grande: "COMPRÁS POR 50, PAGÁS 87"
     resaltar: "PAGÁS 87"
     chico: "Camisetas hechas en China, enviadas por courier a Estados Unidos (USD)"
     narracion: "Comprás cincuenta dólares de camisetas en una tienda de afuera. El paquete llega a Estados Unidos, y terminás pagando ochenta y siete."
-    clip: https://videos.pexels.com/video-files/6715786/6715786-hd_1920_1080_25fps.mp4
+    clip: https://videos.pexels.com/video-files/6682256/6682256-hd_1920_1080_25fps.mp4
   - grande: "18,25 + 17,50 + 1,38"
     resaltar: "17,50"
     chico: "Arancel 18,25 · gestión del courier 17,50 (mínimo de DHL) · cargo de aduana 1,38"
@@ -99,7 +99,8 @@ escenas:
     resaltar: "LA GESTIÓN"
     chico: "La paquetería le paga el arancel a la aduana por vos, y cobra por adelantarlo"
     narracion: "Paso tres, el que nadie te avisa. El courier, o paquetería, le paga el arancel a la aduana antes de entregarte la caja. Y por ese adelanto te cobra."
-    clip: https://videos.pexels.com/video-files/6682256/6682256-hd_1920_1080_25fps.mp4
+    clip: https://videos.pexels.com/video-files/6715786/6715786-hd_1920_1080_25fps.mp4
+    desde: 4
   - grande: "MÍNIMO 17,50 USD POR ENVÍO"
     resaltar: "17,50 USD"
     chico: "DHL Express EE. UU.: 2,5 % de lo adelantado, mínimo 17,50 · FedEx subió a lo mismo desde el 20/7/2026"
@@ -230,8 +231,8 @@ escenas:
     resaltar: "+ GESTIÓN"
     chico: "Dónde está hecho → tasa base + adicional → sumá 17,50 a 20 USD de gestión → recién ahí, compará"
     narracion: "En resumen: dónde está hecho, precio por tasa, y sumale la gestión. Recién ahí, compará. Si importás o vendés afuera, en la descripción tenés una guía con planilla para comparar cotizaciones. Nos vemos en el próximo."
-    clip: https://videos.pexels.com/video-files/6715786/6715786-hd_1920_1080_25fps.mp4
-    desde: 3
+    clip: https://videos.pexels.com/video-files/6031877/6031877-hd_2048_1080_24fps.mp4
+    desde: 8
 descripcion: |
   📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
 
