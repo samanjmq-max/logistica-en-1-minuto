@@ -1,0 +1,80 @@
+titulo: "CORREO A EE. UU.: lo hecho en China cambia el 20/1 📮"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si vende o manda por correo a Estados Unidos: desde el 20/1/2027, lo que paga arancel 301 (lo hecho en China) o 232 (acero, aluminio), lo que controla otra agencia y lo que pide arancel cero por tratado (T-MEC) ya no entra por el trámite simple del correo; antes de esa fecha tiene que tener el código arancelario de 10 dígitos de su producto y acordar con el cliente o un agente aduanal quién presenta la declaración."
+  util: 4
+  llamativo: 4
+  gancho: "Vendés por correo a Estados Unidos y el 20 de enero cambia cómo entra tu paquete."
+  aprendi: "Que pedir arancel cero por un tratado (T-MEC desde México) también saca al paquete del trámite simple del correo (Federal Register 2026-21600). Que la declaración electrónica (Entry Type 13) solo la puede presentar el dueño o comprador o un agente aduanal con licencia (19 CFR 143.26), no el correo ni cualquier intermediario. Y que la fecha ya se corrió una vez: era el 22/10/2026."
+  referencia: "Mecanismos de la regla 22 y de la prueba 'reloj que corre' del 28/12 al 3/1 (sin copiar texto): fecha límite en el título y en la primera frase, país en las dos primeras palabras como 045 y 060, noticia del nicho explicada con fuente oficial (CBP y Federal Register), desmentir lo que creés (que pedir T-MEC te simplifica el trámite). En el nicho el tema lo cubren consultoras y despachantes (BDO, STR, ReachShip) en inglés y para importadores; el hueco es decirlo en español para quien vende desde México o desde afuera. Referencia por WebSearch; los créditos de vidIQ se usaron en 1 búsqueda de clip."
+escenas:
+  - grande: "CORREO A EE. UU."
+    resaltar: "EE. UU."
+    chico: "Desde el 20/1/2027 cambia cómo entra lo que vendés por correo"
+    narracion: "Vendés por correo a Estados Unidos. El veinte de enero cambia cómo entra tu paquete."
+    clip: https://videos.pexels.com/video-files/6169990/6169990-hd_1080_1920_25fps.mp4
+  - grande: "ARANCEL 301 O 232"
+    resaltar: "301"
+    chico: "Lo chino (301), acero o aluminio (232) o lo que controla otra agencia: declaración electrónica (Entry Type 13) o entrada formal · CBP"
+    narracion: "Si paga arancel 301, como lo chino, o 232, como el acero, va con declaración electrónica o entrada formal."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+  - grande: "¿T-MEC? TAMBIÉN"
+    resaltar: "T-MEC"
+    chico: "Pedir arancel cero por tratado queda fuera del trámite simple del correo (Federal Register 2026-21600)"
+    narracion: "¿Mandás desde México y pedís arancel cero por T-MEC? También queda fuera del trámite simple."
+    clip: https://videos.pexels.com/video-files/11801920/11801920-hd_1080_1920_30fps.mp4
+  - grande: "QUIÉN DECLARA"
+    resaltar: "QUIÉN"
+    chico: "Solo el dueño o comprador, o un agente aduanal con licencia (19 CFR 143.26)"
+    narracion: "Y la declaración la presenta solo el dueño o comprador, o un agente aduanal con licencia."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "CÓDIGO DE 10 DÍGITOS"
+    resaltar: "10"
+    chico: "Código HTS de 10 dígitos + país de origen + valor + rastreo del correo de origen"
+    narracion: "Pide código arancelario de diez dígitos, país de origen, valor y número de rastreo."
+    clip: https://videos.pexels.com/video-files/6335709/6335709-hd_1080_1920_24fps.mp4
+  - grande: "ANTES DEL 20/1"
+    resaltar: "20/1"
+    chico: "Buscá el código y el arancel de tu producto · acordá con tu cliente quién declara · Seguí Logística en 1 Minuto"
+    narracion: "Antes del veinte, buscá el código de tu producto y acordá quién declara. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
+descripcion: |
+  CORREO A EE. UU.: lo hecho en China cambia el 20/1 📮
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Noticia: el 20 de enero de 2027 es obligatorio el nuevo trámite de la aduana de Estados Unidos (CBP) para los envíos por correo internacional. La fecha era el 22/10/2026 y se corrió 90 días (Federal Register 2026-21600).
+  · Lo que paga aranceles de las secciones 201, 232 (acero, aluminio) o 301 (productos de China), o lo que controla otra agencia del gobierno: declaración electrónica en ACE (Entry Type 13) o entrada formal.
+  · Lo que pide arancel cero por un tratado de libre comercio (por ejemplo T-MEC desde México): queda fuera del trámite simple del correo (entrada informal postal).
+  · Quién la presenta: el dueño o comprador de la mercadería, o un agente aduanal con licencia designado por ellos (19 CFR 143.26).
+  · Qué pide: código arancelario HTS de 10 dígitos, país de origen, valor y el número de rastreo del correo de origen, entre otros datos.
+  · Acción hoy: buscá el código y el arancel de tu producto y acordá con tu cliente o con un agente aduanal quién va a declarar.
+
+  Información general, no es asesoría legal. Confirmá con tu correo, tu paquetería o tu agente aduanal antes de enviar.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: Tima Miroshnichenko, Liza Summer y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #CorreoEEUU #AduanaEEUU #ComercioExterior
+fuentes:
+  - https://public-inspection.federalregister.gov/2026-21600.pdf
+  - https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42f29b6
+  - https://www.federalregister.gov/documents/2026/06/24/2026-12669/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry
+  - https://www.bdo.com/insights/tax/cbp-extends-mandatory-entry-type-13-date-for-international-mail-to-january-20-2027
+  - https://www.strtrade.com/trade-news-resources/str-trade-report/october/new-informal-entry-type-for-international-mail-pushed-back
+  - https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/july-1st/cbp-suspends-de-minimis-mail-postal-entry.html
+creditos:
+  - https://www.pexels.com/video/female-staff-holding-parcel-and-checklist-6169990/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
+  - https://www.pexels.com/video/trucks-on-viaduct-in-city-11801920/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/top-view-of-envelopes-and-addresses-6335709/
+  - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
