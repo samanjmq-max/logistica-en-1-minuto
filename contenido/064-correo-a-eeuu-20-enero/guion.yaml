@@ -21,27 +21,27 @@ escenas:
   - grande: "ARANCEL 301 O 232"
     resaltar: "301"
     chico: "Lo chino (301), acero o aluminio (232) o lo que controla otra agencia: declaración electrónica (Entry Type 13) o entrada formal · CBP"
-    narracion: "Si paga arancel 301, como lo chino, o 232, como el acero, va con declaración electrónica o entrada formal."
+    narracion: "Si paga arancel 301, como lo chino, o 232, como el acero, necesita declaración electrónica o formal."
     clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
   - grande: "¿T-MEC? TAMBIÉN"
     resaltar: "T-MEC"
     chico: "Pedir arancel cero por tratado queda fuera del trámite simple del correo (Federal Register 2026-21600)"
-    narracion: "¿Mandás desde México y pedís arancel cero por T-MEC? También queda fuera del trámite simple."
-    clip: https://videos.pexels.com/video-files/11801920/11801920-hd_1080_1920_30fps.mp4
+    narracion: "¿Pedís arancel cero por T-MEC desde México? También queda fuera del trámite simple."
+    clip: https://videos.pexels.com/video-files/20654627/20654627-hd_1080_1920_30fps.mp4
   - grande: "QUIÉN DECLARA"
     resaltar: "QUIÉN"
     chico: "Solo el dueño o comprador, o un agente aduanal con licencia (19 CFR 143.26)"
-    narracion: "Y la declaración la presenta solo el dueño o comprador, o un agente aduanal con licencia."
+    narracion: "La declara solo el dueño, el comprador o un agente aduanal con licencia."
     clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
   - grande: "CÓDIGO DE 10 DÍGITOS"
     resaltar: "10"
     chico: "Código HTS de 10 dígitos + país de origen + valor + rastreo del correo de origen"
-    narracion: "Pide código arancelario de diez dígitos, país de origen, valor y número de rastreo."
+    narracion: "Pide código arancelario de diez dígitos, origen, valor y rastreo."
     clip: https://videos.pexels.com/video-files/6335709/6335709-hd_1080_1920_24fps.mp4
   - grande: "ANTES DEL 20/1"
     resaltar: "20/1"
     chico: "Buscá el código y el arancel de tu producto · acordá con tu cliente quién declara · Seguí Logística en 1 Minuto"
-    narracion: "Antes del veinte, buscá el código de tu producto y acordá quién declara. Seguí Logística en 1 Minuto."
+    narracion: "Antes del veinte, buscá tu código y acordá quién declara. Seguí Logística en 1 Minuto."
     clip: https://videos.pexels.com/video-files/6342195/6342195-hd_1080_1920_24fps.mp4
 descripcion: |
   CORREO A EE. UU.: lo hecho en China cambia el 20/1 📮
@@ -74,7 +74,7 @@ fuentes:
 creditos:
   - https://www.pexels.com/video/female-staff-holding-parcel-and-checklist-6169990/
   - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
-  - https://www.pexels.com/video/trucks-on-viaduct-in-city-11801920/
+  - https://www.pexels.com/video/a-truck-is-parked-in-front-of-a-building-20654627/
   - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
   - https://www.pexels.com/video/top-view-of-envelopes-and-addresses-6335709/
   - https://www.pexels.com/video/close-up-video-of-parcels-6342195/
