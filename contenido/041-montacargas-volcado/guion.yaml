@@ -1,0 +1,75 @@
+titulo: "MONTACARGAS VOLCADO: la placa dice 2.000 y levanta 1.600 ⚠️"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Antes de levantar una carga larga con el montacargas, medir dónde queda su centro y recalcular la capacidad con la cuenta capacidad de placa × centro de placa ÷ centro real (aprox., OSHA), en vez de confiar en el número grande de la placa."
+  util: 5
+  llamativo: 4
+  gancho: "Tu montacargas dice dos mil kilos y con una carga larga su límite baja a mil seiscientos."
+  aprendi: "Que la capacidad de la placa vale solo a la distancia del centro de carga que dice la misma placa (casi siempre 24 pulgadas, unos 60 cm): una carga de 1,5 m de largo corre el centro a 75 cm y el mismo montacargas aguanta cerca de 20 % menos (OSHA, eTool Load Composition: 3.000 lb a 24 in = 2.400 lb a 30 in). El error típico es mirar solo los kilos. Y que en México la NOM-006-STPS-2023 (8.5.2 d) obliga a no pasar la carga de la placa del fabricante."
+  referencia: "Regla 22, outliers de vidIQ en Shorts en español ('montacargas capacidad de carga'): rinden la pregunta '¿cuánto levanta de verdad?' (La Mirada Enmascarada, 23x) y el 'explicado de forma sencilla' con un objeto que se ve (Emilia Olveran, 8,6x). Mecanismo tomado (sin copiar texto): desmentir el número que creés (la placa), la cuenta en pantalla en la escena 2 a 4 y el objeto (montacargas) en las dos primeras palabras, como 050 ESTANTERÍA INDUSTRIAL ('aguanta 38 % menos'). Sin reloj (día sin reloj de la prueba del 28/12 al 3/1)."
+escenas:
+  - grande: "MONTACARGAS VOLCADO"
+    resaltar: "VOLCADO"
+    chico: "La placa dice 2.000 kg… pero no para cualquier carga"
+    narracion: "Tu montacargas dice dos mil kilos. Con una carga larga, su límite baja a mil seiscientos."
+    clip: https://videos.pexels.com/video-files/37794235/16031225_1080_1920_30fps.mp4
+  - grande: "2.000 KG A 60 CM"
+    resaltar: "60 CM"
+    chico: "La capacidad vale solo con el centro de la carga a la distancia de la placa (casi siempre 24 pulgadas · OSHA)"
+    narracion: "Vale solo con el centro de la carga a sesenta centímetros de las uñas."
+    clip: https://videos.pexels.com/video-files/41467079/17781173_1080_1920_30fps.mp4
+  - grande: "CARGA DE 1,5 M"
+    resaltar: "1,5 M"
+    chico: "El centro está en la mitad del largo: 1,5 m ÷ 2 = 75 cm"
+    narracion: "Una carga de metro y medio tiene el centro a setenta y cinco."
+    clip: https://videos.pexels.com/video-files/37651089/15960187_1080_1920_30fps.mp4
+  - grande: "2.000 × 60 ÷ 75 = 1.600"
+    resaltar: "1.600"
+    chico: "Cuenta aproximada de OSHA: el dato exacto lo da el fabricante · si te pasás, puede volcar o tirar la carga"
+    narracion: "Dos mil por sesenta, dividido setenta y cinco: mil seiscientos. Si te pasás, puede volcar o tirar la carga."
+    clip: https://videos.pexels.com/video-files/6194507/6194507-hd_1920_1080_30fps.mp4
+  - grande: "NOM-006-STPS"
+    resaltar: "NOM-006"
+    chico: "En México: no pasar la carga máxima de la placa del fabricante (NOM-006-STPS-2023, 8.5.2 d) · un accesorio también baja la capacidad"
+    narracion: "En México, la norma cero cero seis prohíbe pasar lo que dice la placa."
+    clip: https://videos.pexels.com/video-files/13422070/13422070-hd_1920_1080_30fps.mp4
+  - grande: "MEDÍ ANTES DE LEVANTAR"
+    resaltar: "MEDÍ"
+    chico: "Mitad del largo → si pasa lo de la placa, hacé la cuenta y bajá el peso · Seguí Logística en 1 Minuto"
+    narracion: "Antes de levantar, medí la carga y hacé la cuenta. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/20654625/20654625-hd_720_1280_30fps.mp4
+descripcion: |
+  MONTACARGAS VOLCADO: la placa dice 2.000 y levanta 1.600 ⚠️
+
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  Problema: la placa del montacargas (autoelevador) dice 2.000 kg y se levanta una carga larga "porque pesa menos".
+  · Causa: la capacidad de la placa vale solo con el centro de la carga a la distancia que indica la misma placa, casi siempre 24 pulgadas (unos 60 cm) desde el respaldo de las uñas (OSHA). Si el centro queda más lejos, la capacidad baja; pasarse puede volcar el equipo o tirar la carga.
+  · La cuenta (aproximada, OSHA): capacidad de placa × centro de placa ÷ centro real. Ejemplo: 2.000 kg a 60 cm con una carga de 1,5 m (centro a 75 cm) = 1.600 kg. El dato exacto lo da el fabricante.
+  · En México, la NOM-006-STPS-2023 (8.5.2 d) obliga a no sobrepasar la carga máxima de la placa del fabricante. Un accesorio (pinza, extensión de uñas) también baja la capacidad y tiene que figurar en la placa.
+  · Acción hoy: antes de levantar algo largo o irregular, medí la carga, ubicá su centro (la mitad del largo) y, si queda más lejos que lo de la placa, hacé la cuenta y bajá el peso.
+
+  Información general: seguí siempre el manual y la placa de tu equipo.
+
+  Seguí Logística en 1 Minuto: un concepto nuevo cada día.
+
+  Imágenes de stock de Pexels: TwoSix ZeroFive, Tom Shutkin y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Montacargas #SeguridadIndustrial #Almacen
+fuentes:
+  - https://osha.gov/etools/powered-industrial-trucks/load-handling/load-composition
+  - https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/parts/name-plate
+  - https://www.osha.gov/etools/powered-industrial-trucks/operating-forklift/load-handling
+  - https://dof.gob.mx/nota_detalle_popup.php?codigo=5719397
+creditos:
+  - https://www.pexels.com/video/efficient-loading-of-goods-with-forklift-37794235/
+  - https://www.pexels.com/video/warehouse-workers-operating-forklift-safely-41467079/
+  - https://www.pexels.com/video/forklifts-moving-boxes-in-warehouse-interior-37651089/
+  - https://www.pexels.com/video/forklift-in-a-warehouse-6194507/
+  - https://www.pexels.com/video/man-driving-forklift-in-warehouse-13422070/
+  - https://www.pexels.com/video/a-forklift-is-parked-in-front-of-a-building-20654625/
