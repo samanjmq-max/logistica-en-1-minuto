@@ -27,7 +27,7 @@ escenas:
     resaltar: "15 DÍAS"
     chico: "Vencido el plazo, la aduana avisa: 15 días para retirar pagando impuestos · si no, pasa al fisco (art. 32)"
     narracion: "Después, la aduana te avisa y te da quince días para retirarlo pagando impuestos. Si no, pasa al fisco."
-    clip: https://videos.pexels.com/video-files/8830592/8830592-hd_1080_1920_30fps.mp4
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
   - grande: "AVISO EN ESTRADOS"
     resaltar: "ESTRADOS"
     chico: "Desde 2026: si en el documento de transporte falta tu nombre o domicilio completo, el aviso se publica en la aduana"
@@ -37,7 +37,7 @@ escenas:
     resaltar: "DESCARGA"
     chico: "Pedí el borrador del BL, revisá razón social y domicilio, y anotá la fecha límite con tu agente aduanal"
     narracion: "Revisá el borrador del conocimiento y anotá tu fecha: descarga más dos meses."
-    clip: https://videos.pexels.com/video-files/7479663/7479663-hd_720_1280_29fps.mp4
+    clip: https://videos.pexels.com/video-files/6100897/6100897-hd_1080_2048_30fps.mp4
   - grande: "ANOTÁ LA FECHA"
     resaltar: "FECHA"
     chico: "Seguí Logística en 1 Minuto"
@@ -60,7 +60,7 @@ descripcion: |
 
   Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
 
-  Imágenes de stock de Pexels: Cemrecan Yurtman, TwoSix ZeroFive, Nataliya Vaitkevich, Mikhail Nilov, Nadezhda Moryak y Mike Hongkong 2 (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+  Imágenes de stock de Pexels: Cemrecan Yurtman, TwoSix ZeroFive, Mikhail Nilov, Katrin Bolovtsova y Mike Hongkong 2 (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
 
   #Shorts #AduanaMexico #ComercioExterior #Importacion
 fuentes:
@@ -73,7 +73,7 @@ fuentes:
 creditos:
   - https://www.pexels.com/video/large-cargo-ship-at-dock-with-crane-operations-34221566/
   - https://www.pexels.com/video/efficient-container-yard-crane-operation-37656182/
-  - https://www.pexels.com/video/person-marking-a-calendar-with-highlighter-8830592/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
   - https://www.pexels.com/video/a-man-checking-the-documents-6964257/
-  - https://www.pexels.com/video/calendar-with-circle-marks-on-the-date-7479663/
+  - https://www.pexels.com/video/a-person-flipping-some-documents-6100897/
   - https://www.pexels.com/video/vehicle-loading-container-in-warehouse-11801945/
