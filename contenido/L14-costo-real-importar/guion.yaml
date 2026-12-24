@@ -1,0 +1,307 @@
+titulo: "COSTO REAL: pagás 6 dólares por sudadera y en tu almacén cuesta 9,64 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Calcular con una planilla de 7 renglones cuánto le cuesta cada unidad importada puesta en su almacén en México (valor en aduana, arancel, DTA, IVA, agente aduanal y gastos locales), y saber desde qué precio de venta deja de perder plata."
+  util: 5
+  llamativo: 4
+  gancho: "Pagás seis dólares por cada sudadera en China, y puesta en tu almacén te cuesta nueve con sesenta y cuatro."
+  aprendi: "Que en México el arancel y el DTA se calculan sobre el valor con flete y seguro, y el IVA además sobre el arancel (impuesto sobre impuesto: 741 USD solo por eso en el ejemplo), mientras que en EE. UU. el flete facturado aparte no paga arancel. Que desde el 1/1/2026 subieron unas 1.463 fracciones para países sin tratado y la ropa de punto de China paga 35 %. Que la tasa que rige es la del día en que el barco fondea, no la del día en que compraste. Que para una empresa el IVA de importación se acredita (es caja, no costo), pero el pedimento tiene que estar a su nombre. Que con 35 % de arancel el costo puesto sube 61 % sobre el precio FOB, y un proveedor de un país con tratado que cotiza más caro puede salir más barato."
+  referencia: "Regla 22 sin copiar texto (WebSearch; vidIQ con 44 créditos, usados 3 en clips). Lo que aparece en el nicho en español: guías de Camtom y DHL sobre landed cost, notas sobre el aumento de aranceles de México de 2026 (El Financiero, Expansión, UnoTV) y publicaciones que arrancan desmintiendo 'la cuenta del que importa por primera vez'. Casi nada hace la cuenta completa con un ejemplo y las tasas de 2026. Mecanismos: plata con contraste en título y primer cuadro (6 contra 9,64), desmentir la cuenta ingenua (precio de fábrica más flete), noticia con fecha y fuente oficial (aranceles 2026), fórmula en renglones numerados, ejemplo completo a mitad y errores numerados."
+miniatura:
+  arriba: "PAGÁS 6, TE CUESTA 9,64"
+  abajo: "El costo real de importar, paso a paso"
+escenas:
+  - capitulo: "Pagás 6 y te cuesta 9,64"
+    grande: "PAGÁS 6, TE CUESTA 9,64"
+    resaltar: "9,64"
+    chico: "Sudadera de punto hecha en China, importada a México (USD por unidad)"
+    narracion: "Pagás seis dólares por cada sudadera en una fábrica de China. Puesta en tu almacén, te cuesta nueve con sesenta y cuatro. Y si la vendés a doce creyendo que ganás seis, en realidad ganás dos con treinta y seis."
+    clip: https://videos.pexels.com/video-files/6459985/6459985-hd_1920_1080_25fps.mp4
+  - grande: "+61 % SOBRE EL PRECIO DE FÁBRICA"
+    resaltar: "+61 %"
+    chico: "Flete, seguro, arancel, DTA, agente aduanal y gastos locales (el IVA va aparte)"
+    narracion: "La diferencia es de sesenta y uno por ciento. No es un error de la fábrica ni del agente aduanal. Son siete renglones que casi nadie suma antes de comprar."
+    clip: https://videos.pexels.com/video-files/10458402/10458402-hd_1920_1080_30fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "La fórmula en 7 renglones · qué cambió en 2026 · el IVA, ¿es costo? · ejemplo completo · varios productos · si importás a EE. UU. · 7 errores"
+    narracion: "En este video vas a armar esa cuenta paso a paso, como una planilla. Vas a ver qué cambió con los aranceles de dos mil veintiséis, si el IVA es costo o no, un ejemplo completo con números, cómo repartir cuando traés varios productos, y siete errores que te hacen perder margen."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - capitulo: "La fórmula en 7 renglones"
+    grande: "PRECIO + FLETE NO ALCANZA"
+    resaltar: "NO ALCANZA"
+    chico: "La cuenta de quien importa por primera vez: precio de fábrica + flete ÷ unidades"
+    narracion: "La cuenta que hace casi todo el mundo la primera vez es precio de fábrica más flete, dividido por las unidades. Esa cuenta deja afuera más de la mitad de lo que vas a pagar."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "LOS 7 RENGLONES"
+    chico: "1. Precio FOB · 2. Flete internacional · 3. Seguro · 4. Arancel (IGI) · 5. DTA · 6. IVA · 7. Agente aduanal y gastos locales"
+    narracion: "La cuenta completa tiene siete renglones. Uno, el precio en origen. Dos, el flete internacional. Tres, el seguro. Cuatro, el arancel. Cinco, el derecho de trámite aduanero. Seis, el IVA. Y siete, el agente aduanal y los gastos locales."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - grande: "EL ORDEN IMPORTA"
+    resaltar: "ORDEN"
+    chico: "Cada impuesto se calcula sobre la suma de los renglones anteriores"
+    narracion: "Y el orden importa, porque en México cada impuesto se calcula sobre la suma de los renglones de arriba. Por eso un flete caro no te cuesta solo el flete: te cuesta el flete, más los impuestos sobre el flete."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - capitulo: "Renglones 1 a 3: el valor en aduana"
+    grande: "RENGLÓN 1: EL PRECIO FOB"
+    resaltar: "FOB"
+    chico: "Precio con la mercadería cargada en el buque en origen · si te cotizan EXW, sumá el traslado al puerto"
+    narracion: "Renglón uno: el precio en origen. Lo ideal es tenerlo FOB, o sea, con la mercadería cargada en el barco. Si el proveedor te cotiza EXW, en su fábrica, sumale el camión al puerto y los gastos de exportación."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+  - grande: "RENGLONES 2 Y 3: FLETE Y SEGURO"
+    resaltar: "FLETE Y SEGURO"
+    chico: "Hasta el puerto mexicano donde llega el barco · el seguro suele ser una fracción del valor: pedí la cotización"
+    narracion: "Renglones dos y tres: el flete hasta el puerto mexicano, y el seguro de la carga. El seguro suele ser una fracción chica del valor. Pero el flete no: en mercadería barata puede ser el diez por ciento del precio, o más."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "VALOR EN ADUANA = 1 + 2 + 3"
+    resaltar: "= 1 + 2 + 3"
+    chico: "Ley Aduanera, art. 65: se suman transporte, seguro y gastos conexos hasta el lugar de importación"
+    narracion: "La suma de esos tres es el valor en aduana. La Ley Aduanera dice que al precio se le suman el transporte, el seguro y los gastos de carga y descarga hasta que la mercadería llega a México. Ese número es la base de todo lo que sigue."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - grande: "¿COTIZACIÓN CIF? IGUAL REVISÁ"
+    resaltar: "REVISÁ"
+    chico: "En CIF el vendedor paga flete y seguro hasta el puerto de destino: ya están dentro del precio"
+    narracion: "Si te cotizan CIF, el flete y el seguro ya vienen dentro del precio, y ese precio es casi tu valor en aduana. Pero pedí que te los separen en la factura, para poder comparar con otra oferta FOB."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - capitulo: "Renglón 4: el arancel y lo que cambió en 2026"
+    grande: "RENGLÓN 4: VALOR × TASA"
+    resaltar: "× TASA"
+    chico: "La tasa del impuesto general de importación (IGI) depende de la fracción arancelaria de la TIGIE"
+    narracion: "Renglón cuatro: el arancel, que en México se llama impuesto general de importación. Es el valor en aduana, por la tasa de tu fracción arancelaria. La fracción es el código de tu producto, y la tasa está en la tarifa oficial."
+    clip: https://videos.pexels.com/video-files/6994764/6994764-hd_1920_1080_30fps.mp4
+  - grande: "1/1/2026: SUBIERON 1.463 FRACCIONES"
+    resaltar: "1.463"
+    chico: "Decreto del DOF del 29/12/2025 · tasas de 5 % a 50 % · solo para países sin tratado con México (China, Taiwán, Corea, India…)"
+    narracion: "Y acá está lo que cambió. Desde el primero de enero de dos mil veintiséis, México subió el arancel de unas mil cuatrocientas sesenta y tres fracciones, con tasas de hasta cincuenta por ciento. Solo para países sin tratado de libre comercio, como China."
+    clip: https://videos.pexels.com/video-files/30522941/13076305_1920_1080_60fps.mp4
+  - grande: "ROPA DE PUNTO DE CHINA: 35 %"
+    resaltar: "35 %"
+    chico: "Prendas de punto, abrigos, medias: 35 % · textil, calzado, acero, autos, juguetes y electrodomésticos, entre los más afectados"
+    narracion: "La ropa de punto que viene de China, como una sudadera, pasó a pagar treinta y cinco por ciento. También subieron calzado, acero, autos, juguetes y electrodomésticos. Buscá tu fracción antes de cotizar, porque cambia todo el resultado."
+    clip: https://videos.pexels.com/video-files/5116403/5116403-hd_1920_1080_25fps.mp4
+  - grande: "LA FRACCIÓN, POR ESCRITO"
+    resaltar: "POR ESCRITO"
+    chico: "Pedile al agente aduanal la fracción y la tasa antes de comprar"
+    narracion: "¿Cómo sabés tu fracción? Pedile al agente aduanal que la clasifique antes de comprar, y que te la confirme por escrito con la tasa. Una sudadera de algodón y una de poliéster pueden ir en fracciones distintas. Si dudás entre dos, hacé la cuenta con la más cara."
+    clip: https://videos.pexels.com/video-files/6961718/6961718-hd_1920_1080_25fps.mp4
+  - grande: "RIGE EL DÍA QUE LLEGA EL BARCO"
+    resaltar: "LLEGA EL BARCO"
+    chico: "Ley Aduanera, art. 56: por mar rige la fecha de fondeo · por tierra, el cruce de la frontera · por avión, la llegada al primer aeropuerto"
+    narracion: "Un detalle clave: la tasa que pagás no es la del día que compraste. Por barco, rige la del día en que el buque fondea en México. Si el arancel sube mientras tu carga viaja, pagás el nuevo."
+    clip: https://videos.pexels.com/video-files/10455400/10455400-hd_1920_1080_30fps.mp4
+  - capitulo: "Renglones 5 y 6: DTA e IVA"
+    grande: "RENGLÓN 5: DTA, 8 AL MILLAR"
+    resaltar: "8 AL MILLAR"
+    chico: "Ley Federal de Derechos, art. 49: 0,8 % del valor en aduana en la importación definitiva (tasa general)"
+    narracion: "Renglón cinco: el derecho de trámite aduanero, el DTA. En la importación definitiva, la tasa general es de ocho al millar, o sea, cero coma ocho por ciento del valor en aduana. Es chico, pero va."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "RENGLÓN 6: IVA 16 % SOBRE TODO LO ANTERIOR"
+    resaltar: "SOBRE TODO"
+    chico: "Ley del IVA, art. 27: base = valor en aduana + arancel + demás contribuciones de la importación"
+    narracion: "Renglón seis: el IVA, del dieciséis por ciento. Y ojo con la base: no es el precio. La ley dice que se calcula sobre el valor en aduana, más el arancel, más las demás contribuciones, como el DTA."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+  - grande: "IMPUESTO SOBRE IMPUESTO"
+    resaltar: "SOBRE IMPUESTO"
+    chico: "En el ejemplo: 16 % de 4.635,40 de arancel = 741,66 USD de IVA solo por el arancel"
+    narracion: "O sea, pagás IVA sobre el arancel. Impuesto sobre impuesto. En el ejemplo que vamos a ver, eso solo son setecientos cuarenta y un dólares. Y por eso un arancel alto pega dos veces."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 5
+  - capitulo: "Renglón 7: lo que pagás al llegar"
+    grande: "RENGLÓN 7: GASTOS LOCALES"
+    resaltar: "GASTOS LOCALES"
+    chico: "Agente aduanal · maniobras en el puerto · desconsolidación · almacenaje después de los días libres · flete hasta tu almacén"
+    narracion: "Renglón siete: lo que pagás cuando la carga ya está en México. Los honorarios del agente aduanal, las maniobras en el puerto, la desconsolidación si viene en carga compartida, el almacenaje si se pasan los días libres, y el camión hasta tu almacén."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+  - grande: "PEDÍ EL PRESUPUESTO CERRADO"
+    resaltar: "CERRADO"
+    chico: "Al agente: honorarios, cuotas por pedimento y gastos de terceros, por escrito y antes de embarcar"
+    narracion: "Estos montos cambian mucho según el puerto y el volumen. La regla es simple: antes de embarcar, pedile al agente aduanal un presupuesto por escrito con honorarios, cuotas por pedimento y gastos de terceros."
+    clip: https://videos.pexels.com/video-files/8426060/8426060-hd_1280_720_25fps.mp4
+  - grande: "¿TE SIRVE? SUSCRIBITE"
+    resaltar: "SUSCRIBITE"
+    chico: "Ahora: el ejemplo completo con números y el precio mínimo de venta"
+    narracion: "Si esto te está sirviendo, suscribite a Logística en 1 Minuto, porque ahora viene lo más útil: el ejemplo completo con números, y el precio mínimo al que podés vender sin perder."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  - capitulo: "Ejemplo: 2.000 sudaderas a Guadalajara"
+    grande: "2.000 SUDADERAS, 6 USD CADA UNA"
+    resaltar: "2.000 SUDADERAS"
+    chico: "Fábrica en China · FOB 12.000 · carga consolidada hasta Manzanillo · flete, seguro y gastos locales: supuestos ilustrativos"
+    narracion: "Vamos con el ejemplo. Una tienda de Guadalajara compra dos mil sudaderas de punto a una fábrica china, a seis dólares cada una, FOB. Son doce mil dólares. Viajan en carga consolidada hasta Manzanillo."
+    clip: https://videos.pexels.com/video-files/37208839/15762450_1920_1080_50fps.mp4
+  - grande: "VALOR EN ADUANA: 13.244"
+    resaltar: "13.244"
+    chico: "FOB 12.000 + flete 1.200 + seguro 44 = 13.244 USD"
+    narracion: "Flete, mil doscientos. Seguro, cuarenta y cuatro. Valor en aduana: trece mil doscientos cuarenta y cuatro dólares."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 6
+  - grande: "ARANCEL 4.635,40 · DTA 105,95"
+    resaltar: "4.635,40"
+    chico: "13.244 × 35 % = 4.635,40 · 13.244 × 0,8 % = 105,95"
+    narracion: "Arancel: treinta y cinco por ciento de eso, cuatro mil seiscientos treinta y cinco con cuarenta. DTA: ciento cinco con noventa y cinco."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+    desde: 5
+  - grande: "IVA: 2.877,66"
+    resaltar: "2.877,66"
+    chico: "(13.244 + 4.635,40 + 105,95) × 16 % = 17.985,35 × 16 % = 2.877,66"
+    narracion: "IVA: dieciséis por ciento de la suma de los tres, diecisiete mil novecientos ochenta y cinco. Da dos mil ochocientos setenta y siete con sesenta y seis."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+    desde: 9
+  - grande: "GASTOS LOCALES: 1.300"
+    resaltar: "1.300"
+    chico: "Agente aduanal 450 · maniobras y desconsolidación 350 · camión Manzanillo–Guadalajara 500 (supuestos)"
+    narracion: "Gastos locales, con números de ejemplo: cuatrocientos cincuenta de agente aduanal, trescientos cincuenta de maniobras y desconsolidación, y quinientos de camión hasta Guadalajara. Mil trescientos."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "SALEN DE TU CUENTA: 22.163"
+    resaltar: "22.163"
+    chico: "13.244 + 4.635,40 + 105,95 + 2.877,66 + 1.300 = 22.163,01 USD"
+    narracion: "Total que sale de tu cuenta: veintidós mil ciento sesenta y tres dólares. Por una compra que en la factura decía doce mil."
+    clip: https://videos.pexels.com/video-files/5981981/5981981-hd_2048_1080_25fps.mp4
+  - grande: "COSTO POR UNIDAD: 9,64"
+    resaltar: "9,64"
+    chico: "Sin el IVA, que la empresa acredita: 19.285,35 ÷ 2.000 = 9,64 USD · con IVA: 11,08"
+    narracion: "Si sos una empresa que recupera el IVA, el costo real es diecinueve mil doscientos ochenta y cinco. Dividido por dos mil, nueve con sesenta y cuatro por sudadera. Si no lo recuperás, once con ocho."
+    clip: https://videos.pexels.com/video-files/6459985/6459985-hd_1920_1080_25fps.mp4
+    desde: 8
+  - grande: "¿DÓNDE SE FUE LA PLATA?"
+    resaltar: "¿DÓNDE"
+    chico: "De 19.285 de costo: fábrica 62 % · arancel 24 % · gastos locales 6,7 % · flete y seguro 6,5 % · DTA 0,5 %"
+    narracion: "Mirá dónde se fue la plata. De cada cien dólares de costo, sesenta y dos son la fábrica, y veinticuatro son el arancel. El flete, que es lo que todos negocian, son apenas seis y medio. Si querés bajar el costo, empezá por el origen y la fracción, no por el flete."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 12
+  - grande: "VENDÉ A 13,78 O MÁS"
+    resaltar: "13,78"
+    chico: "Para ganar 30 % del precio de venta: 9,64 ÷ 0,70 = 13,78 USD (sin el IVA de la venta)"
+    narracion: "¿Y a cuánto vender? Si querés que te quede el treinta por ciento del precio, dividí el costo por cero coma setenta. Trece con setenta y ocho, sin el IVA de la venta. Con doce, como al principio, te queda poco y cualquier imprevisto te come la ganancia."
+    clip: https://videos.pexels.com/video-files/7835669/7835669-hd_1920_1080_25fps.mp4
+  - capitulo: "El IVA: ¿es costo o no?"
+    grande: "EMPRESA: EL IVA SE ACREDITA"
+    resaltar: "SE ACREDITA"
+    chico: "Ley del IVA, art. 5: el IVA pagado en la importación se acredita si es para tu actividad gravada y está efectivamente pagado"
+    narracion: "Ahora, la pregunta que más confunde: ¿el IVA es costo? Si sos una empresa que vende con IVA, no. La ley te deja acreditarlo, o sea, descontarlo del IVA que cobrás cuando vendés."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - grande: "PERO TENÉS QUE TENER LA PLATA"
+    resaltar: "TENER LA PLATA"
+    chico: "Se paga al despachar y se recupera después · el pedimento tiene que estar a nombre de tu empresa (art. 5, fracción II)"
+    narracion: "Pero ojo con dos cosas. La primera: lo pagás al despachar y lo recuperás después, así que necesitás esa plata en caja. Y la segunda: el pedimento tiene que estar a nombre de tu empresa. Si importa otro por vos, acreditarlo se complica."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+    desde: 5
+  - capitulo: "Varios productos: cómo repartir"
+    grande: "FLETE POR VOLUMEN, IMPUESTOS POR PRODUCTO"
+    resaltar: "POR VOLUMEN"
+    chico: "Flete y gastos que se cobran por metro cúbico: repartilos por volumen · arancel e IVA: calculalos con la tasa de cada fracción"
+    narracion: "¿Y si en el mismo embarque traés sudaderas y gorras? No repartas todo por unidades. El flete y los gastos que se cobran por metro cúbico, repartilos por el volumen que ocupa cada producto. Y el arancel, calculalo con la tasa de cada fracción, porque no es la misma."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - grande: "UNA FILA POR PRODUCTO"
+    resaltar: "UNA FILA"
+    chico: "Columnas: unidades · FOB · m³ · fracción · tasa · los 7 renglones · costo por unidad"
+    narracion: "En la planilla, una fila por producto, y una columna por cada renglón. Así ves cuál te deja margen y cuál no. A veces el producto que parecía más rentable es el que más volumen ocupa, y el que más flete se lleva."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+    desde: 6
+  - grande: "OTRO PROVEEDOR: 7 USD Y SIN ARANCEL"
+    resaltar: "SIN ARANCEL"
+    chico: "País con tratado y certificado de origen válido: arancel 0 · 7 USD FOB → unos 8,33 puestos (mismo flete y gastos; el DTA puede variar)"
+    narracion: "Y comparar por costo puesto cambia decisiones. Un proveedor de un país con tratado, como Colombia o Perú, que cotiza siete dólares en vez de seis, si la prenda cumple la regla de origen y trae el certificado, no paga arancel. Puesta, sale unos ocho con treinta y tres. Más cara en la factura, más barata en tu almacén."
+    clip: https://videos.pexels.com/video-files/18749847/18749847-hd_1920_1080_60fps.mp4
+  - capitulo: "Si importás a Estados Unidos"
+    grande: "EN EE. UU. EL FLETE NO PAGA ARANCEL"
+    resaltar: "NO PAGA"
+    chico: "19 CFR 152.103: el flete y el seguro internacionales, si figuran aparte, no entran en el valor · y no hay IVA federal"
+    narracion: "Si importás a Estados Unidos, la planilla es la misma, con dos cambios. El flete y el seguro internacionales, si figuran aparte en la factura, no pagan arancel. Y no hay IVA federal de importación. Los renglones se mantienen, las bases cambian."
+    clip: https://videos.pexels.com/video-files/13244608/13244608-hd_1920_1080_24fps.mp4
+  - capitulo: "Los 7 errores"
+    grande: "ERRORES 1, 2 Y 3"
+    chico: "1. Calcular el arancel sobre el FOB · 2. Usar la tasa del día que compraste · 3. Olvidar el impuesto sobre impuesto"
+    narracion: "Los siete errores. Uno: calcular el arancel sobre el precio FOB, sin flete ni seguro. Dos: usar la tasa del día en que compraste, y no la del día en que llega el barco. Tres: olvidar que el IVA también se paga sobre el arancel."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 5
+  - grande: "ERRORES 4 Y 5"
+    chico: "4. Sumar el IVA al costo siendo empresa, o no tenerlo en caja · 5. Importar a nombre de otro"
+    narracion: "Cuatro: sumar el IVA al costo si sos empresa, lo que te hace cotizar caro. O al revés, no tener la plata para pagarlo al despachar. Cinco: importar a nombre de otro, y después no poder acreditar el IVA sin pelear."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+    desde: 4
+  - grande: "ERRORES 6 Y 7"
+    chico: "6. Repartir el flete por unidades con productos de distinto volumen · 7. Comparar proveedores por el precio de fábrica"
+    narracion: "Seis: repartir el flete por unidades cuando los productos ocupan distinto volumen. Y siete: elegir proveedor por el precio de fábrica, y no por lo que te cuesta cada unidad puesta en tu almacén."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - capitulo: "Resumen: la cuenta en una línea"
+    grande: "VALOR × TASAS + LOCALES ÷ UNIDADES"
+    resaltar: "÷ UNIDADES"
+    chico: "FOB + flete + seguro → arancel y DTA → IVA sobre todo → gastos locales → dividí → recién ahí, poné el precio"
+    narracion: "En resumen: valor en aduana, arancel y DTA, IVA sobre todo, gastos locales, y dividí por las unidades. Recién ahí ponés el precio. En la descripción tenés una guía con planilla para comparar cotizaciones. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/10458402/10458402-hd_1920_1080_30fps.mp4
+    desde: 10
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Pagás 6 dólares por cada sudadera en China y puesta en tu almacén en México te cuesta 9,64. En este video armamos la cuenta del costo real de importar en 7 renglones, como una planilla: valor en aduana (FOB + flete + seguro), arancel (IGI), DTA, IVA, agente aduanal y gastos locales. Qué cambió con los aranceles de México de 2026, si el IVA es costo o no, un ejemplo completo con 2.000 sudaderas a Guadalajara, cómo repartir cuando traés varios productos, qué cambia si importás a EE. UU. y 7 errores.
+
+  La cuenta (México, USD):
+  · Valor en aduana = precio FOB + flete internacional + seguro (Ley Aduanera, art. 65).
+  · Arancel (IGI) = valor en aduana × tasa de tu fracción (TIGIE). Desde el 1/1/2026 subieron unas 1.463 fracciones para países sin tratado; la ropa de punto de China paga 35 %.
+  · DTA = 0,8 % (8 al millar) del valor en aduana en la importación definitiva (Ley Federal de Derechos, art. 49, tasa general).
+  · IVA = 16 % de (valor en aduana + arancel + DTA y demás contribuciones) (Ley del IVA, art. 27).
+  · Más agente aduanal, maniobras, desconsolidación, almacenaje y flete hasta tu almacén.
+  · La tasa que rige es la del día en que el barco fondea en México (Ley Aduanera, art. 56).
+
+  Ejemplo (flete, seguro y gastos locales son supuestos ilustrativos): FOB 12.000 + flete 1.200 + seguro 44 = 13.244 · arancel 4.635,40 · DTA 105,95 · IVA 2.877,66 · gastos locales 1.300 · total pagado 22.163,01 · costo sin IVA 19.285,35 → 9,64 por unidad (11,08 si no recuperás el IVA). Para ganar 30 % del precio de venta: 9,64 ÷ 0,70 = 13,78.
+
+  Datos verificados al 24/12/2026. Las tasas cambian: revisá tu fracción el día que importás. Información general, no asesoramiento fiscal ni aduanero: confirmá con tu agente aduanal y tu contador.
+
+  Fuentes: DOF (decreto de la TIGIE del 29/12/2025), Ley Aduanera (arts. 56 y 65), Ley Federal de Derechos (art. 49), Ley del IVA (arts. 5 y 27), SAT, 19 CFR 152.103 (EE. UU.), EY, Forvis Mazars, Expansión, UnoTV, Camtom.
+
+  Imágenes de stock (Pexels): Pavel Danilyuk, ArtHouse Studio, Glenn Langhorst, Toàn BDS, Nothing Ahead, Mahadi Hassan Molla, Kampus Production, cottonbro studio, Tiger Lily, Mikhail Nilov y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  #Importar #ComercioExterior #México #CostosDeImportación
+fuentes:
+  - https://www.ey.com/es_mx/technical/tax/boletines-fiscales/nuevos-aranceles-importacion
+  - https://www.forvismazars.com/mx/es/insights/forvis-mazars-en-mexico-lideres-de-opinion/foreign-trade-customs-alert/cambios-en-comercio-exterior-para-2026-en-mexico
+  - https://www.unotv.com/negocios/aranceles-al-alza-ropa-de-china-y-otros-paises-sera-mas-cara-en-mexico-en-2026/
+  - https://expansion.mx/economia/2026/09/22/mexico-municiones-aranceles-productos-asiaticos
+  - https://mley.mx/LFD/articulo/49/
+  - https://camtomx.com/blog/dta-derecho-tramite-aduanero-guia-completa
+  - https://mley.mx/LIVA/articulo/27/
+  - https://wwwmat.sat.gob.mx/articulo/46936/articulo-5
+  - https://idconline.mx/fiscal-contable/2026/05/15/iva-en-importaciones-pierdes-el-acreditamiento-si-pago-un-tercero
+  - https://mley.mx/LAdua/articulo/65/
+  - https://mley.mx/LAdua/articulo/56/
+  - https://www.camtomx.com/blog/costos-ocultos-importacion-calculo
+  - https://www.dhl.com/discover/es-mx/logistics-advice/essential-guides/landed-cost-meaning-formula-calculation
+  - https://www.law.cornell.edu/cfr/text/19/152.103
+creditos:
+  - https://www.pexels.com/video/close-up-view-of-a-stack-of-clothes-6459985/
+  - https://www.pexels.com/video/container-ship-in-harbor-10458402/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-person-typing-on-the-laptop-9218138/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/a-woman-working-in-a-depot-7018674/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/buying-online-6994764/
+  - https://www.pexels.com/video/aerial-view-of-container-ship-docked-at-port-30522941/
+  - https://www.pexels.com/video/a-person-stacking-folded-clothes-5116403/
+  - https://www.pexels.com/video/a-person-folding-denim-jeans-6961718/
+  - https://www.pexels.com/video/infrastructure-in-harbor-10455400/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/a-man-calling-while-holding-a-card-6898009/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/men-closing-a-business-deal-8426060/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/warehouse-storage-with-stacked-cardboard-boxes-37208839/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/woman-buying-on-internet-5981981/
+  - https://www.pexels.com/video/woman-counting-package-7835669/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/
+  - https://www.pexels.com/video/driving-vehicle-on-airport-tarmac-13244608/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
