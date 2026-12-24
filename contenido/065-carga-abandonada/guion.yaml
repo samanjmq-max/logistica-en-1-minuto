@@ -1,0 +1,79 @@
+titulo: "CARGA ABANDONADA: 2 meses y te quedan 15 días ⏳"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa a México por barco, el plazo para retirar la mercancía del depósito ante la aduana son 2 meses desde el día siguiente al fin de la descarga del buque; vencido, la aduana avisa y da 15 días para retirarla pagando, o pasa al fisco. Acción: revisar en el borrador del conocimiento de embarque que nombre y domicilio estén completos y anotar la fecha límite (descarga + 2 meses)."
+  util: 5
+  llamativo: 4
+  gancho: "Tu contenedor llegó a México y sigue en el puerto: el reloj ya corre, aunque nadie te avise."
+  aprendi: "Que el reloj no arranca con un aviso sino el día siguiente a que termina la descarga del barco (Ley Aduanera, arts. 29 y 30), y que desde la reforma vigente el 1/1/2026 (DOF 19/11/2025) el aviso de los 15 días se manda al domicilio del documento de transporte: si el nombre o el domicilio están incompletos o no te encuentran, se publica en los estrados de la aduana y podés no enterarte nunca. La reforma del 1/1/2027 (DOF 23/10/2026) no toca estos plazos."
+  referencia: "Regla 22, vidIQ outliers en Shorts en español ('mercancía abandonada en aduana contenedor'): lo que rinde es la historia del contenedor que nadie retiró (contenedores cerrados que se abren o se subastan: Fake Master 22x, BuscaOro 26x). Mecanismo tomado, sin copiar texto ni imágenes: el contenedor olvidado en el puerto como imagen, pero desde el que lo puede perder, con un reloj que corre (prueba 'reloj' del 28/12 al 3/1: plazo en el título y en la primera frase), el plazo en la escena 2 y la cosa en las dos primeras palabras del título."
+escenas:
+  - grande: "CARGA ABANDONADA"
+    resaltar: "ABANDONADA"
+    chico: "México: el plazo corre desde que bajan tu contenedor del barco"
+    narracion: "Tu contenedor llegó a México y sigue en el puerto. El reloj ya corre, aunque nadie te avise."
+    clip: https://videos.pexels.com/video-files/34221566/14504018_1080_1920_25fps.mp4
+  - grande: "2 MESES"
+    resaltar: "2 MESES"
+    chico: "Importación: 2 meses desde el día siguiente al fin de la descarga del buque (Ley Aduanera, arts. 29 y 30)"
+    narracion: "Tenés dos meses desde que termina la descarga del barco para retirarlo."
+    clip: https://videos.pexels.com/video-files/37656182/15962493_1080_1920_30fps.mp4
+  - grande: "+15 DÍAS"
+    resaltar: "15 DÍAS"
+    chico: "Vencido el plazo, la aduana avisa: 15 días para retirar pagando impuestos · si no, pasa al fisco (art. 32)"
+    narracion: "Después, la aduana te avisa y te da quince días para retirarlo pagando impuestos. Si no, pasa al fisco."
+    clip: https://videos.pexels.com/video-files/8830592/8830592-hd_1080_1920_30fps.mp4
+  - grande: "AVISO EN ESTRADOS"
+    resaltar: "ESTRADOS"
+    chico: "Desde 2026: si en el documento de transporte falta tu nombre o domicilio completo, el aviso se publica en la aduana"
+    narracion: "Ojo: desde dos mil veintiséis, si tu nombre o domicilio en el conocimiento de embarque está incompleto, el aviso se pega en la aduana."
+    clip: https://videos.pexels.com/video-files/6964257/6964257-hd_1080_1920_25fps.mp4
+  - grande: "DESCARGA + 2 MESES"
+    resaltar: "DESCARGA"
+    chico: "Pedí el borrador del BL, revisá razón social y domicilio, y anotá la fecha límite con tu agente aduanal"
+    narracion: "Revisá el borrador del conocimiento y anotá tu fecha: descarga más dos meses."
+    clip: https://videos.pexels.com/video-files/7479663/7479663-hd_720_1280_29fps.mp4
+  - grande: "ANOTÁ LA FECHA"
+    resaltar: "FECHA"
+    chico: "Seguí Logística en 1 Minuto"
+    narracion: "Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/11801945/11801945-hd_1080_1920_30fps.mp4
+descripcion: |
+  CARGA ABANDONADA: 2 meses y te quedan 15 días ⏳
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si importás a México y tu mercancía queda en depósito ante la aduana (recinto fiscal), hay un reloj que corre aunque nadie te avise:
+  · Plazo: en importación, 2 meses para retirarla (Ley Aduanera, art. 29). En tráfico marítimo se cuentan desde el día siguiente a que termina la descarga del buque (art. 30). Exportación: 3 meses. Mercancía peligrosa, perecedera o animales vivos: 3 días.
+  · Después: vencido el plazo, la aduana notifica en el domicilio del documento de transporte y da 15 días para retirar, cumpliendo las regulaciones no arancelarias y pagando los impuestos. Si no, la mercancía pasa a propiedad del fisco (art. 32).
+  · Lo nuevo desde el 1/1/2026 (reforma publicada en el DOF el 19/11/2025): si en el documento de transporte falta el nombre o la razón social completa, el domicilio está incompleto o no te encuentran, la notificación se hace por estrados en la aduana. La reforma que rige desde el 1/1/2027 no cambia estos plazos.
+  · Acción hoy: pedí el borrador del conocimiento de embarque (BL), revisá que el consignatario tenga razón social y domicilio completos, y anotá con tu agente aduanal la fecha límite: fin de la descarga + 2 meses.
+
+  Información general, no es asesoría legal: confirmá tu caso con tu agente aduanal.
+
+  Seguí Logística en 1 Minuto: un concepto nuevo cada día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: Cemrecan Yurtman, TwoSix ZeroFive, Nataliya Vaitkevich, Mikhail Nilov, Nadezhda Moryak y Mike Hongkong 2 (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #AduanaMexico #ComercioExterior #Importacion
+fuentes:
+  - https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
+  - https://mley.mx/LAdua/articulo/29/
+  - https://mexico.justia.com/federales/leyes/ley-aduanera/titulo-segundo/capitulo-ii/
+  - https://mley.mx/LAdua/articulo/32/
+  - https://dof.gob.mx/nota_detalle_popup.php?codigo=5773357
+  - https://sidof.segob.gob.mx/notas/docFuente/5802077
+creditos:
+  - https://www.pexels.com/video/large-cargo-ship-at-dock-with-crane-operations-34221566/
+  - https://www.pexels.com/video/efficient-container-yard-crane-operation-37656182/
+  - https://www.pexels.com/video/person-marking-a-calendar-with-highlighter-8830592/
+  - https://www.pexels.com/video/a-man-checking-the-documents-6964257/
+  - https://www.pexels.com/video/calendar-with-circle-marks-on-the-date-7479663/
+  - https://www.pexels.com/video/vehicle-loading-container-in-warehouse-11801945/
