@@ -1,0 +1,74 @@
+titulo: "RUTA CRUZADA: tu camión de reparto paga kilómetros de más 🚚"
+formato: short
+serie: "Problemas reales"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Revisar una ruta de reparto en dos minutos: dibujarla en el mapa y, si dos tramos se cruzan (forman una X), invertir el orden de las paradas que quedan entre esos dos tramos; el recorrido más corto nunca se cruza a sí mismo."
+  util: 4
+  llamativo: 4
+  gancho: "Tu camión de reparto hace kilómetros de más, y los pagás en combustible y horas."
+  aprendi: "Que hay una propiedad demostrada de la ruta óptima que cualquiera puede controlar a ojo: el recorrido más corto no se cruza a sí mismo (Larson y Odoni, Urban Operations Research, MIT), y que la corrección es mecánica: invertir el orden de las paradas entre los dos tramos que se cruzan (el movimiento 2-opt). Y la escala: para UPS, una sola milla menos por chofer por día vale hasta USD 50 millones al año."
+  referencia: "Regla 22, vidIQ outliers en Shorts en español ('rutas de reparto optimizar entregas'): 'Ahorra combustible con Google Maps' (El Canal De Borti, 14x, 31 s) y 'Dijkstra contra A* en las calles de Sevilla' (13x). Mecanismo tomado, sin copiar texto ni imágenes: un truco concreto de mapa que ahorra plata, explicado sobre el mapa en menos de 35 s, con la regla en la escena 3 y la cosa en las dos primeras palabras del título."
+escenas:
+  - grande: "RUTA CRUZADA"
+    resaltar: "CRUZADA"
+    chico: "Reparto: el orden de las paradas decide cuántos kilómetros pagás"
+    narracion: "Tu camión de reparto hace kilómetros de más, y los pagás en combustible y horas."
+    clip: https://videos.pexels.com/video-files/40162142/17154367_1080_1920_24fps.mp4
+  - grande: "1 MILLA = 50 MILLONES"
+    resaltar: "50 MILLONES"
+    chico: "UPS: una milla menos por chofer por día vale hasta USD 50 millones al año (estimación de la empresa)"
+    narracion: "UPS calcula que una sola milla menos por chofer por día le vale hasta cincuenta millones de dólares al año."
+    clip: https://videos.pexels.com/video-files/6405950/6405950-hd_1080_1920_25fps.mp4
+  - grande: "SIN CRUCES"
+    resaltar: "SIN CRUCES"
+    chico: "La ruta más corta nunca se cruza a sí misma (Larson y Odoni, MIT; distancia en línea recta)"
+    narracion: "La regla de los matemáticos de rutas: el recorrido más corto nunca se cruza a sí mismo."
+    clip: https://videos.pexels.com/video-files/6170781/6170781-hd_1080_1920_25fps.mp4
+  - grande: "DESARMÁ LA X"
+    resaltar: "X"
+    chico: "Dibujá la ruta en el mapa · si dos tramos se cruzan, invertí el orden de las paradas entre ellos"
+    narracion: "Hoy dibujá tu ruta en el mapa: si dos tramos forman una X, invertí el orden de las paradas entre ellos."
+    clip: https://videos.pexels.com/video-files/3139865/3139865-hd_720_1280_30fps.mp4
+  - grande: "MAPA ANTES QUE CAMIÓN"
+    resaltar: "MAPA"
+    chico: "En calles reales, confirmá contramanos y horarios de entrega antes de cambiar la ruta"
+    narracion: "Ojo con las calles de una mano: confirmá el tramo nuevo antes de salir."
+    clip: https://videos.pexels.com/video-files/36067582/15295826_1080_1920_24fps.mp4
+  - grande: "SIN CRUCES = MENOS KM"
+    resaltar: "SIN CRUCES"
+    chico: "Seguí Logística en 1 Minuto"
+    narracion: "Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/7362668/7362668-hd_1080_1920_24fps.mp4
+descripcion: |
+  RUTA CRUZADA: tu camión de reparto paga kilómetros de más 🚚
+
+  El orden de las paradas de una ruta de reparto (en México, ruta de entrega) decide cuántos kilómetros pagás en combustible y horas de chofer.
+  · La escala: UPS estima que una sola milla menos por chofer por día le vale hasta USD 50 millones al año (Transport Topics, 2016; Fortune, 2014).
+  · La regla: el recorrido más corto entre varios puntos nunca se cruza a sí mismo (Larson y Odoni, Urban Operations Research, MIT). Si dos tramos se cruzan, cambiarlos por dos que no se crucen acorta el recorrido.
+  · Acción hoy: dibujá la ruta del día en el mapa. Si dos tramos forman una X, invertí el orden de las paradas que quedan entre esos dos tramos (es el método "2-opt" que usan los programas de ruteo).
+  · Ojo: la regla vale para distancias en línea recta. En calles reales, confirmá contramanos, giros y horarios de entrega antes de cambiar la ruta.
+
+  Seguí Logística en 1 Minuto: un concepto nuevo cada día.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Imágenes de stock de Pexels: Sandin Redzo, Pavel Danilyuk, Tima Miroshnichenko, Matheus Bertelli, Airam Dato-on y otros (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #RutasDeReparto #UltimaMilla #Transporte
+fuentes:
+  - https://ttnews.com/articles/ups-routing-program-orion-helps-drivers-trim-miles-reduce-costs
+  - https://fortune.com/2014/07/25/the-shortest-distance-between-two-points-at-ups-its-complicated/
+  - https://web.mit.edu/course/other/urban_or_book/OldFiles/www/book/chapter6/6.4.7.html
+  - https://en.wikipedia.org/wiki/2-opt
+creditos:
+  - https://www.pexels.com/video/downtown-urban-street-with-delivery-truck-40162142/
+  - https://www.pexels.com/video/delivery-man-in-a-truck-6405950/
+  - https://www.pexels.com/video/female-driver-setting-up-gps-on-smartphone-6170781/
+  - https://www.pexels.com/video/man-driving-using-maps-on-the-phone-3139865/
+  - https://www.pexels.com/video/driving-through-busy-urban-traffic-scene-36067582/
+  - https://www.pexels.com/video/a-delivery-man-leaves-the-package-infront-of-the-door-7362668/
