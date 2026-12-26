@@ -17,7 +17,7 @@ escenas:
     resaltar: "ROTO"
     chico: "Reclamo a la paquetería: el plazo corre antes de que te enteres"
     narracion: "Tu cliente recibió el paquete roto. Si reclamás tarde, la paquetería no te paga nada."
-    clip: https://videos.pexels.com/video-files/7362808/7362808-hd_1080_1920_24fps.mp4
+    clip: https://videos.pexels.com/video-files/6994932/6994932-hd_1080_1920_30fps.mp4
   - grande: "DHL: 30 DÍAS"
     resaltar: "30 DÍAS"
     chico: "DHL Express: 30 días desde que ACEPTÓ el envío, no desde la entrega (condiciones de transporte, sección 7)"
@@ -42,7 +42,7 @@ escenas:
     resaltar: "RELOJ"
     chico: "Seguí Logística en 1 Minuto"
     narracion: "Seguí Logística en 1 Minuto."
-    clip: https://videos.pexels.com/video-files/6994932/6994932-hd_1080_1920_30fps.mp4
+    clip: https://videos.pexels.com/video-files/6342199/6342199-hd_1080_1920_24fps.mp4
 descripcion: |
   PAQUETE ROTO: DHL te da 30 días desde que lo retira ⏳
 
@@ -65,9 +65,9 @@ fuentes:
   - https://mydhlplus.dhl.com/content/dam/downloads/global/en/t-c/terms_conditions_of_carriage_en-2024.pdf.coredownload.pdf
   - https://assets.ups.com/adobe/assets/urn:aaid:aem:90a58d70-5608-4385-baf8-da3503a67171/original/as/claims-legal-action-us-en.pdf
 creditos:
-  - https://www.pexels.com/video/a-dolly-shot-of-packages-on-the-front-door-7362808/
   - https://www.pexels.com/video/delivery-man-in-a-truck-6405950/
   - https://www.pexels.com/video/a-delivery-man-leaves-the-package-infront-of-the-door-7362668/
   - https://www.pexels.com/video/a-man-checking-the-peanut-styrofoam-of-a-packaging-7308366/
   - https://www.pexels.com/video/man-taking-photo-of-the-package-7287302/
   - https://www.pexels.com/video/bunch-of-packages-on-front-door-6994932/
+  - https://www.pexels.com/video/woman-packing-a-cardboard-box-6342199/
