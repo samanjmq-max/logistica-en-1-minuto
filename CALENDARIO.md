@@ -67,7 +67,7 @@ Datos de la semana 21–27/12: **YouTube dejó de repartir los Shorts del canal.
 
 La prueba "reloj que corre" sigue una semana más con el mismo esquema (día por medio) porque la del 28/12 al 3/1 se mide recién el 4/1 y con poco reparto la muestra queda chica. **El banco de temas de las series 1 a 3 quedó vacío** (lo que sigue en Pendiente se pasó por no ser útil): estos son temas nuevos, todos para **quien importa o vende en México o EE. UU.** (lo que mejor retuvo: 063, 061, 030) y ninguno de cuenta de depósito (lo peor: 039, 056). Plazos y cifras se verifican en fuente oficial al producir; si no se pueden verificar, se cambia el tema por otro de la misma lista o una noticia con fecha.
 
-1. 4/1: 040 OTIF WALMART (serie 2; ya producido el 28/12 por la tarea diaria).
+1. 4/1: 040 OTIF WALMART (serie 2; ya producido el 28/12 por la tarea diaria). **[programado 4/1 19:00 por vidIQ, 29,3 s; apertura 20654631, nunca usada para abrir]**
 2. 5/1 **[reloj]**: 067 noticia (serie 1). Si el SAT publicó hasta el 31/12 las reglas del embargo por valor que dejó pendientes la reforma de la Ley Aduanera (ver 063), ese es el tema: qué mercancías y qué porcentajes. Si no, otra noticia de comercio exterior de México o EE. UU. que empiece en enero de 2027, con fecha y fuente oficial.
 3. 6/1: 068 T-MEC SIN CERTIFICADO (serie 3, sin reloj), desde **quien vende de México a EE. UU.**: qué datos lleva la certificación de origen del T-MEC y qué pasa si falta (paga el arancel completo). Fuente: texto del T-MEC (cap. 5) y CBP.
 4. 7/1 **[reloj]**: 069 FACTURA DE DEMURRAGE en EE. UU. (serie 2): la regla de la FMC (46 CFR 541): la naviera tiene 30 días para facturar, vos al menos 30 para disputar, y sin un dato obligatorio no hay que pagar (ya verificado para el L05; reconfirmar).
