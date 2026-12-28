@@ -1,0 +1,76 @@
+titulo: "OTIF WALMART: llegás un día antes y te multan ⏰"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Calcular su OTIF (pedidos entregados en la fecha pactada Y completos ÷ total de pedidos), saber que Walmart pide 90 % a tiempo y 95 % completo y descuenta 3 % del costo de lo que falla, y que llegar antes también cuenta como falla: turno para la fecha exacta y nada de despachos incompletos."
+  util: 5
+  llamativo: 4
+  gancho: "Tu camión llega a Walmart un día antes y te descuentan plata, igual que si llegara tarde."
+  aprendi: "Que para Walmart llegar antes de la fecha es tan malo como llegar tarde (le genera sobrestock: 'One day early? That's a fine, too', Bloomberg/IndustryWeek), y que la meta se bajó en febrero de 2024 de 98 % a 90 % a tiempo y 95 % completo, pero la multa sigue siendo 3 % del costo de lo que no llegó en fecha o completo. El error típico es medir solo 'entregas a tiempo' sin mirar si el pedido llegó completo: el OTIF exige las dos cosas en el mismo pedido."
+  referencia: "Regla 22, outliers de vidIQ en Shorts en español ('entregas a tiempo proveedor multa Walmart OTIF'): rinden los videos que explican una regla oculta de una empresa conocida desde el que la sufre ('¿Por qué UPS evita dar vuelta a la izquierda?', AhoraEntiendo3D, 220x, 43 s; la 'estafa' de precios de Walmart México, Pöhls, 22x). Mecanismo tomado (sin copiar texto ni imágenes): marca conocida en las dos primeras palabras, una regla que contradice el sentido común (llegar antes también se multa), la plata en la escena 2 y reloj en el título (la fecha de entrega), para la prueba 'reloj que corre'."
+escenas:
+  - grande: "OTIF WALMART"
+    resaltar: "OTIF"
+    chico: "Llegaste un día antes… y te descuentan igual que si llegabas tarde"
+    narracion: "Tu camión llega a Walmart un día antes y te descuentan plata. Igual que si llegara tarde."
+    clip: https://videos.pexels.com/video-files/20654631/20654631-hd_1080_1920_30fps.mp4
+  - grande: "MULTA: 3 %"
+    resaltar: "3 %"
+    chico: "3 % del costo de la mercadería que no llegó en fecha o completa"
+    narracion: "La multa es el tres por ciento del costo de lo que no llegó en fecha o completo."
+    clip: https://videos.pexels.com/video-files/34479230/14610575_1080_1920_24fps.mp4
+  - grande: "90 % A TIEMPO"
+    resaltar: "90 %"
+    chico: "Meta desde febrero de 2024: 90 % a tiempo · 95 % completo"
+    narracion: "Desde 2024, Walmart pide noventa por ciento de entregas a tiempo y noventa y cinco por ciento completas."
+    clip: https://videos.pexels.com/video-files/4292301/4292301-hd_1280_720_50fps.mp4
+  - grande: "A TIEMPO Y COMPLETO"
+    resaltar: "Y COMPLETO"
+    chico: "OTIF = pedidos en fecha Y completos ÷ total de pedidos"
+    narracion: "Medí tu OTIF: pedidos que llegaron en la fecha y completos, dividido el total de pedidos."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+  - grande: "TURNO EN LA FECHA"
+    resaltar: "FECHA"
+    chico: "Turno para la fecha pactada (ni antes ni después) y nada de despachos incompletos"
+    narracion: "Si da menos de noventa, pedí turno para la fecha pactada, no antes, y no despaches incompleto."
+    clip: https://videos.pexels.com/video-files/8830592/8830592-hd_1080_1920_30fps.mp4
+  - grande: "NI ANTES NI DESPUÉS"
+    resaltar: "NI DESPUÉS"
+    chico: "Seguí Logística en 1 Minuto"
+    narracion: "Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/20654627/20654627-hd_1080_1920_30fps.mp4
+descripcion: |
+  OTIF WALMART: llegás un día antes y te multan ⏰
+  📗 Guía + planilla para armar tu primer depósito: https://go.hotmart.com/U108348887Q?dp=1
+
+  OTIF = On Time In Full: el pedido tiene que llegar en la fecha pactada Y completo. Es el indicador con el que Walmart mide a sus proveedores en EE. UU.
+  · Meta desde el 1/2/2024: 90 % de entregas a tiempo y 95 % completas (antes era 98 % para las dos). Fuente: Logistics Management / Supply Chain 24/7.
+  · Multa: 3 % del costo de la mercadería que no llegó en fecha o completa (Bloomberg, FreightWaves).
+  · Llegar antes de la fecha también es falla: genera sobrestock en el centro de distribución.
+  · Cómo medirte: pedidos que llegaron en la fecha y completos ÷ total de pedidos. Ojo: 95 % a tiempo y 95 % completos puede dar hasta 90 % de OTIF, porque no siempre fallan los mismos pedidos.
+  · Qué hacer: pedir turno para la fecha pactada (ni antes ni después) y no despachar pedidos incompletos.
+  Las condiciones exactas dependen de tu contrato y del tipo de flete (prepagado o recolectado): confirmalas en el portal de proveedores. Otras cadenas usan indicadores parecidos.
+
+  Seguí Logística en 1 Minuto: un concepto nuevo cada día.
+
+  Imágenes de stock de Pexels: Eric Skaggs, Jonathan David, Nataliya Vaitkevich y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #OTIF #ProveedoresWalmart #IndicadoresLogisticos
+fuentes:
+  - https://www.supplychain247.com/article/walmart-slashes-otif-supplier-shipment-requirements/motor
+  - https://www.logisticsmgmt.com/article/walmart_reduces_carrier_requirements_for_otif_shipments/OTIF
+  - https://www.industryweek.com/supply-chain/fined-arriving-early-wal-mart-puts-its-suppliers-notice
+  - https://www.supplychaindive.com/news/Walmart-supplier-fine-logistics-delivery-OTIF-risk/446948/
+  - https://www.freightwaves.com/news/walmart-tightens-on-time-in-full-requirements
+  - https://www.shipcalm.com/?p=3238
+creditos:
+  - https://www.pexels.com/video/an-aerial-view-of-a-truck-and-trailer-20654631/
+  - https://www.pexels.com/video/refrigerated-truck-at-loading-bay-during-twilight-34479230/
+  - https://www.pexels.com/video/a-man-dragging-a-pallet-cart-4292301/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+  - https://www.pexels.com/video/person-marking-a-calendar-with-highlighter-8830592/
+  - https://www.pexels.com/video/a-truck-is-parked-in-front-of-a-building-20654627/

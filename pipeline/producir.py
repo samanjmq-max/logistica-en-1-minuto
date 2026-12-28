@@ -39,7 +39,7 @@ PRONUNCIA = {
     "IVA": "iva", "IMESI": "imesi", "UPS": "u pe ese", "EMS": "e eme ese",
     "T-MEC": "te mec", "eBay": "ibei", "Houston": "jiuston", "import charges": "ímport charyis",
     "import duty": "ímport diuti", "duties paid": "diutis peid",
-    "DTA": "de te a",
+    "DTA": "de te a", "OTIF": "o tif", "Walmart": "uólmart",
 }
 
 
