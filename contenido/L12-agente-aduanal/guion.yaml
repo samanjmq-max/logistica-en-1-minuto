@@ -1,0 +1,307 @@
+titulo: "AGENTE ADUANAL: si se equivoca, la multa también la pagás vos 🧾"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Elegir y controlar a su agente aduanal en México (o customs broker en EE. UU.) con 6 preguntas, una cotización desglosada y la revisión del pedimento, sabiendo que desde 2026 un error de clasificación también lo paga el importador."
+  util: 5
+  llamativo: 4
+  gancho: "Elegiste el agente aduanal más barato para ahorrarte cien dólares, y un error en el pedimento te puede costar más de cinco mil. Y desde 2026, esa cuenta también te llega a vos."
+  aprendi: "Que la reforma de la Ley Aduanera vigente desde el 1/1/2026 eliminó las excluyentes de responsabilidad del agente: agente, agencia e importador responden juntos por lo declarado, y el importador queda como primer responsable. Que la patente ahora dura 20 años con certificación cada 3, y se extingue si el agente hace menos de 10 despachos en 6 meses. Que el agente está obligado a identificar a su cliente y armar un expediente (si no te pide papeles, es mala señal). Que la multa por omitir impuestos es del 130 al 150 % de lo omitido. Que en México se puede despachar sin agente, pero una empresa necesita un representante legal acreditado ante el SAT con relación laboral, y que en EE. UU. no hay obligación legal de contratar customs broker: el importador puede presentar su propia entrada, y el broker necesita un poder (CBP Form 5291 u otro equivalente)."
+  referencia: "Regla 22 sin copiar texto (vidIQ youtube_search 'agente aduanal' por vistas desde el 1/12/2025, 5 créditos; WebSearch). Lo que rinde en el nicho: podcasts largos con agentes aduanales ('lo que nadie te cuenta', 'cómo gana dinero un agente aduanal', 'el error que cuesta pagar 300 % extra'), historias de 'mi compra se quedó en la aduana' y notas sobre la reforma aduanera 2026. Casi nadie lo cuenta desde el que contrata, con números y la reforma. Mecanismos: plata con contraste en el primer cuadro (ahorrás 100, pagás 5.300), desmentir una creencia ('si se equivoca, paga él'), noticia con fecha y fuente oficial (reforma 2026), lista numerada de preguntas, ejemplo con cuenta a mitad y errores numerados."
+miniatura:
+  arriba: "SE EQUIVOCA ÉL, PAGÁS VOS"
+  abajo: "Agente aduanal: qué hace, cuánto cobra y cómo elegirlo"
+escenas:
+  - capitulo: "Se equivoca él, pagás vos"
+    grande: "AGENTE ADUANAL: AHORRÁS 100, PAGÁS 5.300"
+    resaltar: "5.300"
+    chico: "Un error de clasificación en el pedimento: impuestos omitidos + multa (USD, ejemplo de este video)"
+    narracion: "Elegiste el agente aduanal más barato para ahorrarte cien dólares de honorarios. Y una sola fracción arancelaria mal puesta en el pedimento te puede costar más de cinco mil trescientos dólares."
+    clip: https://videos.pexels.com/video-files/5658160/5658160-hd_1920_1080_24fps.mp4
+  - grande: "DESDE 2026: RESPONDEN LOS DOS"
+    resaltar: "LOS DOS"
+    chico: "Reforma de la Ley Aduanera de México, vigente desde el 1/1/2026: se eliminaron las excluyentes de responsabilidad"
+    narracion: "Y si pensabas que esa plata la pone el agente porque el error fue suyo, desde el primero de enero de dos mil veintiséis eso cambió. En México, el agente y vos responden juntos por lo que dice el pedimento."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "Qué hace · cuánto cobra · qué cambió en 2026 · ejemplo con números · 6 preguntas para elegirlo · encargo conferido · sin agente · EE. UU. · 7 errores"
+    narracion: "En este video vas a ver qué hace un agente aduanal, cuánto cobra y qué te tiene que cotizar, qué cambió con la reforma, un ejemplo con números, seis preguntas para elegirlo, si podés importar sin agente, cómo funciona en Estados Unidos, y siete errores que se pagan caro."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - capitulo: "Qué hace un agente aduanal"
+    grande: "AGENTE ADUANAL = TU REPRESENTANTE ANTE LA ADUANA"
+    resaltar: "TU REPRESENTANTE"
+    chico: "Persona física con patente otorgada por Hacienda · en Uruguay y Argentina se llama despachante de aduana"
+    narracion: "El agente aduanal es una persona con patente del gobierno que hace el despacho de tu mercadería en tu nombre. En Uruguay y en Argentina, la misma figura se llama despachante de aduana."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "CLASIFICA, CALCULA, TRANSMITE"
+    resaltar: "CLASIFICA"
+    chico: "Fracción arancelaria · régimen · valor · impuestos (arancel, DTA, IVA) · permisos · pedimento electrónico"
+    narracion: "Su trabajo tiene tres partes. Clasifica tu producto, o sea, le asigna la fracción arancelaria. Calcula los impuestos según esa fracción y el valor. Y transmite el pedimento, que es la declaración electrónica de tu importación."
+    clip: https://videos.pexels.com/video-files/8454311/8454311-hd_2048_1080_25fps.mp4
+  - grande: "Y REVISA LOS PERMISOS"
+    resaltar: "PERMISOS"
+    chico: "Regulaciones y restricciones no arancelarias: normas, permisos previos, certificados de origen"
+    narracion: "Además revisa que tu mercadería cumpla los permisos y las normas que le tocan, y que tengas el certificado de origen si querés pagar menos arancel por un tratado."
+    clip: https://videos.pexels.com/video-files/10455400/10455400-hd_1920_1080_30fps.mp4
+  - grande: "LA FRACCIÓN DECIDE TODO"
+    resaltar: "FRACCIÓN"
+    chico: "De la fracción salen la tasa del arancel, los permisos y si aplica un tratado"
+    narracion: "De esas tareas, la que más plata mueve es la clasificación. Porque de la fracción sale la tasa del arancel, salen los permisos y sale si te corresponde un tratado. Una fracción equivocada cambia toda la cuenta. Por eso es lo primero que tenés que revisar vos."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1920_1080_24fps.mp4
+  - grande: "VERDE O RECONOCIMIENTO"
+    resaltar: "RECONOCIMIENTO"
+    chico: "Con el pedimento pagado, el mecanismo de selección automatizado decide si la carga sale o se revisa"
+    narracion: "Con el pedimento pagado, la carga pasa por el mecanismo de selección automatizado. O sale directo, o le toca reconocimiento, que es la revisión física. En ese caso, el agente presenta la mercadería y acompaña la revisión. Por eso conviene que conozca bien esa aduana."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - capitulo: "Cuánto cobra un agente aduanal"
+    grande: "NO HAY TARIFA OFICIAL"
+    resaltar: "NO HAY"
+    chico: "Los honorarios se pactan con cada agente: pedí la cotización por escrito"
+    narracion: "¿Y cuánto cobra? En México no hay una tarifa oficial. Los honorarios se pactan con cada agente, así que lo primero es pedir la cotización por escrito."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "3.000 A 8.000 PESOS POR PEDIMENTO"
+    resaltar: "3.000 A 8.000"
+    chico: "Estimación de Camtom (2026) para una importación definitiva estándar · unos 150 a 400 USD al tipo de cambio FIX del 24/12/2026"
+    narracion: "Como referencia, una estimación de mercado habla de tres mil a ocho mil pesos mexicanos por pedimento en una importación común. Eso es más o menos de ciento cincuenta a cuatrocientos dólares. Otros cobran un porcentaje del valor de la mercadería, con un mínimo. Y los que importan mucho negocian por volumen."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "HONORARIOS ≠ CUENTA DE GASTOS"
+    resaltar: "≠"
+    chico: "Honorarios: su trabajo · cuenta de gastos: lo que paga por vos (impuestos, prevalidación, maniobras, almacenaje)"
+    narracion: "Y ojo, que la factura tiene dos partes. Los honorarios, que son su trabajo. Y la cuenta de gastos, que es lo que el agente paga por vos: los impuestos, la prevalidación, las maniobras y el almacenaje. Los impuestos nunca están dentro de los honorarios."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - grande: "PEDÍ EL DESGLOSE Y LA FACTURA"
+    resaltar: "DESGLOSE"
+    chico: "Cada renglón con su comprobante · desde 2026, el agente que no emite el CFDI por sus servicios arriesga una multa de 69.900 a 109.870 pesos"
+    narracion: "Pedí que te desglose cada renglón con su comprobante, y que te dé factura de sus honorarios. Desde dos mil veintiséis, el agente que no la emite arriesga una multa de casi setenta mil a ciento diez mil pesos."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+  - capitulo: "Qué cambió en 2026"
+    grande: "LEY ADUANERA 2026"
+    chico: "Decreto publicado en el DOF el 19/11/2025 · vigente desde el 1/1/2026"
+    narracion: "Y lo que viene ahora es lo que más plata te puede costar, porque cambió hace menos de un año. La reforma de la Ley Aduanera se publicó en noviembre de dos mil veinticinco y rige desde el primero de enero."
+    clip: https://videos.pexels.com/video-files/30522941/13076305_1920_1080_60fps.mp4
+  - grande: "ADIÓS A LAS EXCLUYENTES"
+    resaltar: "EXCLUYENTES"
+    chico: "Antes, el agente podía librarse si el error venía de los datos del cliente · ahora agente, agencia e importador responden juntos"
+    narracion: "Antes, el agente podía librarse de responder si demostraba que el error venía de los datos que le diste vos. Esas excluyentes se eliminaron. Ahora el agente, la agencia y el importador responden juntos por lo que se declara."
+    clip: https://videos.pexels.com/video-files/7646683/7646683-hd_1920_1080_25fps.mp4
+  - grande: "VOS SOS EL PRIMER RESPONSABLE"
+    resaltar: "PRIMER"
+    chico: "El importador responde por la veracidad de lo declarado y el pago de los impuestos · la manifestación de valor electrónica es obligación tuya"
+    narracion: "Pero no te confundas: el primer responsable sos vos, el importador. El agente responde con vos, no en tu lugar. Y hay cosas que son solo tuyas, como la manifestación de valor electrónica, o los papeles que demuestran de dónde salió la plata con la que pagaste la compra."
+    clip: https://videos.pexels.com/video-files/7018674/7018674-hd_2048_1080_25fps.mp4
+  - grande: "PATENTE: 20 AÑOS"
+    resaltar: "20 AÑOS"
+    chico: "Prorrogable · certificación cada 3 años · se extingue con menos de 10 despachos en 6 meses · también para las patentes ya otorgadas"
+    narracion: "La reforma también le puso fecha a la patente: veinte años, prorrogables. El agente tiene que certificarse cada tres años, y la patente se extingue si en seis meses hace menos de diez despachos. Las patentes que ya existían también quedaron con ese plazo."
+    clip: https://videos.pexels.com/video-files/6618038/6618038-hd_1920_1080_24fps.mp4
+  - grande: "TE TIENE QUE PEDIR PAPELES"
+    resaltar: "PAPELES"
+    chico: "El agente debe identificar a su cliente, revisar su situación fiscal y armar un expediente de cada operación"
+    narracion: "Y ahora el agente está obligado a cerciorarse de quién sos, revisar tu situación fiscal y armar un expediente de cada operación. Si te pide documentos, no es burocracia: es la ley. Si no te pide nada, desconfiá."
+    clip: https://videos.pexels.com/video-files/8731324/8731324-hd_1280_720_25fps.mp4
+  - capitulo: "Ejemplo: 2.000 sudaderas mal clasificadas"
+    grande: "2.000 SUDADERAS A GUADALAJARA"
+    resaltar: "2.000"
+    chico: "Valor en aduana: 12.000 FOB + 1.200 flete + 44 seguro = 13.244 USD (ejemplo ilustrativo)"
+    narracion: "Vamos a un ejemplo. Importás dos mil sudaderas de China a Guadalajara. El valor en aduana, con el precio, el flete y el seguro, es de trece mil doscientos cuarenta y cuatro dólares. La tasa que corresponde es del treinta y cinco por ciento."
+    clip: https://videos.pexels.com/video-files/6459985/6459985-hd_1920_1080_25fps.mp4
+  - grande: "35 % → 20 %"
+    resaltar: "20 %"
+    chico: "Supuesto: el agente usa una fracción con tasa más baja · el arancel baja de 4.635,40 a 2.648,80 USD"
+    narracion: "Ahora supongamos que el agente usa una fracción con una tasa más baja, digamos del veinte por ciento. En el pedimento, el arancel baja de cuatro mil seiscientos treinta y cinco a dos mil seiscientos cuarenta y nueve dólares."
+    clip: https://videos.pexels.com/video-files/5116403/5116403-hd_1920_1080_25fps.mp4
+  - grande: "OMITIDO: 2.304,46 USD"
+    resaltar: "2.304,46"
+    chico: "Arancel omitido 1.986,60 + IVA omitido 317,86 (16 % del arancel que faltó)"
+    narracion: "Parece que ahorraste, pero en realidad dejaste de pagar mil novecientos ochenta y siete dólares de arancel, más el IVA sobre esa diferencia. Total omitido: dos mil trescientos cuatro dólares."
+    clip: https://videos.pexels.com/video-files/6961718/6961718-hd_1920_1080_25fps.mp4
+  - grande: "MULTA: 130 % A 150 %"
+    resaltar: "130 % A 150 %"
+    chico: "Ley Aduanera, art. 178, fr. I: sobre las contribuciones omitidas · más actualización y recargos"
+    narracion: "Si la aduana lo detecta, la multa por omitir impuestos va del ciento treinta al ciento cincuenta por ciento de lo omitido. Es decir, de unos tres mil a tres mil cuatrocientos cincuenta y siete dólares, más actualización y recargos."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - grande: "5.300 A 5.760 USD"
+    resaltar: "5.300 A 5.760"
+    chico: "Impuestos omitidos + multa · contra 150 a 400 USD de honorarios"
+    narracion: "Impuestos más multa: entre cinco mil trescientos y cinco mil setecientos sesenta dólares. Por un pedimento que te costó cuatrocientos dólares de honorarios. Por eso el agente no se elige por precio."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  - capitulo: "Cómo elegirlo: 6 preguntas"
+    grande: "SUSCRIBITE: LA PREGUNTA 3 ES LA QUE MÁS AHORRA"
+    resaltar: "PREGUNTA 3"
+    chico: "Un video nuevo de logística y comercio exterior cada semana"
+    narracion: "Si este video te está sirviendo, suscribite, que cada semana sale una guía como esta. Y ahora las seis preguntas para elegir agente. La tercera es la que más plata te ahorra."
+    clip: https://videos.pexels.com/video-files/7580446/7580446-hd_2048_1080_25fps.mp4
+  - grande: "1. ¿PATENTE Y EN QUÉ ADUANAS?"
+    resaltar: "1."
+    chico: "Pedí el número de patente y confirmá que opera en la aduana por donde entra tu carga (Manzanillo, Lázaro Cárdenas, Nuevo Laredo…)"
+    narracion: "Una. ¿Cuál es tu número de patente y en qué aduanas operás? Un agente que no trabaja en la aduana por donde entra tu carga, va a depender de terceros."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - grande: "2. ¿YA DESPACHÓ LO MÍO?"
+    resaltar: "2."
+    chico: "Experiencia en tu tipo de mercadería y en sus permisos y normas"
+    narracion: "Dos. ¿Ya despachaste mercadería como la mía? No es lo mismo importar ropa que alimentos o electrónica: cada rubro tiene sus propios permisos y normas."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - grande: "3. ¿ME DAS LA FRACCIÓN ANTES?"
+    resaltar: "3."
+    chico: "Clasificación por escrito antes de comprar o embarcar: con la tasa, los permisos y si aplica un tratado"
+    narracion: "Tres, la que más ahorra. ¿Me das la fracción por escrito antes de que compre? Con la fracción sabés la tasa y los permisos antes de pagarle al proveedor, y no cuando el barco ya llegó."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "4. ¿COTIZACIÓN DESGLOSADA?"
+    resaltar: "4."
+    chico: "Honorarios, cada gasto por separado y qué pasa si hay reconocimiento"
+    narracion: "Cuatro. ¿Me cotizás desglosado? Honorarios aparte, cada gasto aparte, y qué se cobra si la aduana revisa la carga. Una cotización de un solo número no se puede comparar con otra."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - grande: "5. ¿ME MANDÁS EL PEDIMENTO?"
+    resaltar: "5."
+    chico: "Copia del pedimento y del expediente de cada operación"
+    narracion: "Cinco. ¿Me mandás copia del pedimento y del expediente de cada operación? Si vos respondés por lo declarado, tenés que poder leer lo que se declaró."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - grande: "6. ¿QUÉ TE TENGO QUE MANDAR?"
+    resaltar: "6."
+    chico: "Factura comercial, lista de empaque, conocimiento de embarque, ficha técnica, certificado de origen"
+    narracion: "Y seis. ¿Qué documentos necesitás de mí? El agente serio te va a pedir factura, lista de empaque, conocimiento de embarque y ficha técnica del producto. Si no te pide nada, es la misma señal de alarma de antes."
+    clip: https://videos.pexels.com/video-files/8454311/8454311-hd_2048_1080_25fps.mp4
+  - capitulo: "El encargo conferido"
+    grande: "ENCARGO CONFERIDO"
+    chico: "Autorización electrónica en el portal del SAT, con tu e.firma · sin ella, esa patente no puede transmitir pedimentos a tu nombre"
+    narracion: "Elegido el agente, lo autorizás con el encargo conferido. Se da en el portal del SAT con tu firma electrónica, y el agente lo tiene que aceptar. Sin ese encargo, no puede transmitir pedimentos a tu nombre. Y para darlo, tenés que estar activo en el padrón de importadores."
+    clip: https://videos.pexels.com/video-files/7580446/7580446-hd_2048_1080_25fps.mp4
+  - grande: "¿CAMBIASTE DE AGENTE? REVOCALO"
+    resaltar: "REVOCALO"
+    chico: "Por el mismo portal · un encargo viejo activo es una puerta abierta a tu nombre"
+    narracion: "Y si cambiás de agente, revocá el encargo del anterior por el mismo portal. Un encargo viejo que sigue activo es una puerta abierta para que alguien declare a tu nombre."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - capitulo: "¿Se puede importar sin agente?"
+    grande: "SIN AGENTE: SÍ, CON CONDICIONES"
+    resaltar: "CON CONDICIONES"
+    chico: "Ley Aduanera, art. 40: una empresa despacha con un representante legal acreditado ante el SAT, mexicano, con relación laboral y experiencia"
+    narracion: "¿Se puede importar en México sin agente? Sí, pero con condiciones. Una empresa necesita un representante legal acreditado ante el SAT, que sea mexicano, empleado de la empresa y con experiencia en comercio exterior."
+    clip: https://videos.pexels.com/video-files/27153000/12085760_1920_1080_25fps.mp4
+  - grande: "¿TE CONVIENE? CASI NUNCA AL ARRANCAR"
+    resaltar: "CASI NUNCA"
+    chico: "Tenés que asumir sistema, clasificación y toda la responsabilidad del despacho"
+    narracion: "¿Te conviene? Casi nunca al principio. Tenés que tener a esa persona en nómina, el sistema para transmitir y el conocimiento para clasificar. Tiene sentido cuando importás mucho y siempre lo mismo."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - capitulo: "Si importás a Estados Unidos"
+    grande: "EE. UU.: EL BROKER NO ES OBLIGATORIO"
+    resaltar: "NO ES OBLIGATORIO"
+    chico: "USITC: no hay obligación legal de contratar un customs broker · el importador puede presentar su propia entrada"
+    narracion: "¿Y si importás a Estados Unidos? Ahí se llama customs broker, y no es obligatorio. No hay ninguna ley que te obligue a contratarlo: el importador puede presentar su propia declaración."
+    clip: https://videos.pexels.com/video-files/10458402/10458402-hd_1920_1080_30fps.mp4
+  - grande: "EL BROKER NECESITA TU PODER"
+    resaltar: "PODER"
+    chico: "19 CFR 141.46: poder válido antes de actuar (CBP Form 5291 u otro equivalente) · licencia otorgada por CBP"
+    narracion: "Si lo contratás, tiene que tener licencia de la aduana estadounidense, y necesita un poder firmado por vos antes de actuar. Se usa el formulario cinco dos nueve uno, u otro equivalente."
+    clip: https://videos.pexels.com/video-files/7646683/7646683-hd_1920_1080_25fps.mp4
+  - grande: "LISTA OFICIAL DE BROKERS"
+    resaltar: "LISTA OFICIAL"
+    chico: "CBP publica en cbp.gov la lista alfabética de brokers con permiso · confirmá el nombre antes de firmar el poder"
+    narracion: "Y antes de firmar ese poder, verificalo. La aduana de Estados Unidos publica en su sitio la lista de brokers con permiso para operar. Si el nombre que te dieron no aparece, no firmes nada."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - grande: "EL IMPORTADOR RESPONDE IGUAL"
+    resaltar: "RESPONDE IGUAL"
+    chico: "El importador debe usar 'cuidado razonable' al declarar, clasificar y valuar · honorarios del broker: precio pactado, sin tarifa oficial"
+    narracion: "Y la regla es parecida a la de México: el importador tiene que actuar con cuidado razonable al clasificar y valuar, aunque lo haga el broker. Los honorarios también se pactan libremente, así que pedí cotización desglosada."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - capitulo: "7 errores que se pagan caro"
+    grande: "ERROR 1: ELEGIR POR PRECIO"
+    resaltar: "ERROR 1"
+    chico: "Los honorarios son lo más chico de la cuenta: un error de clasificación cuesta más que años de honorarios"
+    narracion: "Y ahora, los siete errores. Uno: elegir solo por precio. Como viste en el ejemplo, los honorarios son lo más chico de toda la cuenta."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "ERRORES 2 Y 3"
+    chico: "2. Creer que si se equivoca, paga él · 3. Mandar una factura con la descripción vaga ('ropa', 'repuestos', 'accesorios')"
+    narracion: "Dos: creer que si el agente se equivoca, paga él solo. Desde dos mil veintiséis respondés con él. Tres: mandar una factura con una descripción vaga. Con 'ropa' o 'repuestos' nadie puede clasificar bien: hacen falta material, uso y composición."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "ERRORES 4 Y 5"
+    chico: "4. Pedir la fracción cuando la carga ya llegó · 5. No leer la copia del pedimento"
+    narracion: "Cuatro: pedir la fracción cuando la carga ya está en el puerto, cuando ya no podés cambiar de proveedor ni de producto. Cinco: no leer el pedimento. Revisá al menos tres cosas: la fracción, el valor y la tasa."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - grande: "ERRORES 6 Y 7"
+    chico: "6. Mezclar honorarios con impuestos y no pedir comprobantes · 7. Dejar activos encargos conferidos de agentes que ya no usás"
+    narracion: "Seis: pagar un solo número sin separar honorarios de impuestos, y sin pedir comprobantes. Y siete, el que más se repite: dejar activo el encargo de un agente con el que ya no trabajás. Si alguien transmite un pedimento con tu nombre, la primera puerta que golpea la aduana es la tuya."
+    clip: https://videos.pexels.com/video-files/6898009/6898009-hd_1920_1080_25fps.mp4
+  - capitulo: "Resumen"
+    grande: "FRACCIÓN ANTES, PEDIMENTO DESPUÉS"
+    resaltar: "ANTES"
+    chico: "Pedí la fracción por escrito antes de comprar y leé el pedimento después de cada importación"
+    narracion: "Resumen: el agente no se elige por precio. Pedile la fracción por escrito antes de comprar, y leé el pedimento después. En la descripción te dejo una guía con una planilla para comparar cotizaciones."
+    clip: https://videos.pexels.com/video-files/5658160/5658160-hd_1920_1080_24fps.mp4
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Elegiste el agente aduanal más barato y un error de clasificación en el pedimento te puede costar más de 5.300 dólares. Y desde 2026, en México esa cuenta también te llega a vos. En este video: qué hace un agente aduanal, cuánto cobra (honorarios y cuenta de gastos), qué cambió con la reforma de la Ley Aduanera, un ejemplo con números, 6 preguntas para elegirlo, el encargo conferido, si se puede importar sin agente, cómo funciona el customs broker en EE. UU. y 7 errores. (En Uruguay y Argentina, la misma figura se llama despachante de aduana.)
+
+  Lo que cambió en México (decreto del DOF del 19/11/2025, vigente desde el 1/1/2026):
+  · Se eliminaron las excluyentes de responsabilidad: agente, agencia e importador responden juntos por lo declarado y el pago de impuestos. El importador es el primer responsable.
+  · La patente dura 20 años, prorrogables; certificación cada 3 años; se extingue con menos de 10 despachos en 6 meses.
+  · El agente debe identificar a su cliente, revisar su situación fiscal y armar un expediente de cada operación.
+  · El agente que no emite el CFDI por sus servicios arriesga una multa de 69.900 a 109.870 pesos.
+
+  Ejemplo (ilustrativo; la tasa equivocada es un supuesto): 2.000 sudaderas, valor en aduana 13.244 USD. Tasa correcta 35 % (arancel 4.635,40) contra fracción equivocada al 20 % (2.648,80). Omitido: arancel 1.986,60 + IVA 317,86 = 2.304,46. Multa del 130 al 150 % de lo omitido (Ley Aduanera, art. 178, fr. I): 2.995,80 a 3.456,69. Total: 5.300 a 5.760 USD, más actualización y recargos.
+
+  Honorarios: no hay tarifa oficial. Referencia de mercado (Camtom, 2026): 3.000 a 8.000 pesos por pedimento en una importación definitiva estándar (unos 150 a 400 USD al FIX del 24/12/2026). Los impuestos van aparte.
+
+  Las 6 preguntas: 1) ¿patente y aduanas donde opera? 2) ¿ya despachó mercadería como la tuya? 3) ¿te da la fracción por escrito antes de comprar? 4) ¿cotización desglosada? 5) ¿te manda copia del pedimento y del expediente? 6) ¿qué documentos te pide?
+
+  EE. UU.: no hay obligación legal de contratar un customs broker (USITC); el broker necesita un poder válido (19 CFR 141.46; CBP Form 5291 u otro equivalente) y el importador debe actuar con "reasonable care".
+
+  Datos verificados al 28/12/2026. Información general, no asesoramiento legal ni aduanero: confirmá con un agente aduanal y tu contador.
+
+  Fuentes: DOF (decreto del 19/11/2025), Ley Aduanera (arts. 40, 53, 54, 59, 159, 162, 178), PwC México, EY México, Intertek, The Logistics World, Camtom, Banxico (FIX), USITC, CBP (Customs Broker Guidance), 19 CFR 141.
+
+  Imágenes de stock (Pexels): Pat Whelen, cottonbro studio, Alena Darmel, Kelly, Elements Interactive, Tima Miroshnichenko, Kampus Production, Mikhail Nilov, Pavel Danilyuk, ArtHouse Studio, Toàn BDS y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  #AgenteAduanal #ComercioExterior #Importar #México
+fuentes:
+  - https://www.pwc.com/mx/es/impuestos/novedades-fiscales/decreto-reforma-diversas-disposiciones-ley-aduanera.html
+  - https://www.ey.com/es_mx/technical/tax/boletines-fiscales/reformas-ley-aduanera-para-2026
+  - https://www.intertek.com.mx/siteassets/_media/br_gts_reforma-ley-aduanera_mex_2026.pdf
+  - https://thelogisticsworld.com/comercio-internacional/que-hace-agente-aduanal-mexico-ley-aduanera-2026/
+  - https://camtomx.com/blog/agente-aduanal-que-es-funciones-como-elegir
+  - https://leyes-mx.com/ley_aduanera/40.htm
+  - https://sdv.com.mx/compendio/ley-aduanera/articulo-178/
+  - https://joffroy.com/blog/encargo-conferido-customs-broker-authorization
+  - https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=22-12-2026
+  - https://www.usitc.gov/faq/question/should_i_hire_broker_file_my_documents_customs.htm
+  - https://www.cbp.gov/sites/default/files/assets/documents/2022-Oct/Customs%20Broker%20Guidance%20-%20CBP%20Publication%20%23%202016-0922_1.pdf
+  - https://www.ecfr.gov/current/title-19/chapter-I/part-141
+  - https://www.impo.com.uy/bases/codigo-aduanero/19276-2014
+creditos:
+  - https://www.pexels.com/video/man-looking-at-the-huge-shipping-containers-5658160/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/a-person-typing-on-the-laptop-9218138/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/a-man-and-a-woman-reviewing-documents-8454311/
+  - https://www.pexels.com/video/infrastructure-in-harbor-10455400/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/a-man-calling-while-holding-a-card-6898009/
+  - https://www.pexels.com/video/aerial-view-of-container-ship-docked-at-port-30522941/
+  - https://www.pexels.com/video/a-realtor-explaining-documents-to-his-client-7646683/
+  - https://www.pexels.com/video/a-woman-working-in-a-depot-7018674/
+  - https://www.pexels.com/video/birds-eye-view-of-cargo-containers-6618038/
+  - https://www.pexels.com/video/person-holding-documents-8731324/
+  - https://www.pexels.com/video/close-up-view-of-a-stack-of-clothes-6459985/
+  - https://www.pexels.com/video/a-person-stacking-folded-clothes-5116403/
+  - https://www.pexels.com/video/a-person-folding-denim-jeans-6961718/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/man-using-laptop-while-working-7580446/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/torkham-pakistan-afghanistan-border-and-dry-port-27153000/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/container-ship-in-harbor-10458402/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
