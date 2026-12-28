@@ -37,7 +37,7 @@ escenas:
     resaltar: "FECHA"
     chico: "Turno para la fecha pactada (ni antes ni después) y nada de despachos incompletos"
     narracion: "Si da menos de noventa, pedí turno para la fecha pactada, no antes, y no despaches incompleto."
-    clip: https://videos.pexels.com/video-files/8830592/8830592-hd_1080_1920_30fps.mp4
+    clip: https://videos.pexels.com/video-files/37669830/15969746_1080_1920_30fps.mp4
   - grande: "NI ANTES NI DESPUÉS"
     resaltar: "NI DESPUÉS"
     chico: "Seguí Logística en 1 Minuto"
@@ -57,7 +57,7 @@ descripcion: |
 
   Seguí Logística en 1 Minuto: un concepto nuevo cada día.
 
-  Imágenes de stock de Pexels: Eric Skaggs, Jonathan David, Nataliya Vaitkevich y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+  Imágenes de stock de Pexels: Eric Skaggs, Jonathan David y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
 
   #Shorts #OTIF #ProveedoresWalmart #IndicadoresLogisticos
 fuentes:
@@ -72,5 +72,5 @@ creditos:
   - https://www.pexels.com/video/refrigerated-truck-at-loading-bay-during-twilight-34479230/
   - https://www.pexels.com/video/a-man-dragging-a-pallet-cart-4292301/
   - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
-  - https://www.pexels.com/video/person-marking-a-calendar-with-highlighter-8830592/
+  - https://www.pexels.com/video/large-red-truck-unloading-shipping-container-37669830/
   - https://www.pexels.com/video/a-truck-is-parked-in-front-of-a-building-20654627/
