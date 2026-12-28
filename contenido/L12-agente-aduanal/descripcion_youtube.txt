@@ -1,0 +1,42 @@
+📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+Elegiste el agente aduanal más barato y un error de clasificación en el pedimento te puede costar más de 5.300 dólares. Y desde 2026, en México esa cuenta también te llega a vos. En este video: qué hace un agente aduanal, cuánto cobra (honorarios y cuenta de gastos), qué cambió con la reforma de la Ley Aduanera, un ejemplo con números, 6 preguntas para elegirlo, el encargo conferido, si se puede importar sin agente, cómo funciona el customs broker en EE. UU. y 7 errores. (En Uruguay y Argentina, la misma figura se llama despachante de aduana.)
+
+Capítulos:
+0:00 Se equivoca él, pagás vos
+0:39 Qué hace un agente aduanal
+1:44 Cuánto cobra un agente aduanal
+2:37 Qué cambió en 2026
+3:46 Ejemplo: 2.000 sudaderas mal clasificadas
+4:51 Cómo elegirlo: 6 preguntas
+6:01 El encargo conferido
+6:27 ¿Se puede importar sin agente?
+6:51 Si importás a Estados Unidos
+7:38 7 errores que se pagan caro
+8:28 Resumen
+
+Lo que cambió en México (decreto del DOF del 19/11/2025, vigente desde el 1/1/2026):
+· Se eliminaron las excluyentes de responsabilidad: agente, agencia e importador responden juntos por lo declarado y el pago de impuestos. El importador es el primer responsable.
+· La patente dura 20 años, prorrogables; certificación cada 3 años; se extingue con menos de 10 despachos en 6 meses.
+· El agente debe identificar a su cliente, revisar su situación fiscal y armar un expediente de cada operación.
+· El agente que no emite el CFDI por sus servicios arriesga una multa de 69.900 a 109.870 pesos.
+
+Ejemplo (ilustrativo; la tasa equivocada es un supuesto): 2.000 sudaderas, valor en aduana 13.244 USD. Tasa correcta 35 % (arancel 4.635,40) contra fracción equivocada al 20 % (2.648,80). Omitido: arancel 1.986,60 + IVA 317,86 = 2.304,46. Multa del 130 al 150 % de lo omitido (Ley Aduanera, art. 178, fr. I): 2.995,80 a 3.456,69. Total: 5.300 a 5.760 USD, más actualización y recargos.
+
+Honorarios: no hay tarifa oficial. Referencia de mercado (Camtom, 2026): 3.000 a 8.000 pesos por pedimento en una importación definitiva estándar (unos 150 a 400 USD al FIX del 24/12/2026). Los impuestos van aparte.
+
+Las 6 preguntas: 1) ¿patente y aduanas donde opera? 2) ¿ya despachó mercadería como la tuya? 3) ¿te da la fracción por escrito antes de comprar? 4) ¿cotización desglosada? 5) ¿te manda copia del pedimento y del expediente? 6) ¿qué documentos te pide?
+
+EE. UU.: no hay obligación legal de contratar un customs broker (USITC); el broker necesita un poder válido (19 CFR 141.46; CBP Form 5291 u otro equivalente) y el importador debe actuar con "reasonable care".
+
+Datos verificados al 28/12/2026. Información general, no asesoramiento legal ni aduanero: confirmá con un agente aduanal y tu contador.
+
+Fuentes: DOF (decreto del 19/11/2025), Ley Aduanera (arts. 40, 53, 54, 59, 159, 162, 178), PwC México, EY México, Intertek, The Logistics World, Camtom, Banxico (FIX), USITC, CBP (Customs Broker Guidance), 19 CFR 141.
+
+Imágenes de stock (Pexels): Pat Whelen, cottonbro studio, Alena Darmel, Kelly, Elements Interactive, Tima Miroshnichenko, Kampus Production, Mikhail Nilov, Pavel Danilyuk, ArtHouse Studio, Toàn BDS y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+Música original generada para el canal.
+
+Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+#AgenteAduanal #ComercioExterior #Importar #México
