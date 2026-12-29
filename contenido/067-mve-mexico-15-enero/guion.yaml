@@ -1,0 +1,74 @@
+titulo: "MVE MÉXICO: el 15/1 tu carga no sale sin esto ⏳"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa a México en definitiva, desde el 15/1/2027 tiene que transmitir la manifestación de valor electrónica antes del despacho, factura por factura y con flete y seguro según el Incoterm; la obligación es suya aunque use agente aduanal, así que hoy arma el juego de factura, pago, contrato, flete y seguro de su último pedimento."
+  util: 5
+  llamativo: 4
+  gancho: "¿Importás a México? Desde el 15 de enero, sin la manifestación de valor electrónica, tu carga no se despacha."
+  aprendi: "La fecha para la importación definitiva no es el 1/1 ni el 1/4 o el 1/6 que se anunciaron antes: después de varias prórrogas, la Tercera Resolución de Modificaciones a las RGCE 2026 (DOF, noviembre 2026) la dejó el 15/1/2027 (la temporal, el 1/1), última del calendario. Y aunque el agente aduanal arme el pedimento, la obligación de declarar el valor es del importador (Ley Aduanera, art. 59 fr. III): se declara por factura (COVE), no por totales."
+  referencia: "Mecanismos de la regla 22 y de la prueba 'reloj que corre' (sin copiar texto): fecha límite en el título y en la primera frase; país y sigla en las dos primeras palabras como 063 ADUANA MÉXICO (el mejor de la semana 21–27/12); 'prueba con una importación real' como acción (mecanismo de un Short del nicho, CustomsConsultingGlobal, outlier 4,7x); el hueco: en el nicho el tema está en videos de 12 a 37 minutos para especialistas (Negocios sin Complicaciones, MMadriz) y casi nadie lo dice en 30 s para el importador. Búsqueda con vidIQ (vidiq_youtube_search, 5 créditos)."
+escenas:
+  - grande: "MVE MÉXICO 15/1"
+    resaltar: "15/1"
+    chico: "Importación definitiva: la manifestación de valor pasa a ser electrónica (VUCEM)"
+    narracion: "¿Importás a México? Desde el quince de enero, sin la manifestación de valor electrónica, tu carga no se despacha."
+    clip: https://videos.pexels.com/video-files/37656181/15962487_1080_1920_30fps.mp4
+  - grande: "DEFINITIVA: 15/1"
+    resaltar: "15/1"
+    chico: "Temporal: 1/1/2027 · Definitiva: 15/1/2027 · RGCE 2026, transitorio décimo primero"
+    narracion: "Es la última fecha del calendario del SAT: la importación temporal arranca el primero; la definitiva, el quince."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+  - grande: "RESPONDÉS VOS"
+    resaltar: "VOS"
+    chico: "Declarar el valor es obligación del importador (Ley Aduanera, art. 59 fr. III) · El folio va en el pedimento"
+    narracion: "Y la obligación es del importador, no del agente aduanal: el folio va en el pedimento antes del despacho."
+    clip: https://videos.pexels.com/video-files/6964257/6964257-hd_1080_1920_25fps.mp4
+  - grande: "FACTURA POR FACTURA"
+    resaltar: "FACTURA"
+    chico: "Valor de cada COVE + flete, seguro y demás incrementables según el Incoterm"
+    narracion: "Se declara factura por factura, con el flete y el seguro que sumen según el Incoterm."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "JUNTÁ HOY"
+    resaltar: "HOY"
+    chico: "Factura + pago + contrato + flete + seguro · Seguí Logística en 1 Minuto"
+    narracion: "Hoy tomá tu último pedimento y juntá factura, pago, contrato, flete y seguro. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/6100897/6100897-hd_1080_2048_30fps.mp4
+descripcion: |
+  MVE MÉXICO: el 15/1 tu carga no sale sin esto ⏳
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Noticia con fecha: desde el 15 de enero de 2027, quien importa en definitiva a México tiene que transmitir la manifestación de valor electrónica (MVE) por VUCEM. Es la última fecha del calendario escalonado (importación temporal: 1 de enero de 2027), fijado en la Tercera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2026, transitorio décimo primero (DOF).
+  · Se transmite antes del despacho y su folio se declara en el pedimento.
+  · La obligación de declarar el valor es del importador (Ley Aduanera, art. 59, fr. III), aunque el trámite lo haga el agente aduanal.
+  · Se declara por factura (COVE), con los incrementables (flete, seguro y otros) según el Incoterm.
+  · Acción hoy: tomá tu último pedimento y juntá factura, comprobante de pago, contrato, flete y seguro. Lo que falte, pedíselo al proveedor o al forwarder antes del 15/1.
+
+  Información general, no es asesoría legal: confirmá con tu agente aduanal.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: TwoSix ZeroFive, David Saurik y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #ManifestacionDeValor #AduanaMexico #Importar
+fuentes:
+  - https://dof.gob.mx/nota_detalle_popup.php?codigo=5804604
+  - https://sidof.segob.gob.mx/notas/5804604
+  - https://tradelawadvisor.mx/manifestacion-valor-2026-nuevas-fechas-entrada-vigor/
+  - https://www.csencor.com/tercera-resolucion-de-modificaciones-a-las-rgce-2026-publicacion-en-el-dof-y-modificaciones-a-los-anexos-1-18-21-22-y-29/
+  - https://www.pwc.com/mx/es/impuestos/novedades-fiscales/manifestacion-de-valor.html
+  - https://www.thomsonreuters.com/es-mx/help/onesource-global-trade/manifestacion-electronica-valor-mve/manifestacion-electronica-de-valor-mve.html
+  - https://siemprealdia.co/mexico/fiscal/manifestacion-de-valor-electronica/
+creditos:
+  - https://www.pexels.com/video/industrial-forklift-moving-shipping-containers-37656181/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
+  - https://www.pexels.com/video/a-man-checking-the-documents-6964257/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/a-person-flipping-some-documents-6100897/
