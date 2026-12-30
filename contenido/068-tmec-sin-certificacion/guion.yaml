@@ -1,0 +1,75 @@
+titulo: "T-MEC SIN CERTIFICACIÓN: tu cliente paga el arancel 💸"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si vende de México a EE. UU., sabe que la certificación de origen del T-MEC no tiene formulario (son 9 datos que pueden ir en la factura), que si su cliente ya pagó el arancel tiene 1 año desde la importación para pedir la devolución, y que con una certificación por periodo cubre 12 meses de envíos del mismo producto."
+  util: 5
+  llamativo: 4
+  gancho: "¿Vendés de México a Estados Unidos? Sin la certificación de origen del T-MEC, tu cliente paga el arancel completo."
+  aprendi: "No existe un formulario oficial: CBP dejó de aceptar el viejo formulario 434 del TLCAN y el T-MEC pide solo 9 datos mínimos en cualquier formato (art. 5.2.3 y Anexo 5-A), así que puede ir en la propia factura y la puede firmar el exportador, el productor o el importador. Y lo que casi nadie dice: si la mercancía calificaba y se pagó el arancel por no tener la certificación, el importador puede pedir la devolución hasta 1 año después de la importación (art. 5.11; en EE. UU., 19 U.S.C. 1520(d)). En EE. UU. no se exige para importaciones comerciales de hasta 2.500 USD."
+  referencia: "vidIQ (vidiq_youtube_search, 5 créditos): el Short más fuera de lo normal del nicho fue 'T-MEC: elementos clave de un certificado válido de origen' (Asesoria Arancelaria, outlier 7,8x), mecanismo 'los N datos que debe tener' en menos de 2 min; y 'Exportar a Estados Unidos: 4 cosas que no cuestan' (DELFÍN, 42 s), mecanismo 'desmentir que hace falta un trámite pago'. Tomamos el mecanismo de la lista de datos con número y el de desmentir el formulario, más la plata en el gancho (regla 1). El hueco: ninguno dice el plazo de 1 año para recuperar el arancel ni la certificación por 12 meses."
+escenas:
+  - grande: "T-MEC SIN CERTIFICACIÓN"
+    resaltar: "T-MEC"
+    chico: "De México a EE. UU.: sin certificación de origen, tu cliente paga el arancel normal"
+    narracion: "¿Vendés de México a Estados Unidos? Sin la certificación de origen del T-MEC, tu cliente paga el arancel completo."
+    clip: https://videos.pexels.com/video-files/35210503/14916063_1080_1920_24fps.mp4
+  - grande: "SIN FORMULARIO"
+    resaltar: "SIN"
+    chico: "No hay formato oficial (T-MEC art. 5.2.3) · Puede ir en tu factura · Firma exportador, productor o importador"
+    narracion: "Y no hay formulario oficial: son nueve datos que pueden ir en tu propia factura."
+    clip: https://videos.pexels.com/video-files/6964257/6964257-hd_1080_1920_25fps.mp4
+  - grande: "9 DATOS"
+    resaltar: "9"
+    chico: "Quién certifica · certificador · exportador · productor · importador · descripción y fracción · criterio de origen · periodo · firma y fecha"
+    narracion: "Quién certifica y sus datos, exportador, productor, importador, descripción y fracción, criterio de origen, periodo y firma."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "1 AÑO"
+    resaltar: "1 AÑO"
+    chico: "Si ya pagó: devolución hasta 1 año después de importar (T-MEC art. 5.11 · EE. UU. 19 U.S.C. 1520(d))"
+    narracion: "Si ya pagó, tu cliente tiene un año desde la importación para pedir la devolución."
+    clip: https://videos.pexels.com/video-files/6700011/6700011-hd_1080_1920_25fps.mp4
+  - grande: "12 MESES"
+    resaltar: "12 MESES"
+    chico: "Certificación por periodo: envíos del mismo producto hasta 12 meses · Seguí Logística en 1 Minuto"
+    narracion: "Hoy mandale una certificación por periodo: cubre doce meses de envíos del mismo producto. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/40819369/17440318_1080_1920_60fps.mp4
+descripcion: |
+  T-MEC SIN CERTIFICACIÓN: tu cliente paga el arancel 💸
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si vendés de México a Estados Unidos y tu producto cumple la regla de origen del T-MEC (USMCA), la preferencia arancelaria la pide tu cliente con una certificación de origen. Sin ella, paga el arancel normal.
+  · No hay formulario oficial: el T-MEC pide 9 datos mínimos en cualquier formato (art. 5.2.3 y Anexo 5-A) y pueden ir en tu factura. CBP ya no acepta el viejo formulario 434 del TLCAN.
+  · La puede completar el exportador, el productor o el importador.
+  · Los 9 datos: quién certifica (importador, exportador o productor), certificador, exportador, productor, importador, descripción y fracción arancelaria (6 dígitos), criterio de origen, periodo (si cubre varios envíos) y firma y fecha.
+  · Si ya pagó el arancel: el importador puede pedir la devolución hasta 1 año después de la importación (art. 5.11; en EE. UU., 19 U.S.C. 1520(d)).
+  · Certificación por periodo (blanket): cubre envíos de la misma mercancía hasta 12 meses. La aduana la acepta hasta 4 años después de completada.
+  · En EE. UU. no se exige para importaciones comerciales de hasta 2.500 USD (salvo que sean envíos partidos para evitarla).
+  · Acción hoy: mandale a tu cliente una certificación por periodo con los 9 datos.
+
+  Información general, no es asesoría legal: confirmá con tu agente aduanal o el customs broker de tu cliente.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: Jonathan David, Altaf Shah y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #TMEC #CertificadoDeOrigen #ExportarAEstadosUnidos
+fuentes:
+  - https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/05.aspx?lang=eng
+  - https://cbp.gov/trade/priority-issues/trade-agreements/free-trade-agreements/USMCA/FAQs
+  - https://cbp.gov/sites/default/files/assets/documents/2020-Jun/%236_Post-Importation%20Claims_USMCA%20Informational%20Fact%20Sheet.pdf
+  - https://cbp.gov/document/fact-sheets/usmca-post-importation-claims
+  - https://www.ecfr.gov/current/title-19/chapter-I/part-182/subpart-D
+creditos:
+  - https://www.pexels.com/video/industrial-semi-truck-driving-under-clear-blue-sky-35210503/
+  - https://www.pexels.com/video/a-man-checking-the-documents-6964257/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/a-person-counting-money-6700011/
+  - https://www.pexels.com/video/cargo-trucks-on-busy-highway-in-motion-40819369/
