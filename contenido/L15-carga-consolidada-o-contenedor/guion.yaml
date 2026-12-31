@@ -46,7 +46,8 @@ escenas:
     resaltar: "FIJO"
     chico: "Pagás el contenedor entero aunque lo llenes a la mitad · los gastos de origen y destino también van por contenedor"
     narracion: "En contenedor completo pagás un precio por contenedor, lo llenes entero o a la mitad. Y los gastos de origen y destino también se cobran por contenedor. Por eso, cuanto más cargás, más barato te sale cada metro cúbico."
-    clip: https://videos.pexels.com/video-files/30522941/13076305_1920_1080_60fps.mp4
+    clip: https://videos.pexels.com/video-files/13742793/13742793-hd_1920_1080_24fps.mp4
+    desde: 8
   - grande: "33 m³ EN EL PAPEL, 27 DE VERDAD"
     resaltar: "27"
     chico: "20 pies: 33,2 m³ · 40 pies: 67,7 m³ (Hapag-Lloyd) · Shapiro recomienda planear menos de 27 m³ en un 20"
@@ -257,7 +258,6 @@ creditos:
   - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
   - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
   - https://www.pexels.com/video/cardboard-boxes-on-the-floor-7205601/
-  - https://www.pexels.com/video/aerial-view-of-container-ship-docked-at-port-30522941/
   - https://www.pexels.com/video/birds-eye-view-of-cargo-containers-6618038/
   - https://www.pexels.com/video/infrastructure-in-harbor-10455400/
   - https://www.pexels.com/video/aerial-shot-of-gantry-crane-lifting-cargo-container-6618331/
