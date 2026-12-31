@@ -18,11 +18,12 @@ escenas:
     chico: "Puertos de EE. UU. · regla de la FMC (46 CFR 541)"
     narracion: "¿La naviera te facturó demurrage en Estados Unidos? Si emitió la factura más de treinta días después, no estás obligado a pagarla."
     clip: https://videos.pexels.com/video-files/37669830/15969746_1080_1920_30fps.mp4
+    desde: 6
   - grande: "30 DÍAS"
     resaltar: "30 DÍAS"
     chico: "Desde el último día cobrado, no desde que retiraste la carga · 46 CFR 541.7(a)"
     narracion: "El plazo corre desde el último día que te cobran, no desde que retiraste la carga."
-    clip: https://videos.pexels.com/video-files/11801939/11801939-hd_1080_1920_30fps.mp4
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
   - grande: "FALTA UN DATO"
     resaltar: "UN DATO"
     chico: "BL, contenedor, días libres, fechas, tarifa y su regla, contacto · 46 CFR 541.5 y 541.6"
@@ -57,7 +58,7 @@ descripcion: |
 
   Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
 
-  Imágenes de stock de Pexels: TwoSix ZeroFive, Mike Hongkong 2, David Saurik y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+  Imágenes de stock de Pexels: TwoSix ZeroFive, David Saurik y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
 
   #Shorts #Demurrage #Detention #ImportarAEstadosUnidos
 fuentes:
@@ -69,7 +70,7 @@ fuentes:
   - https://www.fmc.gov/fmc-publishes-final-rule-on-detention-and-demurrage-billing-practices/
 creditos:
   - https://www.pexels.com/video/large-red-truck-unloading-shipping-container-37669830/
-  - https://www.pexels.com/video/vehicle-carrying-container-in-warehouse-11801939/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
   - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
   - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
   - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
