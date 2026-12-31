@@ -21,12 +21,12 @@ escenas:
     resaltar: "3.300 USD"
     chico: "20 m³ de mercadería de China a México · contenedor de 20 pies para vos solo: 2.850 USD (números de ejemplo)"
     narracion: "Tenés veinte metros cúbicos de mercadería en China. Si la mandás en carga consolidada, compartiendo el contenedor con otros, pagás tres mil trescientos dólares. En un contenedor de veinte pies para vos solo, dos mil ochocientos cincuenta. Y encima te sobran siete metros."
-    clip: https://videos.pexels.com/video-files/39053018/16618140_1920_1080_25fps.mp4
+    clip: https://videos.pexels.com/video-files/31750579/13527183_1920_1080_25fps.mp4
   - grande: "450 USD DE MÁS"
     resaltar: "450 USD"
     chico: "Por elegir lo que parecía más barato · y en México ese flete de más también paga arancel"
     narracion: "Cuatrocientos cincuenta dólares de más, por elegir lo que parecía más barato. Y si importás a México, ese flete de más también paga arancel. Con diez metros cúbicos pasa al revés: el contenedor propio te haría tirar la plata."
-    clip: https://videos.pexels.com/video-files/31750579/13527183_1920_1080_25fps.mp4
+    clip: https://videos.pexels.com/video-files/10455400/10455400-hd_1920_1080_30fps.mp4
   - grande: "EN ESTE VIDEO"
     chico: "Cómo se cobra cada uno · la regla de los 15 a 20 m³ · la cuenta en una línea · gastos de destino · ejemplo con 3 casos · carga pesada · EE. UU. · 7 errores"
     narracion: "En este video vas a ver cómo se cobra cada uno, por qué la regla de los quince metros cúbicos no alcanza, la cuenta en una línea para saber cuál te conviene, los gastos que aparecen en destino, un ejemplo con tres casos, y siete errores que te hacen pagar de más."
@@ -46,7 +46,7 @@ escenas:
     resaltar: "FIJO"
     chico: "Pagás el contenedor entero aunque lo llenes a la mitad · los gastos de origen y destino también van por contenedor"
     narracion: "En contenedor completo pagás un precio por contenedor, lo llenes entero o a la mitad. Y los gastos de origen y destino también se cobran por contenedor. Por eso, cuanto más cargás, más barato te sale cada metro cúbico."
-    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1920_1080_24fps.mp4
+    clip: https://videos.pexels.com/video-files/30522941/13076305_1920_1080_60fps.mp4
   - grande: "33 m³ EN EL PAPEL, 27 DE VERDAD"
     resaltar: "27"
     chico: "20 pies: 33,2 m³ · 40 pies: 67,7 m³ (Hapag-Lloyd) · Shapiro recomienda planear menos de 27 m³ en un 20"
@@ -132,7 +132,7 @@ escenas:
     resaltar: "CONTENEDOR"
     chico: "20 × 150 + 300 = 3.300 USD contra 2.850: el contenedor ahorra 450 y te sobran unos 7 m³ (de 27)"
     narracion: "Caso dos: veinte metros cúbicos. Consolidado: veinte por ciento cincuenta, más trescientos, tres mil trescientos. El contenedor sigue costando dos mil ochocientos cincuenta. Ahorrás cuatrocientos cincuenta, y te quedan unos siete metros libres para traer más."
-    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+    clip: https://videos.pexels.com/video-files/6618038/6618038-hd_1920_1080_24fps.mp4
   - grande: "Y EN MÉXICO, EL FLETE PAGA ARANCEL"
     resaltar: "PAGA ARANCEL"
     chico: "Ley Aduanera, art. 65: el flete entra en el valor en aduana · con un arancel de ejemplo de 20 % + DTA 0,8 %: 450 × 20,8 % ≈ 94 USD más"
@@ -202,7 +202,7 @@ escenas:
   - grande: "ERRORES 4 Y 5"
     chico: "4. Contar con 33 m³ en un 20 pies (planeá unos 27) · 5. Mandar carga floja o que no se apila en consolidado"
     narracion: "Cuatro: contar con los treinta y tres metros cúbicos del folleto en un veinte pies, y que después no entre. Planeá veintisiete. Cinco: mandar en consolidado cajas flojas o carga que no se apila. Es la que más se golpea y la que más problemas da al separar."
-    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+    clip: https://videos.pexels.com/video-files/7205601/7205601-hd_1920_1080_25fps.mp4
   - grande: "ERRORES 6 Y 7"
     chico: "6. Dejar vencer los días libres (7 en el recinto en México; los de la naviera en contenedor) · 7. Elegir consolidado con la fecha justa"
     narracion: "Seis: dejar vencer los días libres. En México, los siete del recinto fiscalizado. En contenedor, los de la naviera. Y siete: elegir consolidado con la fecha justa para vender. Si son cuatro a ocho días más, sumalos antes de prometerle una fecha a tu cliente."
@@ -234,7 +234,7 @@ descripcion: |
 
   Fuentes: DHL Global Forwarding (cómo se cobra el LCL y todo lo que hay que saber del LCL), Shapiro (LCL o FCL), Flexport (LCL o FCL, consolidación de comprador, quién paga las revisiones), Hapag-Lloyd (medidas de contenedores), Ley Aduanera de México (arts. 15 y 65), GHY International (ISF).
 
-  Imágenes de stock (Pexels): Kiwi and Camera, Dominik Zítka, Kelly, SHVETS production, Tomas Gutierrez Duport, Andrey Kirievskiy, Tima Miroshnichenko, Toàn BDS y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+  Imágenes de stock (Pexels): Dominik Zítka, Kelly, SHVETS production, Tomas Gutierrez Duport, Andrey Kirievskiy, Tima Miroshnichenko, Toàn BDS y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
 
   Música original generada para el canal.
 
@@ -253,12 +253,13 @@ fuentes:
   - https://mley.mx/LAdua/articulo/15/
   - https://www.ghy.com/trade-talk/us-importer-security-filing-isf/
 creditos:
-  - https://www.pexels.com/video/efficient-cargo-loading-at-warehouse-facility-39053018/
   - https://www.pexels.com/video/container-loader-operating-at-a-busy-shipping-port-31750579/
   - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
   - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
   - https://www.pexels.com/video/cardboard-boxes-on-the-floor-7205601/
-  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/aerial-view-of-container-ship-docked-at-port-30522941/
+  - https://www.pexels.com/video/birds-eye-view-of-cargo-containers-6618038/
+  - https://www.pexels.com/video/infrastructure-in-harbor-10455400/
   - https://www.pexels.com/video/aerial-shot-of-gantry-crane-lifting-cargo-container-6618331/
   - https://www.pexels.com/video/man-using-calculator-6963487/
   - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
@@ -283,6 +284,5 @@ creditos:
   - https://www.pexels.com/video/delivery-truck-full-of-boxes-6169121/
   - https://www.pexels.com/video/aerial-view-of-modern-shipping-container-port-32834583/
   - https://www.pexels.com/video/container-ship-in-harbor-10458402/
-  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
   - https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/
   - https://www.pexels.com/video/aerial-view-of-container-ship-at-busy-cargo-port-32747087/
