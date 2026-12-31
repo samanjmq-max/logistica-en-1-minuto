@@ -1,0 +1,75 @@
+titulo: "FACTURA DEMURRAGE: en EE. UU., al día 31 no pagás ⏰"
+formato: short
+serie: "Problemas reales y cómo se resuelven"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa por un puerto de EE. UU., sabe que la factura de demurrage o detention tiene que emitirse dentro de los 30 días desde el último día cobrado y traer todos los datos obligatorios de la regla de la FMC (46 CFR 541); si llega tarde o le falta uno, no está obligado a pagarla, y tiene al menos 30 días desde la fecha de la factura para reclamar. Acción: comparar la fecha de la factura con el último día cobrado."
+  util: 5
+  llamativo: 4
+  gancho: "¿La naviera te facturó demurrage en Estados Unidos? Si emitió la factura más de treinta días después, no estás obligado a pagarla."
+  aprendi: "El plazo de 30 días no corre desde que retirás la carga ni desde que llega el barco: corre desde el último día en que se generó el cobro (46 CFR 541.7(a)), y si tu forwarder NVOCC te traslada la factura de la naviera, tiene 30 días desde que la recibió (541.7(b)). La regla pide unos 20 datos (BL, contenedor, días libres con inicio y fin, fechas cobradas, tarifa y la regla de la tarifa, contacto, plazos para reclamar y dos certificaciones) y si falta uno solo se elimina la obligación de pagar (541.5). Y lo que cambió: en septiembre de 2025 la Corte de Apelaciones de D.C. anuló solo la 541.4 (a quién se le puede facturar) y la FMC la sacó el 29/12/2025; el resto sigue vigente."
+  referencia: "vidIQ (vidiq_youtube_search, 2 búsquedas, 10 créditos; en español no apareció ningún video del tema): el Short fuera de lo normal es 'Terminal demurrage invoice: same FMC rules apply' (Zenmul, outlier 73,8x, 57 s), mecanismo 'revisá la factura con 3 preguntas: ¿completa?, ¿a tiempo?, ¿plazo para reclamar?'; y 'Late Demurrage Invoice? You Might Not Have to Pay It' (Zenmul), mecanismo 'desmentir que toda factura se paga'. Tomamos la estructura de chequeo en 3 puntos y el desmentido, con la plata en el gancho (regla 1) y un reloj (prueba del calendario). Nada de su texto ni imágenes. El hueco: nadie lo explica en español para quien importa a EE. UU. desde México o Latinoamérica."
+escenas:
+  - grande: "FACTURA DEMURRAGE"
+    resaltar: "DEMURRAGE"
+    chico: "Puertos de EE. UU. · regla de la FMC (46 CFR 541)"
+    narracion: "¿La naviera te facturó demurrage en Estados Unidos? Si emitió la factura más de treinta días después, no estás obligado a pagarla."
+    clip: https://videos.pexels.com/video-files/37669830/15969746_1080_1920_30fps.mp4
+  - grande: "30 DÍAS"
+    resaltar: "30 DÍAS"
+    chico: "Desde el último día cobrado, no desde que retiraste la carga · 46 CFR 541.7(a)"
+    narracion: "El plazo corre desde el último día que te cobran, no desde que retiraste la carga."
+    clip: https://videos.pexels.com/video-files/11801939/11801939-hd_1080_1920_30fps.mp4
+  - grande: "FALTA UN DATO"
+    resaltar: "UN DATO"
+    chico: "BL, contenedor, días libres, fechas, tarifa y su regla, contacto · 46 CFR 541.5 y 541.6"
+    narracion: "Y si le falta un dato obligatorio, como los días libres o la regla de la tarifa, tampoco."
+    clip: https://videos.pexels.com/video-files/8298300/8298300-hd_720_1280_25fps.mp4
+  - grande: "30 DÍAS PARA RECLAMAR"
+    resaltar: "RECLAMAR"
+    chico: "Mínimo 30 días desde la fecha de la factura · 46 CFR 541.8"
+    narracion: "Para reclamar, tenés al menos treinta días desde la fecha de la factura."
+    clip: https://videos.pexels.com/video-files/6964001/6964001-hd_1080_1920_25fps.mp4
+  - grande: "COMPARÁ 2 FECHAS"
+    resaltar: "2 FECHAS"
+    chico: "Fecha de la factura vs. último día cobrado · Seguí Logística en 1 Minuto"
+    narracion: "Hoy, compará dos fechas: la de la factura y el último día cobrado. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+descripcion: |
+  FACTURA DEMURRAGE: en EE. UU., al día 31 no pagás ⏰
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si importás por un puerto de Estados Unidos, la factura de demurrage o detention (en México, "demoras") tiene reglas de la Comisión Marítima Federal (FMC, 46 CFR 541, vigente desde el 28/5/2024):
+  · Plazo: la naviera o la terminal tiene que emitirla dentro de los 30 días corridos desde el último día en que se generó el cargo. Si la emite tarde, no estás obligado a pagarla (541.7(a)).
+  · Si te la traslada tu forwarder (NVOCC), tiene 30 días desde que recibió la factura de la naviera (541.7(b)).
+  · Datos obligatorios: BL, número de contenedor, puerto, por qué te la cobran a vos, días libres con inicio y fin, fechas cobradas, fecha de emisión y de vencimiento, tarifa y la regla de la tarifa, total, contacto, un medio digital para reclamar, los plazos y dos certificaciones. Si falta uno, se elimina la obligación de pagar ese cargo (541.5 y 541.6).
+  · Para reclamar (reducción, devolución o exención) tenés al menos 30 días desde la fecha de la factura, y quien factura debe intentar resolverlo en 30 días (541.8).
+  · Novedad: en 2025 la Corte de Apelaciones anuló solo la sección 541.4 (a quién se le puede facturar) y la FMC la retiró el 29/12/2025. El resto sigue vigente.
+  · Acción hoy: compará la fecha de la factura con el último día cobrado y revisá que estén todos los datos.
+
+  Información general, no es asesoría legal: confirmá con tu agente aduanal o un abogado marítimo.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  Imágenes de stock de Pexels: TwoSix ZeroFive, Mike Hongkong 2, David Saurik y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #Demurrage #Detention #ImportarAEstadosUnidos
+fuentes:
+  - https://www.ecfr.gov/current/title-46/chapter-IV/subchapter-B/part-541
+  - https://www.law.cornell.edu/cfr/text/46/541.7
+  - https://www.law.cornell.edu/cfr/text/46/541.8
+  - https://www.fmc.gov/articles/u-s-court-of-appeals-issues-decision-in-case-on-demurrage-and-detention-billing-practices/
+  - https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23920.pdf
+  - https://www.fmc.gov/fmc-publishes-final-rule-on-detention-and-demurrage-billing-practices/
+creditos:
+  - https://www.pexels.com/video/large-red-truck-unloading-shipping-container-37669830/
+  - https://www.pexels.com/video/vehicle-carrying-container-in-warehouse-11801939/
+  - https://www.pexels.com/video/a-woman-checking-the-documents-8298300/
+  - https://www.pexels.com/video/a-person-computing-using-a-calculator-6964001/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
