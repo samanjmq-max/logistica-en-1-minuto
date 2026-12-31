@@ -40,6 +40,7 @@ PRONUNCIA = {
     "T-MEC": "te mec", "eBay": "ibei", "Houston": "jiuston", "import charges": "ímport charyis",
     "import duty": "ímport diuti", "duties paid": "diutis peid",
     "DTA": "de te a", "OTIF": "o tif", "Walmart": "uólmart",
+    "LCL": "ele se ele", "FCL": "efe se ele", "ISF": "i ese efe", "DHL": "de hache ele",
 }
 
 

@@ -1,0 +1,288 @@
+titulo: "CARGA CONSOLIDADA: con 20 m³ pagás 450 dólares de más (la cuenta para elegir LCL o FCL) 📦"
+formato: largo
+serie: "Guías completas"
+voz: em_alex
+velocidad: 1.0
+pausa: 0.35
+estado: aprobado
+chequeo:
+  se_lleva: "Calcular con una fórmula de una línea desde cuántos metros cúbicos le conviene un contenedor completo en vez de carga consolidada (costo total del contenedor menos los fijos del consolidado, dividido por el costo todo incluido de cada metro cúbico), sumando los gastos de destino, el peso, los días extra y los días libres."
+  util: 5
+  llamativo: 4
+  gancho: "Tenés 20 metros cúbicos en China: en consolidado pagás 3.300 dólares, en un contenedor para vos solo 2.850, y te sobran 7 metros."
+  aprendi: "Que la famosa regla de los 15 metros cúbicos no es una sola: Shapiro dice 15, Flexport 18 y DHL 20, porque depende de la ruta y de los gastos de destino, así que hay que hacer la cuenta. Que en consolidado se paga el mayor entre metros cúbicos y toneladas, y con carga pesada el punto de equilibrio baja mucho. Que en un 20 pies de 33,2 m³ conviene planear unos 27. Que en México el recinto fiscalizado da 7 días gratis en aduanas marítimas, contados desde el aviso al consignatario (Ley Aduanera, art. 15, fr. V), y que el flete de más también paga arancel porque entra en el valor en aduana. Que en EE. UU., si revisan un contenedor consolidado, el costo se reparte entre todos los importadores que viajan adentro (Flexport). Que juntar varias compras chicas en un contenedor propio puede ahorrar cerca de un tercio (Flexport estima ~34 % en su ejemplo)."
+  referencia: "Regla 22 sin copiar texto (vidIQ: 1 búsqueda de outliers sin resultados útiles y 1 youtube_search por vistas desde junio de 2025, 10 créditos). Lo que más rinde en el nicho en español son videos cortos de forwarders y agentes de compra ('¿LCL o FCL? El error de costos…', SINO Shipping; 'Importar un contenedor completo vs carga suelta', Raimundo Cannobbio, 878 vistas) y en inglés 'LCL from China: why you pay MORE than FCL' con una regla de corte en metros cúbicos. Casi ninguno hace la cuenta con los gastos de destino ni muestra que la regla cambia según quién la dice. Mecanismos tomados: desmentir lo que creés (el consolidado no siempre es más barato), plata con contraste en el título y en el primer cuadro (3.300 contra 2.850), fórmula de una línea, ejemplo con 3 casos a mitad, errores numerados."
+miniatura:
+  arriba: "20 m³: PAGÁS DE MÁS"
+  abajo: "¿Carga consolidada o contenedor completo?"
+escenas:
+  - capitulo: "Con 20 m³ pagás 450 de más"
+    grande: "CONSOLIDADO: 3.300 USD"
+    resaltar: "3.300 USD"
+    chico: "20 m³ de mercadería de China a México · contenedor de 20 pies para vos solo: 2.850 USD (números de ejemplo)"
+    narracion: "Tenés veinte metros cúbicos de mercadería en China. Si la mandás en carga consolidada, compartiendo el contenedor con otros, pagás tres mil trescientos dólares. En un contenedor de veinte pies para vos solo, dos mil ochocientos cincuenta. Y encima te sobran siete metros."
+    clip: https://videos.pexels.com/video-files/39053018/16618140_1920_1080_25fps.mp4
+  - grande: "450 USD DE MÁS"
+    resaltar: "450 USD"
+    chico: "Por elegir lo que parecía más barato · y en México ese flete de más también paga arancel"
+    narracion: "Cuatrocientos cincuenta dólares de más, por elegir lo que parecía más barato. Y si importás a México, ese flete de más también paga arancel. Con diez metros cúbicos pasa al revés: el contenedor propio te haría tirar la plata."
+    clip: https://videos.pexels.com/video-files/31750579/13527183_1920_1080_25fps.mp4
+  - grande: "EN ESTE VIDEO"
+    chico: "Cómo se cobra cada uno · la regla de los 15 a 20 m³ · la cuenta en una línea · gastos de destino · ejemplo con 3 casos · carga pesada · EE. UU. · 7 errores"
+    narracion: "En este video vas a ver cómo se cobra cada uno, por qué la regla de los quince metros cúbicos no alcanza, la cuenta en una línea para saber cuál te conviene, los gastos que aparecen en destino, un ejemplo con tres casos, y siete errores que te hacen pagar de más."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+  - capitulo: "Cómo se cobra cada uno"
+    grande: "CONSOLIDADO = LCL"
+    resaltar: "LCL"
+    chico: "LCL: menos que un contenedor, compartido con otros importadores · FCL: contenedor completo para un solo dueño"
+    narracion: "Primero, los nombres. Carga consolidada, o LCL, es cuando tu mercadería viaja en un contenedor compartido con la de otros importadores. Contenedor completo, o FCL, es cuando el contenedor es solo tuyo, lo llenes o no."
+    clip: https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4
+  - grande: "LCL: PAGÁS EL MAYOR"
+    resaltar: "EL MAYOR"
+    chico: "Por metro cúbico o por tonelada, lo que dé más (W/M): 1 t y 10 m³ a 100 USD = 1.000 USD (ejemplo de DHL)"
+    narracion: "En consolidado pagás por espacio o por peso, lo que dé más. Cada metro cúbico cuenta como una tonelada. DHL lo explica con un ejemplo: una tonelada que ocupa diez metros cúbicos, a cien dólares, paga mil. Paga por volumen."
+    clip: https://videos.pexels.com/video-files/7205601/7205601-hd_1920_1080_25fps.mp4
+  - grande: "FCL: PRECIO FIJO"
+    resaltar: "FIJO"
+    chico: "Pagás el contenedor entero aunque lo llenes a la mitad · los gastos de origen y destino también van por contenedor"
+    narracion: "En contenedor completo pagás un precio por contenedor, lo llenes entero o a la mitad. Y los gastos de origen y destino también se cobran por contenedor. Por eso, cuanto más cargás, más barato te sale cada metro cúbico."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1920_1080_24fps.mp4
+  - grande: "33 m³ EN EL PAPEL, 27 DE VERDAD"
+    resaltar: "27"
+    chico: "20 pies: 33,2 m³ · 40 pies: 67,7 m³ (Hapag-Lloyd) · Shapiro recomienda planear menos de 27 m³ en un 20"
+    narracion: "¿Cuánto entra? Un contenedor de veinte pies tiene treinta y tres metros cúbicos, y uno de cuarenta, sesenta y siete. Pero eso es con el contenedor vacío. Con cajas, pallets y huecos, Shapiro recomienda planear menos de veintisiete en un veinte pies."
+    clip: https://videos.pexels.com/video-files/6618331/6618331-hd_1920_1080_24fps.mp4
+  - capitulo: "La regla de los 15 a 20 m³"
+    grande: "¿DESDE CUÁNTOS m³?"
+    resaltar: "¿DESDE CUÁNTOS"
+    chico: "La pregunta de todo el que importa por primera vez"
+    narracion: "Entonces, la gran pregunta: ¿desde cuántos metros cúbicos conviene el contenedor completo? Si lo buscás, vas a encontrar una regla. El problema es que no es siempre la misma."
+    clip: https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4
+  - grande: "15, 18 O 20 m³"
+    resaltar: "15, 18 O 20"
+    chico: "Shapiro: unos 15 m³ · Flexport: menos de 18 m³, consolidado · DHL: menos de 20 m³, muy probablemente consolidado"
+    narracion: "Shapiro, un agente de aduanas de Estados Unidos, dice que alrededor de quince metros cúbicos el consolidado ya cuesta lo mismo que un veinte pies. Flexport dice que por debajo de dieciocho conviene consolidado. Y DHL dice que por debajo de veinte, muy probablemente."
+    clip: https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4
+  - grande: "DEPENDE DE TU RUTA"
+    resaltar: "DEPENDE"
+    chico: "El flete, los gastos de destino y el peso de tu carga mueven el punto de corte"
+    narracion: "No se contradicen: cada uno mira rutas y gastos distintos. El punto de corte se mueve con el flete de tu ruta, con lo que te cobran en destino y con el peso de tu carga. Así que la regla sirve para sospechar. Para decidir, hay que hacer la cuenta."
+    clip: https://videos.pexels.com/video-files/13378859/13378859-hd_2048_1080_30fps.mp4
+  - capitulo: "La cuenta en una línea"
+    grande: "PUNTO DE EQUILIBRIO"
+    resaltar: "EQUILIBRIO"
+    chico: "(Costo total del contenedor − gastos fijos del consolidado) ÷ costo de cada m³ en consolidado, todo incluido"
+    narracion: "La cuenta entra en una línea. Tomá el costo total del contenedor completo. Restale los gastos fijos que te cobran en consolidado por embarque. Y dividilo por lo que te cuesta cada metro cúbico en consolidado, todo incluido."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+  - grande: "MÁS m³: CONTENEDOR"
+    resaltar: "CONTENEDOR"
+    chico: "El resultado son metros cúbicos: si tu carga ocupa más, conviene el contenedor completo"
+    narracion: "El resultado son metros cúbicos. Si tu carga ocupa más que ese número, te conviene el contenedor completo. Si ocupa menos, el consolidado. Y si está cerca, decidís por las otras cosas que vamos a ver: tiempo, riesgo y días libres."
+    clip: https://videos.pexels.com/video-files/4292582/4292582-hd_1920_1080_25fps.mp4
+  - grande: "PEDÍ LAS DOS COTIZACIONES"
+    resaltar: "LAS DOS"
+    chico: "Mismo origen, mismo destino, mismo Incoterm, misma fecha · desglosadas: flete, origen, destino y fijos por embarque"
+    narracion: "Para eso necesitás dos cotizaciones con el mismo origen, el mismo destino, el mismo Incoterm y la misma fecha. Y desglosadas: flete, gastos de origen, gastos de destino y gastos fijos por embarque. Si una viene en un solo número, pedí que la abran."
+    clip: https://videos.pexels.com/video-files/7841671/7841671-hd_1280_720_30fps.mp4
+  - capitulo: "Los gastos que aparecen en destino"
+    grande: "LA DESCONSOLIDACIÓN SE PAGA"
+    resaltar: "SE PAGA"
+    chico: "El contenedor compartido se abre en un almacén (CFS) y se separa la carga de cada importador · se cobra por m³ o por embarque"
+    narracion: "Acá está la trampa del consolidado. Cuando llega, el contenedor va a un almacén, se abre y se separa la carga de cada importador. Eso se llama desconsolidación, y se cobra. A veces por metro cúbico, a veces como un monto fijo por embarque."
+    clip: https://videos.pexels.com/video-files/6079421/6079421-hd_1920_1080_24fps.mp4
+  - grande: "EL FLETE BARATO NO ES EL TOTAL"
+    resaltar: "NO ES EL TOTAL"
+    chico: "DHL: los gastos de origen y destino se calculan sobre el peso o volumen de tu carga · dependen del Incoterm"
+    narracion: "Por eso un flete barato por metro cúbico no te dice nada. DHL aclara que en consolidado los gastos de origen y destino se calculan sobre el peso o el volumen de tu carga, y que dependen del Incoterm. Sumalos siempre antes de comparar."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+  - grande: "MÉXICO: 7 DÍAS GRATIS"
+    resaltar: "7 DÍAS"
+    chico: "Ley Aduanera, art. 15, fr. V: almacenaje gratuito en el recinto fiscalizado de una aduana marítima, días naturales desde el día siguiente al aviso al consignatario"
+    narracion: "Si importás a México, la carga espera el despacho en un recinto fiscalizado. La Ley Aduanera le da siete días de almacenaje gratis en las aduanas marítimas, contados desde el día siguiente a que te avisan que la mercadería entró. Después, se paga por día."
+    clip: https://videos.pexels.com/video-files/32838797/13996854_1920_1080_30fps.mp4
+  - grande: "CONTENEDOR: EL RELOJ DE LA NAVIERA"
+    resaltar: "RELOJ"
+    chico: "En FCL corren los días libres de la naviera (demurrage y detention) hasta devolver el vacío · más el camión con el contenedor"
+    narracion: "En contenedor completo, el reloj que corre es otro: los días libres de la naviera, hasta que devolvés el contenedor vacío. Y tenés que llevar el contenedor hasta tu almacén y traerlo de vuelta. Eso también va en la cuenta."
+    clip: https://videos.pexels.com/video-files/13742793/13742793-hd_1920_1080_24fps.mp4
+  - grande: "¿TE SIRVE? SUSCRIBITE"
+    resaltar: "SUSCRIBITE"
+    chico: "Ahora: el ejemplo con números, de Shanghái a Guadalajara, en 3 casos"
+    narracion: "Si esto te está sirviendo, suscribite a Logística en 1 Minuto, porque ahora viene lo más útil: el ejemplo con números, con tres casos, para que veas dónde cambia la decisión."
+    clip: https://videos.pexels.com/video-files/4293548/4293548-hd_1920_1080_25fps.mp4
+  - capitulo: "Ejemplo: de Shanghái a Guadalajara"
+    grande: "LAS DOS COTIZACIONES"
+    resaltar: "COTIZACIONES"
+    chico: "Consolidado: flete 85 USD/m³ + origen y destino 65 USD/m³ + 300 fijos por embarque · 20 pies: flete 2.200 + gastos locales 650 = 2.850 (supuestos ilustrativos)"
+    narracion: "Una tienda de Guadalajara importa de Shanghái a Manzanillo. Le cotizan consolidado a ochenta y cinco dólares por metro cúbico, más sesenta y cinco de gastos de origen y destino, más trescientos fijos por embarque. Y un veinte pies a dos mil ochocientos cincuenta, con todo."
+    clip: https://videos.pexels.com/video-files/13372582/13372582-hd_1280_720_60fps.mp4
+  - grande: "EQUILIBRIO: 17 m³"
+    resaltar: "17 m³"
+    chico: "(2.850 − 300) ÷ (85 + 65) = 2.550 ÷ 150 = 17 m³"
+    narracion: "La cuenta: dos mil ochocientos cincuenta menos trescientos, son dos mil quinientos cincuenta. Dividido por ciento cincuenta, que es lo que cuesta cada metro cúbico consolidado. Da diecisiete metros cúbicos. Ese es el punto de corte de esta ruta."
+    clip: https://videos.pexels.com/video-files/7710745/7710745-hd_2048_1080_25fps.mp4
+    desde: 6
+  - grande: "CASO 1: 8 m³ → CONSOLIDADO"
+    resaltar: "CONSOLIDADO"
+    chico: "8 × 150 + 300 = 1.500 USD contra 2.850 del contenedor: ahorrás 1.350"
+    narracion: "Caso uno: ocho metros cúbicos de ropa, liviana. Consolidado: ocho por ciento cincuenta, más trescientos, mil quinientos. El contenedor costaría dos mil ochocientos cincuenta. Con el consolidado ahorrás mil trescientos cincuenta. Acá el contenedor propio es tirar la plata."
+    clip: https://videos.pexels.com/video-files/6459985/6459985-hd_1920_1080_25fps.mp4
+    desde: 4
+  - grande: "CASO 2: 20 m³ → CONTENEDOR"
+    resaltar: "CONTENEDOR"
+    chico: "20 × 150 + 300 = 3.300 USD contra 2.850: el contenedor ahorra 450 y te sobran unos 7 m³ (de 27)"
+    narracion: "Caso dos: veinte metros cúbicos. Consolidado: veinte por ciento cincuenta, más trescientos, tres mil trescientos. El contenedor sigue costando dos mil ochocientos cincuenta. Ahorrás cuatrocientos cincuenta, y te quedan unos siete metros libres para traer más."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1280_720_24fps.mp4
+  - grande: "Y EN MÉXICO, EL FLETE PAGA ARANCEL"
+    resaltar: "PAGA ARANCEL"
+    chico: "Ley Aduanera, art. 65: el flete entra en el valor en aduana · con un arancel de ejemplo de 20 % + DTA 0,8 %: 450 × 20,8 % ≈ 94 USD más"
+    narracion: "Y en México hay un extra. El flete entra en el valor en aduana, así que paga arancel. Con un arancel de ejemplo del veinte por ciento, más el DTA, esos cuatrocientos cincuenta de flete de más te cuestan casi noventa y cuatro dólares más de impuestos."
+    clip: https://videos.pexels.com/video-files/6994764/6994764-hd_1920_1080_30fps.mp4
+  - grande: "CASO 3: 16 m³ → CASI EMPATE"
+    resaltar: "CASI EMPATE"
+    chico: "16 × 150 + 300 = 2.700 contra 2.850: 150 de diferencia · decidís por tiempo, riesgo y si vas a crecer"
+    narracion: "Caso tres: dieciséis metros cúbicos. Consolidado, dos mil setecientos. Contenedor, dos mil ochocientos cincuenta. Ciento cincuenta de diferencia. Acá la plata casi no decide. Decide si te urge, si tu carga es frágil y si el mes que viene vas a traer más."
+    clip: https://videos.pexels.com/video-files/4281404/4281404-hd_1920_1080_25fps.mp4
+  - capitulo: "Carga pesada: cuando manda el peso"
+    grande: "6 m³ QUE PAGAN COMO 12"
+    resaltar: "COMO 12"
+    chico: "Cerámica: 6 m³ y 12 toneladas → en consolidado se cobran 12 (el mayor entre m³ y t) · 12 × 150 + 300 = 2.100"
+    narracion: "Y ahora lo que muchos no ven. Si traés cerámica, seis metros cúbicos pueden pesar doce toneladas. En consolidado se cobra el mayor, o sea, doce. Doce por ciento cincuenta, más trescientos: dos mil cien. Con apenas seis metros cúbicos ya estás cerca del contenedor."
+    clip: https://videos.pexels.com/video-files/2745883/2745883-hd_1920_1080_25fps.mp4
+  - grande: "CON CARGA PESADA, CONTÁ TONELADAS"
+    resaltar: "TONELADAS"
+    chico: "Con estos números, desde 17 t conviene el contenedor aunque ocupes 8 m³ · un 20 pies admite 30.200 kg de carga (Hapag-Lloyd); revisá también el límite del camión"
+    narracion: "Con carga pesada, hacé la misma cuenta pero en toneladas. Con estos números, desde diecisiete toneladas conviene el contenedor, aunque ocupes ocho metros cúbicos. Un veinte pies admite unos treinta mil kilos. Revisá también cuánto puede llevar el camión en tu país."
+    clip: https://videos.pexels.com/video-files/3365496/3365496-hd_1920_1080_30fps.mp4
+  - capitulo: "Lo que no está en la cotización"
+    grande: "4 A 8 DÍAS MÁS"
+    resaltar: "4 A 8"
+    chico: "DHL: el consolidado suele tardar 4 a 5 días más que el contenedor en la misma ruta · Shapiro: al menos 5 a 8 días más"
+    narracion: "Hay tres cosas que no aparecen en la cotización. La primera, el tiempo. DHL dice que el consolidado suele tardar cuatro o cinco días más que el contenedor en la misma ruta. Shapiro dice cinco a ocho, como mínimo. Hay que juntar la carga antes y separarla después."
+    clip: https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4
+  - grande: "MÁS MANOS, MÁS GOLPES"
+    resaltar: "MÁS GOLPES"
+    chico: "Shapiro: la carga consolidada se manipula 3 a 4 veces más · DHL: embalaje apilable, que se mueva con montacargas, cartón resistente"
+    narracion: "La segunda, los golpes. Según Shapiro, la carga consolidada se manipula tres o cuatro veces más que un contenedor cerrado. Por eso DHL recomienda embalaje apilable, que se pueda mover con montacargas, y cajas de cartón resistente. Y un buen seguro."
+    clip: https://videos.pexels.com/video-files/7464146/7464146-hd_1920_1080_30fps.mp4
+  - grande: "LA REVISIÓN SE REPARTE"
+    resaltar: "SE REPARTE"
+    chico: "Flexport (EE. UU.): si la aduana revisa un contenedor consolidado, el costo se divide en proporción entre los importadores que viajan adentro"
+    narracion: "La tercera, las revisiones. En Estados Unidos, según Flexport, si la aduana revisa un contenedor consolidado, el costo se reparte entre todos los importadores que viajan adentro. O sea, podés pagar una revisión por la carga de otro."
+    clip: https://videos.pexels.com/video-files/5658160/5658160-hd_1920_1080_24fps.mp4
+  - capitulo: "La tercera opción: juntar compras"
+    grande: "VARIOS PROVEEDORES, UN CONTENEDOR"
+    resaltar: "UN CONTENEDOR"
+    chico: "Consolidación de comprador: varias compras del mismo puerto de origen al mismo destino, en un contenedor solo para vos"
+    narracion: "Y hay una tercera opción, que mucha gente no conoce. Si le comprás a varios proveedores del mismo puerto, el forwarder puede juntar todas tus compras en un contenedor solo para vos. Pagás un contenedor con un solo dueño, y muchas veces te ahorrás la desconsolidación."
+    clip: https://videos.pexels.com/video-files/6169121/6169121-hd_1920_1080_25fps.mp4
+  - grande: "FLEXPORT ESTIMA ~34 % MENOS"
+    resaltar: "~34 %"
+    chico: "Su ejemplo: 3 envíos consolidados de 55 m³ en total, de Yantian a Los Ángeles · el ahorro varía según ruta y volumen"
+    narracion: "Flexport da un ejemplo: tres envíos consolidados, de cincuenta y cinco metros cúbicos en total, de China a Los Ángeles. Juntos en un contenedor, estima un ahorro de alrededor de un tercio. Aclara que depende de la ruta y del volumen, pero la idea sirve: sumá tus compras antes de reservar."
+    clip: https://videos.pexels.com/video-files/32834583/13995283_1920_1080_60fps.mp4
+  - capitulo: "Si importás a Estados Unidos"
+    grande: "ISF: 24 HORAS ANTES DE CARGAR"
+    resaltar: "24 HORAS"
+    chico: "CBP: la declaración de seguridad del importador (ISF), a más tardar 24 h antes de cargar en el puerto de origen · multa de 5.000 USD por infracción"
+    narracion: "Si importás a Estados Unidos por barco, consolidado o no, hay que presentar la declaración de seguridad del importador, la ISF, a más tardar veinticuatro horas antes de que carguen el barco en origen. Si llega tarde, incompleta o mal, la multa puede ser de cinco mil dólares por infracción."
+    clip: https://videos.pexels.com/video-files/10458402/10458402-hd_1920_1080_30fps.mp4
+  - grande: "EN CONSOLIDADO, DOS DATOS DESPUÉS"
+    resaltar: "DESPUÉS"
+    chico: "El lugar de llenado del contenedor y el consolidador se pueden informar hasta 24 h antes de que el barco llegue a EE. UU."
+    narracion: "En consolidado hay un detalle a favor: el lugar donde se llenó el contenedor y el nombre del consolidador se pueden informar después, hasta veinticuatro horas antes de que el barco llegue a Estados Unidos. Lo demás, antes de cargar. Pedile esos datos a tu forwarder a tiempo."
+    clip: https://videos.pexels.com/video-files/9218138/9218138-hd_1920_1080_30fps.mp4
+    desde: 6
+  - capitulo: "Los 7 errores"
+    grande: "ERRORES 1, 2 Y 3"
+    chico: "1. Comparar solo el flete por m³ · 2. Decidir con una regla fija sin hacer la cuenta · 3. Olvidar que se cobra el mayor entre m³ y toneladas"
+    narracion: "Los siete errores. Uno: comparar solo el flete por metro cúbico, sin los gastos de origen, destino y fijos. Dos: decidir con una regla de quince o veinte, sin hacer la cuenta de tu ruta. Tres: olvidar que en consolidado se cobra el mayor entre volumen y peso."
+    clip: https://videos.pexels.com/video-files/6657743/6657743-hd_1366_720_25fps.mp4
+    desde: 5
+  - grande: "ERRORES 4 Y 5"
+    chico: "4. Contar con 33 m³ en un 20 pies (planeá unos 27) · 5. Mandar carga floja o que no se apila en consolidado"
+    narracion: "Cuatro: contar con los treinta y tres metros cúbicos del folleto en un veinte pies, y que después no entre. Planeá veintisiete. Cinco: mandar en consolidado cajas flojas o carga que no se apila. Es la que más se golpea y la que más problemas da al separar."
+    clip: https://videos.pexels.com/video-files/14910119/14910119-hd_1280_720_24fps.mp4
+  - grande: "ERRORES 6 Y 7"
+    chico: "6. Dejar vencer los días libres (7 en el recinto en México; los de la naviera en contenedor) · 7. Elegir consolidado con la fecha justa"
+    narracion: "Seis: dejar vencer los días libres. En México, los siete del recinto fiscalizado. En contenedor, los de la naviera. Y siete: elegir consolidado con la fecha justa para vender. Si son cuatro a ocho días más, sumalos antes de prometerle una fecha a tu cliente."
+    clip: https://videos.pexels.com/video-files/4294436/4294436-hd_1920_1080_25fps.mp4
+  - capitulo: "Resumen: la cuenta en una línea"
+    grande: "(FCL − FIJOS) ÷ COSTO POR m³"
+    resaltar: "÷ COSTO POR m³"
+    chico: "Si tu carga ocupa más que el resultado, contenedor completo · con carga pesada, la misma cuenta en toneladas · cerca del empate, decidí por tiempo y riesgo"
+    narracion: "En resumen: costo del contenedor, menos los fijos del consolidado, dividido por lo que cuesta cada metro cúbico consolidado. Si tu carga ocupa más, contenedor. Si es pesada, contá toneladas. En la descripción tenés una guía con planilla para comparar cotizaciones. Nos vemos en el próximo."
+    clip: https://videos.pexels.com/video-files/32747087/13961572_1920_1080_60fps.mp4
+descripcion: |
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  ¿Carga consolidada (LCL) o contenedor completo (FCL)? Con 20 m³ en consolidado podés pagar 3.300 dólares, y en un contenedor de 20 pies para vos solo, 2.850. En este video armamos la cuenta del punto de equilibrio en una línea: cómo se cobra cada uno, por qué la regla de los 15 metros cúbicos no es una sola, los gastos que aparecen en destino, un ejemplo de Shanghái a Guadalajara con 3 casos, qué pasa con la carga pesada, lo que no está en la cotización (tiempo, golpes y revisiones), cómo juntar varias compras en un contenedor, qué cambia si importás a EE. UU. y 7 errores.
+
+  La cuenta:
+  · Punto de equilibrio (m³) = (costo total del contenedor − gastos fijos del consolidado por embarque) ÷ costo de cada m³ en consolidado, todo incluido (flete + gastos de origen y destino).
+  · Si tu carga ocupa más que el resultado, conviene el contenedor completo. Con carga pesada, hacé la misma cuenta en toneladas: en consolidado se cobra el mayor entre m³ y toneladas (1 m³ = 1 t).
+  · Capacidad: 20 pies 33,2 m³ y 30.200 kg de carga; 40 pies 67,7 m³ (Hapag-Lloyd). Shapiro recomienda planear menos de 27 m³ en un 20.
+  · La regla del corte no es una sola: unos 15 m³ (Shapiro), 18 (Flexport) o 20 (DHL), según la ruta y los gastos.
+
+  Ejemplo (todos los montos son supuestos ilustrativos, no tarifas reales): consolidado 85 USD/m³ de flete + 65 USD/m³ de gastos de origen y destino + 300 fijos; contenedor de 20 pies 2.200 de flete + 650 de gastos locales = 2.850. Equilibrio: (2.850 − 300) ÷ 150 = 17 m³. 8 m³ → consolidado 1.500 (ahorra 1.350). 20 m³ → consolidado 3.300 contra 2.850 (el contenedor ahorra 450). 16 m³ → 2.700 contra 2.850 (casi empate). Carga pesada: 6 m³ y 12 t → se cobran 12 → 2.100. En México el flete entra en el valor en aduana (Ley Aduanera, art. 65), así que el flete de más también paga arancel y DTA. El camión desde el puerto hasta tu almacén no está incluido: sumalo en las dos opciones.
+
+  México: almacenaje gratuito en el recinto fiscalizado de una aduana marítima: 7 días naturales, desde el día siguiente a que se avisa al consignatario que la mercancía entró (Ley Aduanera, art. 15, fr. V). En contenedor completo corren además los días libres de la naviera hasta devolver el vacío.
+
+  EE. UU.: la ISF (Importer Security Filing) se presenta a más tardar 24 horas antes de cargar en el puerto de origen; el lugar de llenado y el consolidador, hasta 24 horas antes de llegar a EE. UU.; CBP puede cobrar 5.000 USD por infracción. Si la aduana revisa un contenedor consolidado, el costo se reparte en proporción entre los importadores que viajan adentro (Flexport).
+
+  Datos verificados al 31/12/2026. Información general, no asesoramiento: pedí siempre las dos cotizaciones desglosadas y confirmá con tu forwarder y tu agente aduanal.
+
+  Fuentes: DHL Global Forwarding (cómo se cobra el LCL y todo lo que hay que saber del LCL), Shapiro (LCL o FCL), Flexport (LCL o FCL, consolidación de comprador, quién paga las revisiones), Hapag-Lloyd (medidas de contenedores), Ley Aduanera de México (arts. 15 y 65), GHY International (ISF).
+
+  Imágenes de stock (Pexels): Kiwi and Camera, Dominik Zítka, Kelly, SHVETS production, Tomas Gutierrez Duport, Andrey Kirievskiy, Tima Miroshnichenko, Toàn BDS y otros autores, enlazados en github.com/samanjmq-max/logistica-en-1-minuto.
+
+  Música original generada para el canal.
+
+  Curso recomendado de logística internacional (link de afiliado): https://go.hotmart.com/M108343505U
+
+  #CargaConsolidada #LCL #FCL #ComercioExterior
+fuentes:
+  - https://www.dhl.com/mx-es/home/global-forwarding/centro-de-capacitacion-en-transporte-de-mercancias/los-controladores-de-costos-en-las-tarifas-lcl.html
+  - https://www.dhl.com/mx-es/home/global-forwarding/centro-de-capacitacion-en-transporte-de-mercancias/todo-lo-que-necesita-saber-de-lcl.html
+  - https://shapiro.com/?p=8015
+  - https://support.portal.flexport.com/hc/en-us/articles/16641188077591
+  - https://www.flexport.com/help/lcl-vs-fcl/
+  - https://www.flexport.com/blog/unlocking-savings-and-efficiency-how-flexports-buyers-consolidation-service/
+  - https://www.flexport.com/help/421-customs-exams-who-pays
+  - https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container.html
+  - https://mley.mx/LAdua/articulo/15/
+  - https://www.ghy.com/trade-talk/us-importer-security-filing-isf/
+creditos:
+  - https://www.pexels.com/video/efficient-cargo-loading-at-warehouse-facility-39053018/
+  - https://www.pexels.com/video/container-loader-operating-at-a-busy-shipping-port-31750579/
+  - https://www.pexels.com/video/a-woman-using-a-calculator-7710745/
+  - https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/
+  - https://www.pexels.com/video/cardboard-boxes-on-the-floor-7205601/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/aerial-shot-of-gantry-crane-lifting-cargo-container-6618331/
+  - https://www.pexels.com/video/man-using-calculator-6963487/
+  - https://www.pexels.com/video/a-man-looking-at-the-invoice-while-on-the-table-7546415/
+  - https://www.pexels.com/video/view-of-a-trade-port-at-sunset-13378859/
+  - https://www.pexels.com/video/a-person-typing-on-the-laptop-9218138/
+  - https://www.pexels.com/video/man-doing-inventory-at-the-warehouse-in-his-digital-tablet-4292582/
+  - https://www.pexels.com/video/a-man-signing-a-document-7841671/
+  - https://www.pexels.com/video/person-driving-forklift-6079421/
+  - https://www.pexels.com/video/a-person-using-magnifying-glass-on-documents-6657743/
+  - https://www.pexels.com/video/efficient-warehouse-forklift-loading-outdoors-32838797/
+  - https://www.pexels.com/video/trucks-in-port-waiting-for-freight-13742793/
+  - https://www.pexels.com/video/man-working-warehouse-boxes-4293548/
+  - https://www.pexels.com/video/container-ship-in-harbor-13372582/
+  - https://www.pexels.com/video/close-up-view-of-a-stack-of-clothes-6459985/
+  - https://www.pexels.com/video/buying-online-6994764/
+  - https://www.pexels.com/video/men-getting-items-from-the-shelves-in-the-warehouse-4281404/
+  - https://www.pexels.com/video/a-worker-transferring-goods-in-a-forklift-2745883/
+  - https://www.pexels.com/video/a-man-loading-cement-on-a-delivery-truck-3365496/
+  - https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/
+  - https://www.pexels.com/video/a-man-making-inventory-of-the-packages-7464146/
+  - https://www.pexels.com/video/man-looking-at-the-huge-shipping-containers-5658160/
+  - https://www.pexels.com/video/delivery-truck-full-of-boxes-6169121/
+  - https://www.pexels.com/video/aerial-view-of-modern-shipping-container-port-32834583/
+  - https://www.pexels.com/video/container-ship-in-harbor-10458402/
+  - https://www.pexels.com/video/man-working-on-a-warehouse-14910119/
+  - https://www.pexels.com/video/a-footage-inside-the-warehouse-4294436/
+  - https://www.pexels.com/video/aerial-view-of-container-ship-at-busy-cargo-port-32747087/
