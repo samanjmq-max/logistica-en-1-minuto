@@ -1,0 +1,84 @@
+titulo: "FRACCIÓN EQUIVOCADA: pagás lo que faltaba y hasta 150 % de multa 🛃"
+formato: short
+serie: "Problemas reales y cómo se resuelven"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa a México y duda de la fracción arancelaria (8 dígitos + NICO), antes de importar le pide al SAT una consulta de clasificación (Ley Aduanera art. 47): mientras tanto despacha pagando la tasa más alta de las posibles y, si al resolverse debía más, paga la diferencia con actualización y recargos pero sin multa; si adivina y se equivoca, la multa es de 130 a 150 % de lo omitido (arts. 176 fr. I y 178 fr. I)."
+  util: 5
+  llamativo: 4
+  gancho: "¿Tu pedimento salió con la fracción arancelaria equivocada? Pagás lo que faltaba y hasta ciento cincuenta por ciento de multa."
+  aprendi: "La consulta de clasificación del art. 47 no frena la importación: con el acuse se despacha pagando la fracción de tasa más alta, la aduana no puede dictar las resoluciones de los arts. 152 y 153 por esa irregularidad mientras no se resuelva, y si la respuesta sale en contra solo se pagan diferencia, actualización y recargos, sin sanción (si sale a favor, se rectifica o se pide devolución). La reforma del 19/11/2025 la mantuvo (solo derogó el último párrafo y ordenó los dos supuestos en fracciones) y la multa del art. 178 fr. I (130–150 %) no se tocó. Casi ningún video del tema lo dice: todos advierten la multa y ninguno la salida."
+  referencia: "vidIQ youtube_search 'clasificación arancelaria error multa' por vistas desde oct. 2025 (5 créditos): el Short fuera de lo normal es 'Una mala fracción arancelaria puede salir muy cara' (Agencia Aduanal Hernández Marym, 9,6x, 39 s), mecanismo 'el error empieza en el escritorio, no en la aduana'; otros prometen cifras sin fuente ('80 % de las multas', 'hasta 300 %'). Tomamos la consecuencia con plata en el gancho y agregamos lo que falta en el nicho: la salida concreta (consulta del art. 47) con la ley citada. Nada de su texto ni imágenes."
+escenas:
+  - grande: "FRACCIÓN EQUIVOCADA"
+    resaltar: "FRACCIÓN"
+    chico: "Pedimento en México · Ley Aduanera arts. 176 y 178"
+    narracion: "¿Tu pedimento salió con la fracción arancelaria equivocada? Pagás lo que faltaba y hasta ciento cincuenta por ciento de multa."
+    clip: https://videos.pexels.com/video-files/7018673/7018673-hd_1080_2048_25fps.mp4
+  - grande: "130 A 150 %"
+    resaltar: "150 %"
+    chico: "De los impuestos omitidos · art. 178 fr. I"
+    narracion: "Si faltaron mil dólares de arancel, la multa va de mil trescientos a mil quinientos."
+    clip: https://videos.pexels.com/video-files/6962838/6962838-hd_1080_1920_25fps.mp4
+  - grande: "8 + 2 DÍGITOS"
+    resaltar: "8 + 2"
+    chico: "Fracción de la LIGIE + NICO"
+    narracion: "Son diez dígitos: fracción y NICO. Si dudás entre dos, no adivines."
+    clip: https://videos.pexels.com/video-files/6169418/6169418-hd_1080_1920_25fps.mp4
+  - grande: "CONSULTA AL SAT"
+    resaltar: "CONSULTA"
+    chico: "Antes de importar · Ley Aduanera art. 47"
+    narracion: "Pedile al SAT una consulta de clasificación antes de importar."
+    clip: https://videos.pexels.com/video-files/6782251/6782251-hd_1080_1920_30fps.mp4
+  - grande: "TASA MÁS ALTA"
+    resaltar: "MÁS ALTA"
+    chico: "Despachás con el acuse · si debías más: diferencia y recargos, sin multa"
+    narracion: "Mientras responde, despachás pagando la tasa más alta de las posibles. Si debías más, pagás la diferencia con recargos, pero sin multa."
+    clip: https://videos.pexels.com/video-files/37656182/15962493_1080_1920_30fps.mp4
+  - grande: "PREGUNTÁ ANTES"
+    resaltar: "ANTES"
+    chico: "Seguí Logística en 1 Minuto"
+    narracion: "Preguntar sale más barato. Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+descripcion: |
+  FRACCIÓN EQUIVOCADA: pagás lo que faltaba y hasta 150 % de multa 🛃
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  En México, la clasificación arancelaria del pedimento son 10 dígitos: la fracción de la LIGIE (8) y el NICO (2). Si está mal y se pagó menos impuesto del que correspondía:
+  · Es la infracción del art. 176 fr. I de la Ley Aduanera (omitir total o parcialmente los impuestos al comercio exterior).
+  · Multa de 130 % a 150 % de los impuestos omitidos (art. 178 fr. I), además de pagar lo que faltaba. Ejemplo: 1.000 USD de arancel omitido = multa de 1.300 a 1.500 USD.
+
+  La salida cuando dudás (art. 47 de la Ley Aduanera, vigente con la reforma del DOF 19/11/2025):
+  · Antes de la operación, el importador, el exportador o el agente aduanal puede consultar al SAT la clasificación y el NICO (cuando cree que hay más de una fracción posible o no la conoce). Si hay dos posibles, indicá cuál te parece y por qué.
+  · Mientras se resuelve, podés despachar con copia del acuse, pagando con la fracción de tasa más alta de las posibles.
+  · Si la respuesta dice que debías más: pagás la diferencia con actualización y recargos, sin sanción. Si debías menos: rectificás el pedimento o pedís la devolución.
+  · Según la ficha del trámite del SAT, la autoridad tiene hasta 3 meses desde que el expediente está completo.
+  · Acción hoy: si tu producto puede caer en dos fracciones, no dejes que se elija la más barata "a ojo": pedí la consulta antes de la próxima importación.
+
+  Información general, no es asesoría legal: confirmá con tu agente aduanal.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: cottonbro studio, Mikhail Nilov, Tima Miroshnichenko, Artem Podrez, TwoSix ZeroFive y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #ClasificacionArancelaria #AduanaMexico #Pedimento
+fuentes:
+  - https://mley.mx/LAdua/articulo/47/
+  - https://mley.mx/LAdua/articulo/176/
+  - https://mley.mx/LAdua/articulo/178/
+  - https://sidof.segob.gob.mx/notas/docFuente/5773357
+  - https://idconline.mx/comercio-exterior/2024/02/09/consulta-de-fraccion-arancelaria-y-numero-de-identificacion-comercial
+  - https://idconline.mx/comercio-exterior/2023/02/13/para-que-sirven-los-numeros-de-identificacion-comercial
+creditos:
+  - https://www.pexels.com/video/a-checking-boxes-in-the-warehouse-7018673/
+  - https://www.pexels.com/video/person-using-a-laptop-while-holding-a-paper-6962838/
+  - https://www.pexels.com/video/man-enters-parcel-details-in-notepad-and-pass-it-to-his-colleague-6169418/
+  - https://www.pexels.com/video/person-putting-paper-on-table-6782251/
+  - https://www.pexels.com/video/efficient-container-yard-crane-operation-37656182/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
