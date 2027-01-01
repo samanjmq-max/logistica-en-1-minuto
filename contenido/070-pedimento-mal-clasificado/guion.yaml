@@ -17,7 +17,7 @@ escenas:
     resaltar: "FRACCIÓN"
     chico: "Pedimento en México · Ley Aduanera arts. 176 y 178"
     narracion: "¿Tu pedimento salió con la fracción arancelaria equivocada? Pagás lo que faltaba y hasta ciento cincuenta por ciento de multa."
-    clip: https://videos.pexels.com/video-files/7018673/7018673-hd_1080_2048_25fps.mp4
+    clip: https://videos.pexels.com/video-files/6169418/6169418-hd_1080_1920_25fps.mp4
   - grande: "130 A 150 %"
     resaltar: "150 %"
     chico: "De los impuestos omitidos · art. 178 fr. I"
@@ -27,7 +27,8 @@ escenas:
     resaltar: "8 + 2"
     chico: "Fracción de la LIGIE + NICO"
     narracion: "Son diez dígitos: fracción y NICO. Si dudás entre dos, no adivines."
-    clip: https://videos.pexels.com/video-files/6169418/6169418-hd_1080_1920_25fps.mp4
+    clip: https://videos.pexels.com/video-files/7018673/7018673-hd_1080_2048_25fps.mp4
+    desde: 18
   - grande: "CONSULTA AL SAT"
     resaltar: "CONSULTA"
     chico: "Antes de importar · Ley Aduanera art. 47"
@@ -37,7 +38,7 @@ escenas:
     resaltar: "MÁS ALTA"
     chico: "Despachás con el acuse · si debías más: diferencia y recargos, sin multa"
     narracion: "Mientras responde, despachás pagando la tasa más alta de las posibles. Si debías más, pagás la diferencia con recargos, pero sin multa."
-    clip: https://videos.pexels.com/video-files/37656182/15962493_1080_1920_30fps.mp4
+    clip: https://videos.pexels.com/video-files/6964257/6964257-hd_1080_1920_25fps.mp4
   - grande: "PREGUNTÁ ANTES"
     resaltar: "ANTES"
     chico: "Seguí Logística en 1 Minuto"
@@ -65,7 +66,7 @@ descripcion: |
 
   Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
 
-  Imágenes de stock de Pexels: cottonbro studio, Mikhail Nilov, Tima Miroshnichenko, Artem Podrez, TwoSix ZeroFive y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+  Imágenes de stock de Pexels: cottonbro studio, Mikhail Nilov, Tima Miroshnichenko, Artem Podrez y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
 
   #Shorts #ClasificacionArancelaria #AduanaMexico #Pedimento
 fuentes:
@@ -80,5 +81,5 @@ creditos:
   - https://www.pexels.com/video/person-using-a-laptop-while-holding-a-paper-6962838/
   - https://www.pexels.com/video/man-enters-parcel-details-in-notepad-and-pass-it-to-his-colleague-6169418/
   - https://www.pexels.com/video/person-putting-paper-on-table-6782251/
-  - https://www.pexels.com/video/efficient-container-yard-crane-operation-37656182/
+  - https://www.pexels.com/video/a-man-checking-the-documents-6964257/
   - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
