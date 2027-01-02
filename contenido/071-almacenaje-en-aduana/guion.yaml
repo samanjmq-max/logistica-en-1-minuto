@@ -1,0 +1,79 @@
+titulo: "ALMACENAJE GRATIS: 7 días, pero no desde que llega el barco ⏳"
+formato: short
+serie: "Logística en 1 minuto"
+voz: em_alex
+velocidad: 1.1
+pausa: 0.25
+estado: aprobado       # piloto -> aprobado -> publicado
+chequeo:
+  se_lleva: "Si importa por un puerto de México, el recinto fiscalizado no le cobra almacenaje por 7 días naturales (2 si llega por avión o por tierra), contados desde el día siguiente al aviso de que la carga entró al almacén (Ley Aduanera art. 15 fr. V); en esos días igual se pagan manejo y maniobras del reconocimiento previo. Acción: pedir al agente aduanal la fecha del aviso, anotar el día 7 y tener el pedimento listo antes de que llegue la carga."
+  util: 5
+  llamativo: 4
+  gancho: "Tu contenedor llega a un puerto de México: tenés siete días de almacenaje gratis, pero no desde que llega el barco."
+  aprendi: "Que en aduanas marítimas el plazo gratis sube de 2 a 7 días y que, en importación por barco o avión, no corre desde la descarga ni desde que el almacén recibe la carga, sino desde que el consignatario recibe el aviso de que entró al almacén (art. 15 fr. V, texto de 2013 que no tocaron las reformas del DOF 19/11/2025 ni del 23/10/2026). Y que 'gratis' no es todo gratis: manejo y maniobras del reconocimiento previo se cobran desde el primer día. Es otro reloj, distinto de los días libres de la naviera y del plazo de abandono (2 meses, video 065)."
+  referencia: "Regla 22: vidIQ youtube_search 'almacenaje recinto fiscalizado días libres contenedor México' por vistas desde junio 2025 (5 créditos) no devolvió ningún video: el tema no está cubierto en el nicho. WebSearch tampoco muestra Shorts; solo notas de IDC y tesis. Mecanismo tomado de lo que mejor retuvo en el canal (063, 061, 030: reloj que corre para quien importa) y de la regla 22 'desmentir lo que creés' (el plazo no arranca con el barco). Nada de texto ni imágenes de otros canales."
+escenas:
+  - grande: "ALMACENAJE GRATIS"
+    resaltar: "GRATIS"
+    chico: "Puerto de México · recinto fiscalizado · Ley Aduanera art. 15"
+    narracion: "Tu contenedor llega a un puerto de México: tenés siete días de almacenaje gratis, pero no desde que llega el barco."
+    clip: https://videos.pexels.com/video-files/37669831/15969740_1080_1920_30fps.mp4
+  - grande: "7 DÍAS"
+    resaltar: "7 DÍAS"
+    chico: "Importación en aduana marítima · días naturales · por avión o por tierra: 2"
+    narracion: "Son siete días en el recinto del puerto. Por avión o por tierra, solo dos."
+    clip: https://videos.pexels.com/video-files/34221566/14504018_1080_1920_25fps.mp4
+  - grande: "DESDE EL AVISO"
+    resaltar: "AVISO"
+    chico: "Cuentan desde el día siguiente a que te avisan que la carga entró al almacén (art. 15 fr. V)"
+    narracion: "Cuentan desde que te avisan que tu carga entró al almacén, no desde la descarga."
+    clip: https://videos.pexels.com/video-files/6169420/6169420-hd_1080_1920_25fps.mp4
+  - grande: "MANIOBRAS: SE PAGAN"
+    resaltar: "SE PAGAN"
+    chico: "En los días gratis se cobran manejo y maniobras del reconocimiento previo"
+    narracion: "Y gratis no es todo: el manejo y las maniobras del reconocimiento previo se pagan igual."
+    clip: https://videos.pexels.com/video-files/6618335/6618335-hd_1080_1920_25fps.mp4
+  - grande: "DÍA 8: PAGÁS"
+    resaltar: "DÍA 8"
+    chico: "Pedí a tu agente aduanal la fecha del aviso y tené el pedimento listo antes de que llegue"
+    narracion: "Desde el día ocho pagás por día. Pedí la fecha del aviso y tené el pedimento listo antes."
+    clip: https://videos.pexels.com/video-files/6962838/6962838-hd_1080_1920_25fps.mp4
+  - grande: "CONTÁ DESDE EL AVISO"
+    resaltar: "AVISO"
+    chico: "Seguí Logística en 1 Minuto"
+    narracion: "Seguí Logística en 1 Minuto."
+    clip: https://videos.pexels.com/video-files/34508126/14620744_1080_1920_30fps.mp4
+descripcion: |
+  ALMACENAJE GRATIS: 7 días, pero no desde que llega el barco ⏳
+
+  📘 Guía práctica + planilla para comparar cotizaciones: https://go.hotmart.com/M108343404O?dp=1
+
+  Si importás a México, el recinto fiscalizado (el almacén concesionado del puerto o aeropuerto donde queda tu carga ante la aduana) tiene días sin cobro de almacenaje. Lo dice la Ley Aduanera, art. 15, fracción V:
+  · Importación: 2 días naturales, y 7 en recintos de aduanas de tráfico marítimo. Exportación: 15 días (minerales, 30).
+  · Desde cuándo: desde el día siguiente a que el almacén recibe la mercancía. En importación por barco o avión, desde que el consignatario recibe el aviso de que la mercancía entró al almacén. No desde que llega el barco.
+  · Lo que no es gratis: en esos días igual se pagan el manejo de la mercancía y las maniobras para el reconocimiento previo.
+  · Después del plazo gratis, el almacenaje se cobra por cada día que la carga siga en depósito.
+  · Es un reloj distinto de los días libres de la naviera (demoras) y del plazo de abandono (2 meses en importación).
+  · Acción hoy: pedí a tu agente aduanal la fecha del aviso de ingreso al almacén, anotá el día 7 y tené el pedimento listo antes de que llegue la carga.
+
+  Texto vigente: la fracción V es de la reforma de 2013; las reformas del DOF 19/11/2025 y 23/10/2026 no la cambiaron. Información general, no es asesoría legal: confirmá tu caso con tu agente aduanal.
+
+  Seguí Logística en 1 Minuto: un concepto de logística por día.
+
+  Curso recomendado de comercio exterior (link de afiliado): https://go.hotmart.com/P108344299F
+
+  Imágenes de stock de Pexels: TwoSix ZeroFive, Cemrecan Yurtman, Tima Miroshnichenko, Mikhail Nilov, David Saurik y otros autores (enlaces en el guion del video en github.com/samanjmq-max/logistica-en-1-minuto).
+
+  #Shorts #AduanaMexico #ComercioExterior #Importacion
+fuentes:
+  - https://mley.mx/LAdua/articulo/15/
+  - https://idconline.mx/comercio-exterior/2020/03/20/almacenaje-gratuito-en-recintos-fiscalizados
+  - https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
+  - https://www.pwc.com/mx/es/impuestos/novedades-fiscales/reforma-ley-aduanera-2027.html
+creditos:
+  - https://www.pexels.com/video/cargo-truck-at-shipping-yard-under-blue-sky-37669831/
+  - https://www.pexels.com/video/large-cargo-ship-at-dock-with-crane-operations-34221566/
+  - https://www.pexels.com/video/man-wearing-cap-writing-on-a-clipboard-6169420/
+  - https://www.pexels.com/video/a-forklift-truck-transferring-a-cargo-container-6618335/
+  - https://www.pexels.com/video/person-using-a-laptop-while-holding-a-paper-6962838/
+  - https://www.pexels.com/video/vibrant-port-with-shipping-cranes-at-sunset-34508126/
